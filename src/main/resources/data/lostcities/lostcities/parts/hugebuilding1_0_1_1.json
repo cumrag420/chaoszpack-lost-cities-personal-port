@@ -1,0 +1,278 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:glass_pane[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:cobblestone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:dark_oak_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:glass_pane[east=true,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u039e",
+        "block": "minecraft:oak_log[axis=y]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0468",
+        "block": "minecraft:chest[facing=north,type=single,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 591,
+          "x": 142,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 144,
+          "Items": []
+        }
+      },
+      {
+        "char": "q",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u0445",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u0419",
+        "block": "minecraft:birch_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u03e1",
+        "block": "minecraft:oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u0411",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03b7",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:stone_brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0403",
+        "block": "minecraft:stone_brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u0417",
+        "block": "minecraft:potted_dead_bush"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:cobblestone_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0473",
+        "block": "minecraft:potted_birch_sapling"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:mossy_cobblestone"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "         Bbcbcbb",
+      "        ieccbcbc",
+      "         Bcbcbbc",
+      "        ikccbbcc",
+      "         BcbF   ",
+      "        iecbF   ",
+      "        xddMdhkh",
+      "       icy  l   ",
+      "        l       ",
+      "       GO       ",
+      "       O\u039eO      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         g\u0468q\u0445\u0419dA",
+      "        ideaadda",
+      "         B\u03e1T    ",
+      "        ieqT\u0411\u03b7\u03b7\u03b7",
+      "         B\u03e1     ",
+      "        ikqo    ",
+      "        xkehdhah",
+      "       icy  l   ",
+      "        l       ",
+      "        G       ",
+      "       GOG      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         g q \u0419d\u0419",
+      "        iaaJYead",
+      "         g      ",
+      "        idq     ",
+      "         g      ",
+      "        idq     ",
+      "        xkahdhdh",
+      "       icy  l   ",
+      "        l       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         g    d\u0419",
+      "        ieaaeed\u0403",
+      "         g      ",
+      "        id\u0417     ",
+      "         g     U",
+      "        ia\u0473    U",
+      "        xeahkhah",
+      "       icy  l   ",
+      "        l       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         g    dJ",
+      "        idddd\u0403de",
+      "         g      ",
+      "        ie    K ",
+      "         g    UF",
+      "        ik    UF",
+      "        xdehahdh",
+      "       ipy  l   ",
+      "        l       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         Bbcbbcb",
+      "        idcccbcb",
+      "         Bbbbcbb",
+      "        iebbbcbc",
+      "         BcbbcF ",
+      "        iebbbbF ",
+      "        xedMeMdh",
+      "       icy  l   ",
+      "        l       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

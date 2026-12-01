@@ -1,0 +1,165 @@
+{
+  "name": "Stereo Madness",
+  "difficulty": 0,
+  "speed": 5.0,
+  "startMode": "CUBE",
+  "objects": [
+    {"type":"BLOCK","x":12,"y":0},
+    {"type":"BLOCK","x":13,"y":0},
+    {"type":"BLOCK","x":14,"y":0},
+
+    {"type":"SPIKE","x":18,"y":0},
+
+    {"type":"BLOCK","x":23,"y":0},
+    {"type":"BLOCK","x":24,"y":0},
+
+    {"type":"SPIKE","x":29,"y":0},
+
+    {"type":"BLOCK","x":33,"y":0},
+    {"type":"BLOCK","x":33,"y":1},
+    {"type":"BLOCK","x":34,"y":0},
+
+    {"type":"SPIKE","x":38,"y":0},
+    {"type":"SPIKE","x":39,"y":0},
+
+    {"type":"BLOCK","x":44,"y":0},
+    {"type":"BLOCK","x":45,"y":0},
+    {"type":"BLOCK","x":46,"y":0},
+
+    {"type":"SPIKE","x":50,"y":0},
+
+    {"type":"BLOCK","x":54,"y":0},
+    {"type":"BLOCK","x":54,"y":1},
+    {"type":"BLOCK","x":55,"y":0},
+    {"type":"BLOCK","x":55,"y":1},
+
+    {"type":"SPIKE","x":59,"y":0},
+    {"type":"SPIKE","x":60,"y":0},
+
+    {"type":"PAD_YELLOW","x":67,"y":0},
+
+    {"type":"BLOCK","x":70,"y":0},
+    {"type":"BLOCK","x":70,"y":1},
+    {"type":"BLOCK","x":70,"y":2},
+    {"type":"BLOCK","x":71,"y":0},
+    {"type":"BLOCK","x":71,"y":1},
+
+    {"type":"SPIKE","x":75,"y":0},
+
+    {"type":"BLOCK","x":79,"y":0},
+    {"type":"BLOCK","x":80,"y":0},
+
+    {"type":"SPIKE","x":84,"y":0},
+    {"type":"SPIKE","x":85,"y":0},
+    {"type":"SPIKE","x":86,"y":0},
+
+    {"type":"BLOCK","x":91,"y":0},
+    {"type":"BLOCK","x":91,"y":1},
+    {"type":"BLOCK","x":92,"y":0},
+    {"type":"BLOCK","x":93,"y":0},
+
+    {"type":"PORTAL_SHIP","x":100,"y":0},
+    {"type":"PORTAL_SHIP","x":100,"y":1},
+    {"type":"PORTAL_SHIP","x":100,"y":2},
+    {"type":"PORTAL_SHIP","x":100,"y":3},
+
+    {"type":"BLOCK","x":108,"y":0},
+    {"type":"BLOCK","x":109,"y":0},
+    {"type":"BLOCK","x":110,"y":0},
+    {"type":"BLOCK","x":108,"y":8},
+    {"type":"BLOCK","x":109,"y":8},
+    {"type":"BLOCK","x":110,"y":8},
+
+    {"type":"BLOCK","x":118,"y":2},
+    {"type":"BLOCK","x":119,"y":2},
+    {"type":"BLOCK","x":120,"y":2},
+    {"type":"BLOCK","x":118,"y":6},
+    {"type":"BLOCK","x":119,"y":6},
+    {"type":"BLOCK","x":120,"y":6},
+
+    {"type":"BLOCK","x":128,"y":0},
+    {"type":"BLOCK","x":128,"y":1},
+    {"type":"BLOCK","x":128,"y":8},
+    {"type":"BLOCK","x":128,"y":7},
+
+    {"type":"SPIKE","x":133,"y":0},
+    {"type":"SPIKE","x":133,"y":8,"rotation":180},
+
+    {"type":"BLOCK","x":138,"y":0},
+    {"type":"BLOCK","x":139,"y":0},
+    {"type":"BLOCK","x":140,"y":0},
+    {"type":"BLOCK","x":138,"y":8},
+    {"type":"BLOCK","x":139,"y":8},
+    {"type":"BLOCK","x":140,"y":8},
+
+    {"type":"BLOCK","x":148,"y":3},
+    {"type":"BLOCK","x":149,"y":3},
+    {"type":"BLOCK","x":148,"y":5},
+    {"type":"BLOCK","x":149,"y":5},
+
+    {"type":"BLOCK","x":157,"y":0},
+    {"type":"BLOCK","x":158,"y":0},
+    {"type":"BLOCK","x":159,"y":0},
+    {"type":"BLOCK","x":157,"y":8},
+    {"type":"BLOCK","x":158,"y":8},
+    {"type":"BLOCK","x":159,"y":8},
+
+    {"type":"PORTAL_CUBE","x":166,"y":0},
+    {"type":"PORTAL_CUBE","x":166,"y":1},
+    {"type":"PORTAL_CUBE","x":166,"y":2},
+    {"type":"PORTAL_CUBE","x":166,"y":3},
+
+    {"type":"BLOCK","x":173,"y":0},
+    {"type":"BLOCK","x":174,"y":0},
+
+    {"type":"SPIKE","x":178,"y":0},
+
+    {"type":"BLOCK","x":183,"y":0},
+    {"type":"BLOCK","x":183,"y":1},
+    {"type":"BLOCK","x":184,"y":0},
+    {"type":"BLOCK","x":184,"y":1},
+
+    {"type":"SPIKE","x":188,"y":0},
+    {"type":"SPIKE","x":189,"y":0},
+
+    {"type":"ORB_YELLOW","x":194,"y":3},
+
+    {"type":"BLOCK","x":198,"y":0},
+    {"type":"BLOCK","x":199,"y":0},
+    {"type":"BLOCK","x":199,"y":1},
+
+    {"type":"SPIKE","x":203,"y":0},
+    {"type":"SPIKE","x":204,"y":0},
+    {"type":"SPIKE","x":205,"y":0},
+
+    {"type":"PAD_YELLOW","x":212,"y":0},
+
+    {"type":"BLOCK","x":215,"y":0},
+    {"type":"BLOCK","x":215,"y":1},
+    {"type":"BLOCK","x":215,"y":2},
+    {"type":"BLOCK","x":216,"y":0},
+    {"type":"BLOCK","x":216,"y":1},
+
+    {"type":"SPIKE","x":220,"y":0},
+    {"type":"SPIKE","x":221,"y":0},
+
+    {"type":"BLOCK","x":226,"y":0},
+    {"type":"BLOCK","x":227,"y":0},
+    {"type":"BLOCK","x":228,"y":0},
+
+    {"type":"ORB_YELLOW","x":232,"y":3},
+
+    {"type":"BLOCK","x":236,"y":0},
+    {"type":"BLOCK","x":236,"y":1},
+    {"type":"BLOCK","x":237,"y":0},
+
+    {"type":"SPIKE","x":241,"y":0},
+    {"type":"SPIKE","x":242,"y":0},
+    {"type":"SPIKE","x":243,"y":0},
+
+    {"type":"BLOCK","x":249,"y":0},
+    {"type":"BLOCK","x":250,"y":0},
+    {"type":"BLOCK","x":251,"y":0},
+    {"type":"BLOCK","x":252,"y":0}
+  ]
+}

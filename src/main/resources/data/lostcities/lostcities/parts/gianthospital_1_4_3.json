@@ -1,0 +1,234 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "\u88b1",
+        "block": "minecraft:quartz_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:clay"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "\u8885",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:polished_blackstone"
+      },
+      {
+        "char": "\u5e87",
+        "block": "minecraft:diorite_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "\u8bad",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u7a7f",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u62ed",
+        "block": "minecraft:cobblestone_wall[east=low,north=none,south=none,up=false,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u98d2",
+        "block": "minecraft:cobblestone_wall[east=low,north=none,south=low,up=true,waterlogged=false,west=low]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "\u7fcc",
+        "block": "minecraft:cobblestone_wall[east=low,north=low,south=none,up=true,waterlogged=false,west=low]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "          j   yf",
+      "             \u88b1cd",
+      "              yz",
+      "              yh",
+      "             \u88b1bd",
+      "              yz",
+      "              yz",
+      "             \u88b1bb",
+      "             pde",
+      "           j bcc",
+      "           j pbb",
+      "           j \u88b1cc",
+      "           j  yh",
+      "            m yz",
+      "             \u88b1ec",
+      "              Nz"
+    ],
+    [
+      "          j   wI",
+      "            \u8885wed",
+      "              wI",
+      "              wq",
+      "            \u8885wed",
+      "              KJ",
+      "              wJ",
+      "            \u5e87wbe",
+      "             eed",
+      "           j bde",
+      "           j pdd",
+      "           j\u8885wbd",
+      "           j  wJ",
+      "            m wq",
+      "            \u5e87wcd",
+      "              KJ"
+    ],
+    [
+      "          j     ",
+      "              ed",
+      "                ",
+      "               q",
+      "              db",
+      "                ",
+      "               J",
+      "              bu",
+      "             pdu",
+      "           j bce",
+      "           j peu",
+      "           j  cu",
+      "           j   q",
+      "            m   ",
+      "              ec",
+      "                "
+    ],
+    [
+      "          j    \u8bad",
+      "              pc",
+      "               \u8bad",
+      "               \u8bad",
+      "              de",
+      "               H",
+      "               \u8bad",
+      "              pd",
+      "             pcb",
+      "           j ddc",
+      "           j pbd",
+      "           j  pe",
+      "           j   H",
+      "            m  \u8bad",
+      "              bd",
+      "               \u7a7f"
+    ],
+    [
+      "          j    \u8bad",
+      "              pb",
+      "               \u8bad",
+      "               \u8bad",
+      "              pe",
+      "               \u7a7f",
+      "                ",
+      "              be",
+      "             pcd",
+      "           j dde",
+      "           j pce",
+      "           j  cc",
+      "           j   \u8bad",
+      "            m  \u8bad",
+      "              pb",
+      "               H"
+    ],
+    [
+      "          ju\u62ed\u62ed\u98d2z",
+      "              ee",
+      "               h",
+      "           u\u62ed\u62ed\u98d2z",
+      "              bd",
+      "           v\u62ed\u62ed\u7fccz",
+      "               z",
+      "           v\u62ed\u98d2cd",
+      "           v pdb",
+      "           j dee",
+      "           j pee",
+      "           j  db",
+      "           j   z",
+      "            m  z",
+      "              eb",
+      "               z"
+    ]
+  ]
+}

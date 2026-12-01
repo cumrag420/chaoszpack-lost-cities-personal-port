@@ -1,0 +1,188 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u03c0",
+        "block": "minecraft:ladder[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0394",
+        "block": "minecraft:oak_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u039c",
+        "block": "minecraft:daylight_detector[inverted=true,power=11]",
+        "tag": {
+          "z": 327,
+          "x": 75,
+          "ForgeCaps": {},
+          "id": "minecraft:daylight_detector",
+          "y": 145
+        }
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:daylight_detector[inverted=false,power=0]",
+        "tag": {
+          "z": 337,
+          "x": 75,
+          "ForgeCaps": {},
+          "id": "minecraft:daylight_detector",
+          "y": 145
+        }
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "\u03b8",
+        "block": "minecraft:powered_rail[powered=false,shape=east_west,waterlogged=false]"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:detector_rail[powered=false,shape=east_west,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "   llll         ",
+      "aiihiahhhihhi   ",
+      "ahiiih\u03c0aiihhh   ",
+      "hahhhhihihhhh   ",
+      "haahiiaiaiaia   ",
+      "hiiiaiiaiihii   ",
+      "iiihaiaiiahhh   ",
+      "ihhiaihhihihi   ",
+      "hhihaiaiihahh   ",
+      "iiahhhaiihahio  ",
+      "ahhhhhhiaahhio  "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "qqqqqqqqqqqqq   ",
+      "      \u0394    \u039cq   ",
+      "           \u0373q   ",
+      "        yy \u0373q   ",
+      "        yy \u0373q   ",
+      "q       yy \u0373q   ",
+      "           \u0373q   ",
+      "q          \u0373q   ",
+      "    q      \u0373q   ",
+      "  q   q    \u0373q   "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        \u03b8\u03b8      ",
+      "        \u03d5\u03d5      ",
+      "        \u03b8\u03b8      ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

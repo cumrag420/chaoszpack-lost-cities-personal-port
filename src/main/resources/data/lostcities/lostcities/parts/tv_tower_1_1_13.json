@@ -1,0 +1,230 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "\u0420",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u041f",
+        "block": "minecraft:barrel[facing=up,open=false]",
+        "tag": {
+          "z": -275,
+          "x": -15,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "minecraft:barrel",
+          "y": 2,
+          "Items": []
+        }
+      },
+      {
+        "char": "x",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u6ca1",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u673a",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0464",
+        "block": "refurbished_furniture:computer[facing=east,powered=false]",
+        "tag": {
+          "z": -276,
+          "x": -43,
+          "id": "refurbished_furniture:computer",
+          "y": -39,
+          "NodePos": "-11544873218087L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u0474",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0423",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0421",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0472",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0443",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "abaabbdccaeaaecc",
+      "aedecaebebdebabc",
+      "adbbcbccebbbddae",
+      "bdbbbbaaceaadeda",
+      "dbdcdeeedeeececb",
+      "aaecbbeabdcbbcab",
+      "deedcacebbecbacd",
+      "accababcadbacdcb",
+      "bbadaddecbeedaee",
+      "abdcbdceccbdaaac",
+      "debabcadabebdaaa",
+      "adcaaddbeeabcbdb",
+      "acebbecaecab\u0420z c",
+      "bcbacdecaaaa z e",
+      "ebddadcabded Y b",
+      "cdebabddecea   d"
+    ],
+    [
+      "fbce a    b     ",
+      "     a          ",
+      "                ",
+      "  d  c    d     ",
+      " Oa Oc    bbdaba",
+      "  e  \u041f     c  x ",
+      "           c    ",
+      "  b  d          ",
+      " Oc Od          ",
+      "  c  e          ",
+      "           d    ",
+      "  b  a     e b e",
+      " Od Oc     a z\u6ca1a",
+      "  e  e     b z\u673ac",
+      "ceedeaa   ed Y b",
+      "  a  e     d   b"
+    ],
+    [
+      "f         c     ",
+      "                ",
+      "                ",
+      "          b     ",
+      "  \u0464  \u0464    caa\u0474  ",
+      "           e  k ",
+      "           d    ",
+      "                ",
+      "  \u0464  \u0464          ",
+      "                ",
+      "           b    ",
+      "           d b d",
+      "  \u0464  \u0464     a z a",
+      "           e z\u0423d",
+      "dbacedd   ad Y\u0421c",
+      "     e     c   e"
+    ],
+    [
+      "f         e     ",
+      "                ",
+      "                ",
+      "          b     ",
+      "          ade\u0474 \u0472",
+      "           b  k ",
+      "           a    ",
+      "                ",
+      "                ",
+      "                ",
+      "           a    ",
+      "           e d d",
+      "           e z e",
+      "           b z b",
+      "beaeedb   ac\u0443z\u0423b",
+      "     c     beddd"
+    ],
+    [
+      "f         b     ",
+      "          j     ",
+      "          j     ",
+      "          b     ",
+      "          dbcdbd",
+      "           d    ",
+      "           b    ",
+      "           j    ",
+      "           j    ",
+      "           j    ",
+      "           a    ",
+      "           dbebe",
+      "           c z a",
+      "           c\u0443z e",
+      "deadedejjjca\u0420Y b",
+      "     b     c   e"
+    ],
+    [
+      "a         c     ",
+      "          b     ",
+      "          c     ",
+      "          a     ",
+      "          bcdcba",
+      "           b    ",
+      "           b    ",
+      "           a    ",
+      "           e    ",
+      "           e    ",
+      "           e    ",
+      "           ccacd",
+      "           a\u0443z a",
+      "           b\u0420z d",
+      "cbbedddbaebe Y b",
+      "     c     e   a"
+    ]
+  ]
+}

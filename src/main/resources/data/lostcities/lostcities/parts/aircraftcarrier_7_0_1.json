@@ -1,0 +1,238 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:water[level=8]"
+      },
+      {
+        "char": "\u0497",
+        "block": "minecraft:water[level=1]"
+      },
+      {
+        "char": "\u8bde",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=true]"
+      },
+      {
+        "char": "\u574f",
+        "block": "minecraft:smooth_stone"
+      },
+      {
+        "char": "\u537f",
+        "block": "minecraft:chest[facing=east,type=single,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 963,
+          "x": -456,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 107,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5c1a",
+        "block": "minecraft:birch_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 945,
+          "x": -465,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 109,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Battery:\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Charlie\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u045b",
+        "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u788c",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u655b",
+        "block": "minecraft:glass_pane[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u633d",
+        "block": "minecraft:grindstone[face=floor,facing=north]"
+      },
+      {
+        "char": "\u9aa4",
+        "block": "minecraft:lever[face=floor,facing=east,powered=false]"
+      },
+      {
+        "char": "\u575b",
+        "block": "minecraft:redstone_wall_torch[facing=west,lit=true]"
+      },
+      {
+        "char": "\u4e61",
+        "block": "minecraft:ladder[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u53e9",
+        "block": "minecraft:glass_pane[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u77eb",
+        "block": "minecraft:glass_pane[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u54c4",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u8046",
+        "block": "minecraft:glass_pane[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u817f",
+        "block": "minecraft:barrier"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "      mmmmmmmmmm",
+      "    mmmmmmmmmmmm",
+      "   mmmmmmmmmmmmm",
+      "    mmmmmmmmmmmm",
+      "      mmmmmmmmmm",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      mmmmmmmmmm",
+      "    mmmmmmmmmmmm",
+      "   mmmmmmmmmmmmm",
+      "    mmmmmmmmmmmm",
+      "      mmmmmmmmmm",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      m\u0497\u0497\u0497\u0497\u0497\u0497\u0497\u0497\u0497",
+      "    \u0497mm\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde",
+      "   \u0497\u8bde\u8bde\u0497\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde",
+      "    \u0497mm\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde\u8bde",
+      "      m\u0497\u0497\u0497\u0497\u0497\u0497\u0497\u0497\u0497",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      \u0497  \u574f\u574f\u574f\u574f\u574f\u574f\u574f",
+      "     \u0497\u8bde\u574f\u574f\u574f\u537f\u5c1a    ",
+      "     \u574f\u045b\u574f\u574f\u574f      ",
+      "     \u0497\u8bde\u574f\u574f\u788c      ",
+      "      \u0497  \u574f\u574f\u574f\u574f\u574f\u574f\u574f",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "     \u655b\u574f\u574f\u574f\u574f\u574f\u574f\u574f\u574f\u574f\u574f",
+      "     \u574f\u788c \u633d\u574f      ",
+      "     \u574f \u9aa4\u575b\u574f      ",
+      "     \u574f    \u4e61  \u4e61  ",
+      "     \u53e9\u574f\u574f\u574f\u574f\u574f\u574f\u574f\u574f\u574f\u574f",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         \u77eb      ",
+      "         \u54c4      ",
+      "         \u8046      ",
+      "          \u4e61  \u4e61  ",
+      "          \u817f  \u817f  ",
+      "          \u817f  \u817f  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "headline_scale": 1.4,
+  "headline": "Terminal - Command Line",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "needs_addon": true,
+  "needs_addon_text": "Requires the Networking addon.",
+  "addon_required_mod_id": "chaoscrafts_networking",
+  "description": [
+    "Run client-side shell commands from the device.",
+    {"heading": "Features", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "Run system commands",
+      "Scroll through command history",
+      "Scrollable output buffer",
+      "Directory navigation with {#58A6FF}cd{/}",
+      "Interactive process input and output"
+    ]},
+    {"hr": true},
+    {"heading": "Shortcuts", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "**Ctrl+C** - stop the running process",
+      "**Ctrl+L** - clear the screen",
+      "**Up / Down arrows** - browse command history",
+      "**Enter** - run the command"
+    ]},
+    {"spacer": 6},
+    {"heading": "Security", "color": "#BC8CFF", "scale": 1.1},
+    "Commands run on the client machine with user-level permissions.",
+    "This is a local shell, not a server console.",
+    {"spacer": 8},
+    {"section": {"title": "Requirements", "content": [
+      "{#FF6B6B}Requires the **[CDM] Networking** addon.{/}",
+      "Install the Networking addon to enable the Terminal app."
+    ]}}
+  ]
+}

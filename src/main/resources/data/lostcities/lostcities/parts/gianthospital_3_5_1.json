@@ -1,0 +1,195 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u5fd0",
+        "block": "horror_element_mod:chained_entity[facing=north]"
+      },
+      {
+        "char": "\u5212",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": 453,
+          "x": -27,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 148,
+          "NodePos": "-7421701631852L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u8c31",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=east,powered=false]",
+        "tag": {
+          "z": 465,
+          "x": -59,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 136,
+          "NodePos": "-16217794604920L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u6cd5",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": 483,
+          "x": -73,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 160,
+          "NodePos": "-20066085228384L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "a",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:deepslate[axis=y]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "mmmmmmmmm     mm",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  mmmmmm      mm",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  m  mm         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  m  mm         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "         \u5fd0      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "     mm         ",
+      "\u5212  \u8c31\u8c31  \u5212\u5212  \u5212\u8c31  \u5212",
+      "                ",
+      "                ",
+      "\u5212  \u5212\u5212  \u8c31\u8c31  \u6cd5\u6cd5  \u8c31",
+      "                ",
+      "                ",
+      "\u5212  \u5212\u5212  \u6cd5\u6cd5  \u6cd5\u6cd5  \u6cd5",
+      "                ",
+      "                ",
+      "\u5212  \u5212\u5212  \u6cd5\u6cd5  \u6cd5\u6cd5  \u6cd5",
+      "                ",
+      "                ",
+      "\u5212  \u5212\u5212  \u6cd5\u6cd5  \u6cd5\u6cd5  \u6cd5",
+      "                ",
+      "                "
+    ],
+    [
+      "akkkkakaaka kaka",
+      "AaaAAaaAAaaAAakA",
+      "aakaaaaaakaraakk",
+      "kakkkaaaaaaaaakk",
+      "AarAAaaAAarAAaaA",
+      "arrkarkkaakrkraa",
+      "aaakaakaaaakaaak",
+      "AakAAarAAkkAAaaA",
+      "aakakaaarhaaaara",
+      "akarkaaakkkakaar",
+      "AarAAaaAAaaAAakA",
+      "raraakkakrakakra",
+      "akaaaaaakrkakkaa",
+      "AaaAAkaAAarAAakA",
+      "aarkaaaaarrkrraa",
+      "aaaaaarkakaakkaa"
+    ]
+  ]
+}

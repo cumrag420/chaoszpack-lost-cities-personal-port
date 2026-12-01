@@ -1,0 +1,378 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u038c",
+        "block": "minecraft:vine[east=false,north=true,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u0377",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u03b4",
+        "block": "minecraft:loom[facing=west]"
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u0385",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u03b8",
+        "block": "horror_element_mod:blood_1[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u03d7",
+        "block": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+        "loot": "shoploot",
+        "tag": {
+          "z": 537,
+          "x": 109,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03a4",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u037d",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03b9",
+        "block": "minecraft:vine[east=true,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u03d0",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:bricks"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:terracotta"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:granite"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0392",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "\u0370",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03a1",
+        "block": "minecraft:loom[facing=east]"
+      },
+      {
+        "char": "\u03ae",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u0384",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u03bf",
+        "block": "minecraft:birch_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 537,
+          "x": 99,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Register Closed\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u0376",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u0391",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u0389",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0443",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03cd",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "9",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u03c1",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "\u03b7",
+        "block": "minecraft:green_terracotta"
+      },
+      {
+        "char": "\u0397",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03b0",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=true]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cddcdcccgddcdggc",
+      "dccdgcdggcgcgdgc",
+      "dccgdccddcggdcdc",
+      "gdcdgdcccgdggggd",
+      "ggdccdggdggdcdgc",
+      "dddddcgcccgggdgg",
+      "cgdccggcgcdddgdc",
+      "ccdccccgcgcdgccg",
+      "ccgccdddgccddcgc",
+      "ccdcdgggcdcgdcdd",
+      "gdgdcdccgggdcccd",
+      "dcggddgdgddgccdg",
+      "cccgddddggcgcddd",
+      "gcgccgdddgcddccc",
+      "jlliljkllkEEmjil",
+      "ffffffffffffffff"
+    ],
+    [
+      "  z\u0371\u0371\u0371o     S   ",
+      "o   z\u0371     S  S ",
+      "o  u \u038c          ",
+      "o  \u0377\u0377\u03b4  \u0373\u0385   \u0373\u0385 ",
+      "o   \u038c   vx S vx ",
+      "o z\u0371\u0371\u0371  vx   vx ",
+      "o  tz\u0371o vx   vx\u03b8",
+      "o  uu\u038c  vx   vx\u03b8",
+      "o  \u0377\u03b4\u0377  vx   vx ",
+      "o   t   vx   \u03d7x ",
+      "o  \u0371\u0371\u0371  \u03a4\u037d   r\u037d ",
+      "o   \u03b9\u0371o         ",
+      "o    t          ",
+      "\u03d0uuuuuuuuuuuu u ",
+      "JhwhJhwqJhwJJqqq",
+      "nnnnnnnntnntnnnn"
+    ],
+    [
+      "   r\u0392\u0392          ",
+      "o   z\u0370          ",
+      "o  u \u038c          ",
+      "o  \u03a1\u03a1\u0377  \u03ae\u0384   \u03ae\u0384 ",
+      "o  \u03bf    vx   vx ",
+      "o  r\u0392\u0392  \u03d7x   vx ",
+      "o   z\u0370o vx   vx ",
+      "o  uu\u038c  vx   vx ",
+      "o  \u03a1\u0377\u03b4  vx   vx ",
+      "o  \u03bft   vx   vx ",
+      "o  r\u0392\u0392  \u0376\u0391   \u0376\u0391 ",
+      "o   z\u0370o         ",
+      "o    t          ",
+      "\u03d0uuuuuu uuuuu u ",
+      "hqhhhqwwqwJqwhhq",
+      " ttt tttt  t ttt"
+    ],
+    [
+      "     u          ",
+      "o   z\u0370          ",
+      "o    t          ",
+      "o  \u0389\u0443\u0389  \u0373\u0385   \u0373\u0385 ",
+      "o       vx   vx ",
+      "o    u  vx   vx ",
+      "o   zKo vx   vx ",
+      "o    t  vx   vx ",
+      "o  \u03cd\u03cd\u0389  vx   vx ",
+      "o       vx   vx ",
+      "o    u  \u03a4\u037d   \u03a4\u037d ",
+      "o   z\u0370o         ",
+      "o    t          ",
+      "\u03d0uuuuuu uuuuu u ",
+      "wwqqqwqhwJwhJhww",
+      " ttt tttt  t ttt"
+    ],
+    [
+      "     u          ",
+      "o   z9          ",
+      "o    t          ",
+      "o               ",
+      "o               ",
+      "o    u          ",
+      "o   z9o         ",
+      "o    t    \u03c1H\u03b7  \u03b7",
+      "o               ",
+      "o               ",
+      "o    u          ",
+      "o   z9o         ",
+      "o    t          ",
+      "ou uuuu u uuu u ",
+      "qqwqqJhqhhhJJhhq",
+      " tt  ttt   t t  "
+    ],
+    [
+      "                ",
+      "o    \u0389          ",
+      "                ",
+      "                ",
+      "o               ",
+      "o               ",
+      "o    \u03cd          ",
+      "o         \u0370 \u0370  \u0370",
+      "                ",
+      "o               ",
+      "o               ",
+      "o    \u0397          ",
+      "o               ",
+      "\u03b0u uu u u  u  u ",
+      "JJJqwwwhJhwJwwJw",
+      "  t  tt    t t  "
+    ]
+  ]
+}

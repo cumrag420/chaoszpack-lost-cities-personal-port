@@ -1,0 +1,2140 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "\u03db",
+        "block": "minecraft:birch_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": -474,
+          "x": -200,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": -44,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"16\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "F",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u72f8",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4ed7",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u5e0c",
+        "block": "minecraft:chest[facing=north,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": -433,
+          "x": -208,
+          "id": "minecraft:chest",
+          "y": -45,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03dc",
+        "block": "minecraft:observer[facing=south,powered=false]"
+      },
+      {
+        "char": "\u592d",
+        "block": "minecraft:jukebox[has_record=true]",
+        "tag": {
+          "RecordStartTick": "0L",
+          "IsPlaying": "0b",
+          "z": -452,
+          "x": -153,
+          "TickCount": "68630L",
+          "id": "minecraft:jukebox",
+          "y": -57
+        }
+      },
+      {
+        "char": "\u7a57",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5a1c",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u54c0",
+        "block": "minecraft:jukebox[has_record=false]",
+        "tag": {
+          "RecordStartTick": "0L",
+          "IsPlaying": "0b",
+          "z": -426,
+          "x": -174,
+          "TickCount": "0L",
+          "id": "minecraft:jukebox",
+          "y": -31
+        }
+      },
+      {
+        "char": "\u049d",
+        "block": "minecraft:chest[facing=south,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": -446,
+          "x": -202,
+          "id": "minecraft:chest",
+          "y": -48,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u6bb7",
+        "block": "minecraft:birch_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u4f2b",
+        "block": "minecraft:birch_fence[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u6170",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u563b",
+        "block": "minecraft:ladder[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u5c61",
+        "block": "minecraft:loom[facing=west]"
+      },
+      {
+        "char": "\u6dfb",
+        "block": "minecraft:gray_bed[facing=south,occupied=false,part=foot]",
+        "tag": {
+          "z": -448,
+          "x": -139,
+          "id": "minecraft:bed",
+          "y": -57
+        }
+      },
+      {
+        "char": "\u7ef5",
+        "block": "minecraft:gray_bed[facing=south,occupied=false,part=head]",
+        "tag": {
+          "z": -447,
+          "x": -135,
+          "id": "minecraft:bed",
+          "y": -55
+        }
+      },
+      {
+        "char": "\u5026",
+        "block": "minecraft:birch_pressure_plate[powered=false]"
+      },
+      {
+        "char": "\u8d5e",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u4e3b",
+        "block": "minecraft:observer[facing=down,powered=false]"
+      },
+      {
+        "char": "\u4e22",
+        "block": "minecraft:birch_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": -500,
+          "x": -160,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": -51,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Carrier Stash\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u80c0",
+        "block": "minecraft:player_head[rotation=0]",
+        "tag": {
+          "z": -443,
+          "x": -156,
+          "id": "minecraft:skull",
+          "y": -56
+        }
+      },
+      {
+        "char": "\u9e45",
+        "block": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u8058",
+        "block": "minecraft:repeater[delay=1,facing=south,locked=false,powered=false]"
+      },
+      {
+        "char": "\u6597",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u94dc",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]"
+      },
+      {
+        "char": "W",
+        "block": "minecraft:observer[facing=east,powered=false]"
+      },
+      {
+        "char": "\u72f1",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7b51",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u9a70",
+        "block": "minecraft:lever[face=wall,facing=north,powered=false]"
+      },
+      {
+        "char": "\u80cc",
+        "block": "minecraft:observer[facing=north,powered=false]"
+      },
+      {
+        "char": "\u049e",
+        "block": "minecraft:observer[facing=west,powered=false]"
+      },
+      {
+        "char": "\u8d30",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u9068",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u5b9d",
+        "block": "minecraft:black_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u821c",
+        "block": "minecraft:black_stained_glass_pane[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u4ead",
+        "block": "minecraft:black_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u9aa4",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u9769",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u51d1",
+        "block": "minecraft:chest[facing=east,type=single,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": -466,
+          "x": -196,
+          "id": "minecraft:chest",
+          "y": -56,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u8212",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u8d2b",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "R",
+        "block": "minecraft:quartz_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03de",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "\u6e83",
+        "block": "minecraft:quartz_stairs[facing=east,half=top,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "2",
+        "block": "minecraft:quartz_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u541d",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u8a79",
+        "block": "minecraft:lever[face=floor,facing=north,powered=false]"
+      },
+      {
+        "char": "\u6f2b",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5238",
+        "block": "minecraft:grindstone[face=floor,facing=south]"
+      },
+      {
+        "char": "\u68a8",
+        "block": "minecraft:grindstone[face=wall,facing=west]"
+      },
+      {
+        "char": "\u505c",
+        "block": "minecraft:black_stained_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6ee8",
+        "block": "minecraft:birch_fence[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u5435",
+        "block": "minecraft:snow[layers=1]"
+      },
+      {
+        "char": "\u6627",
+        "block": "minecraft:lectern[facing=west,has_book=false,powered=false]",
+        "tag": {
+          "z": -460,
+          "x": -157,
+          "id": "minecraft:lectern",
+          "y": -45
+        }
+      },
+      {
+        "char": "\u8bf1",
+        "block": "minecraft:black_stained_glass_pane[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u80a2",
+        "block": "minecraft:black_stained_glass_pane[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u7cfb",
+        "block": "minecraft:lectern[facing=north,has_book=false,powered=false]",
+        "tag": {
+          "z": -459,
+          "x": -129,
+          "id": "minecraft:lectern",
+          "y": -45
+        }
+      },
+      {
+        "char": "\u5201",
+        "block": "minecraft:snow[layers=2]"
+      },
+      {
+        "char": "\u76f8",
+        "block": "minecraft:sticky_piston[extended=false,facing=north]"
+      },
+      {
+        "char": "\u03dd",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u672d",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:quartz_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u7504",
+        "block": "minecraft:black_stained_glass_pane[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u5f77",
+        "block": "minecraft:black_stained_glass_pane[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u8650",
+        "block": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u5a18",
+        "block": "minecraft:chest[facing=east,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": -461,
+          "x": -95,
+          "id": "minecraft:chest",
+          "y": -44,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u8be2",
+        "block": "minecraft:chest[facing=east,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": -463,
+          "x": -95,
+          "id": "minecraft:chest",
+          "y": -44,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u810f",
+        "block": "minecraft:black_stained_glass_pane[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u536b",
+        "block": "minecraft:barrel[facing=east,open=false]",
+        "tag": {
+          "z": -466,
+          "x": -143,
+          "id": "minecraft:barrel",
+          "y": -49,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u7fc1",
+        "block": "minecraft:tripwire_hook[attached=false,facing=east,powered=false]"
+      },
+      {
+        "char": "\u552c",
+        "block": "minecraft:tripwire_hook[attached=false,facing=north,powered=false]"
+      },
+      {
+        "char": "\u796d",
+        "block": "minecraft:barrel[facing=north,open=false]",
+        "tag": {
+          "z": -444,
+          "x": -225,
+          "id": "minecraft:barrel",
+          "y": -56,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u62d4",
+        "block": "minecraft:lever[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "\u5154",
+        "block": "minecraft:lever[face=wall,facing=east,powered=false]"
+      },
+      {
+        "char": "\u7a83",
+        "block": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u6251",
+        "block": "minecraft:iron_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5242",
+        "block": "minecraft:iron_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7199",
+        "block": "minecraft:lever[face=ceiling,facing=north,powered=false]"
+      },
+      {
+        "char": "\u6f8e",
+        "block": "minecraft:dark_oak_door[facing=east,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u51fb",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u8fc1",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5200",
+        "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=middle]"
+      },
+      {
+        "char": "\u53f9",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u6ce8",
+        "block": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5751",
+        "block": "minecraft:dark_oak_door[facing=west,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u7a77",
+        "block": "minecraft:smoker[facing=east,lit=false]",
+        "tag": {
+          "z": -451,
+          "x": -146,
+          "CookTimeTotal": 0,
+          "CookTime": 0,
+          "id": "minecraft:smoker",
+          "y": -45,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "x",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "\u5ef7",
+        "block": "minecraft:smoker[facing=west,lit=false]",
+        "tag": {
+          "z": -446,
+          "x": -212,
+          "CookTimeTotal": 0,
+          "CookTime": 0,
+          "id": "minecraft:smoker",
+          "y": -57,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u6b47",
+        "block": "minecraft:birch_stairs[facing=west,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u9e7f",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u6ca6",
+        "block": "minecraft:birch_stairs[facing=west,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u7942",
+        "block": "minecraft:dark_oak_door[facing=east,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "\u9b45",
+        "block": "minecraft:lever[face=wall,facing=west,powered=true]"
+      },
+      {
+        "char": "\u4fa3",
+        "block": "minecraft:dark_oak_door[facing=west,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u836f",
+        "block": "minecraft:blast_furnace[facing=east,lit=false]",
+        "tag": {
+          "z": -465,
+          "x": -143,
+          "CookTimeTotal": 0,
+          "CookTime": 0,
+          "id": "minecraft:blast_furnace",
+          "y": -47,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u6db2",
+        "block": "minecraft:tripwire_hook[attached=false,facing=west,powered=false]"
+      },
+      {
+        "char": "\u5bbd",
+        "block": "minecraft:blast_furnace[facing=west,lit=false]",
+        "tag": {
+          "z": -460,
+          "x": -241,
+          "CookTimeTotal": 0,
+          "CookTime": 0,
+          "id": "minecraft:blast_furnace",
+          "y": -47,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "3",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u739b",
+        "block": "minecraft:white_wall_banner[facing=east]",
+        "tag": {
+          "z": -471,
+          "Patterns": [
+            {
+              "Color": 8,
+              "Pattern": "ss"
+            },
+            {
+              "Color": 0,
+              "Pattern": "bo"
+            },
+            {
+              "Color": 0,
+              "Pattern": "gra"
+            },
+            {
+              "Color": 0,
+              "Pattern": "gru"
+            }
+          ],
+          "x": -263,
+          "id": "minecraft:banner",
+          "y": -34,
+          "CustomName": "{\"text\":\"Battery Alpha\"}"
+        }
+      },
+      {
+        "char": "\u4ff1",
+        "block": "minecraft:white_wall_banner[facing=west]",
+        "tag": {
+          "z": -483,
+          "Patterns": [
+            {
+              "Color": 8,
+              "Pattern": "ss"
+            },
+            {
+              "Color": 0,
+              "Pattern": "bo"
+            },
+            {
+              "Color": 0,
+              "Pattern": "gra"
+            },
+            {
+              "Color": 0,
+              "Pattern": "gru"
+            }
+          ],
+          "x": -183,
+          "id": "minecraft:banner",
+          "y": -34,
+          "CustomName": "{\"text\":\"Battery Delta\"}"
+        }
+      },
+      {
+        "char": "\u8282",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": -464,
+          "x": -137,
+          "id": "refurbished_furniture:ceiling_light",
+          "y": -43,
+          "NodePos": "-37383397240875L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u684c",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=east,powered=false]",
+        "tag": {
+          "z": -463,
+          "x": -97,
+          "id": "refurbished_furniture:ceiling_light",
+          "y": -44,
+          "NodePos": "-26388280959020L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u5145",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": -459,
+          "x": -89,
+          "id": "refurbished_furniture:ceiling_light",
+          "y": -43,
+          "NodePos": "-24189257687083L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u8d70",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": -433,
+          "x": -193,
+          "id": "refurbished_furniture:ceiling_light",
+          "y": -43,
+          "NodePos": "-52776559902763L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u987d",
+        "block": "minecraft:white_wall_banner[facing=south]",
+        "tag": {
+          "z": -452,
+          "Patterns": [
+            {
+              "Color": 8,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 0,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "gru"
+            },
+            {
+              "Color": 8,
+              "Pattern": "bo"
+            }
+          ],
+          "x": -124,
+          "id": "minecraft:banner",
+          "y": -55
+        }
+      },
+      {
+        "char": "k",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "iiiiiiiiiiiiiiii",
+      "       ii       ",
+      "        \u03db       ",
+      "Fc          ecC ",
+      "                ",
+      "Fb          adC ",
+      "                ",
+      "       ii       ",
+      "iiiiiiiiiiiiiiii",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "iiiiiiiiiiiiiiii",
+      "       ii       ",
+      "                ",
+      " Fe        ccC  ",
+      "                ",
+      " Fd        abC  ",
+      "                ",
+      "       ii       ",
+      "iiiiiiiiiiiiiiii",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "beeeacaeeeaecdcb",
+      "cbbebcbeeddacccc",
+      "cecbaebdedaccbdd",
+      "iiiiiiiiiiiiiiii",
+      "    i    i      ",
+      "  Fai    ieeC   ",
+      "    i    i      ",
+      "  Fci    iccC   ",
+      "    i    i      ",
+      "iiiiiiiiiiiiiiii",
+      "baeacadeddaadbda",
+      "bbcbbaecbbcebabb",
+      "cdcbbdecbeceaddb",
+      "acacbdaaaaadbbec",
+      "abeabcdedadacaea",
+      "aebcdbabeedeacec"
+    ],
+    [
+      " e          e   ",
+      "ac              ",
+      "baC  \u72f8zzz\u4ed7    n\u5e0c",
+      "aaacadaaacdcedab",
+      "iiiiiiiiiiiiiiii",
+      "   FciiiiceC    ",
+      "     iiii       ",
+      "   FaiiiideC    ",
+      "iiiiiiiiiiiiiiii",
+      "nc\u03dceaadacccbaaea",
+      " a\u592d  \u7a57AAA\u5a1c   \u54c0n\u049d",
+      "                ",
+      "          cAA\u6bb7  ",
+      " b        e\u4f2b\u4f2be\u6170 ",
+      " e\u563bnnn\u5c61\u5c61nnedce\u6dfb ",
+      " abacecebebbee\u7ef5\u563b"
+    ],
+    [
+      " a          b   ",
+      "db              ",
+      "\u5026\u8d5e            n ",
+      "chebea   bdeeadd",
+      "iiiiii   iiiiii ",
+      "    Fi   iC    i",
+      "    ai   ic    h",
+      "    Fi   iC    i",
+      "iiiiii   iiiiii ",
+      "ne\u4e3baad   decabcc",
+      " a\u4e22           n\u03db",
+      "                ",
+      "          b  \u5026  ",
+      " e        a\u5026\u5026 \u6170 ",
+      " a\u563bn\u5c61nnnnnb\u80c0  \u6dfb ",
+      " accdeedbdeehn\u7ef5\u563b"
+    ],
+    [
+      " d          d   ",
+      "ba\u4e22         h   ",
+      " \u9e45          h nh",
+      "a\u8058ecee   cacdaaa",
+      "\u6597\u94dciiii   iiiiii ",
+      "ii   F   C    ii",
+      "i   ci   ie    i",
+      "ii   F   C    ii",
+      "W\u03dciiii   iiiii\u03dc ",
+      " W\u4e3baba   bdcacWW",
+      "hd            nh",
+      " h              ",
+      " h        a     ",
+      "\u72f1e        c   \u6170 ",
+      "\u72f1d\u7b51\u7b51\u7b51\u7b51\u7b51\u7b51\u7b51hc   \u6dfb ",
+      "\u72f1dea\u9a70adcccbehn\u7ef5\u563b"
+    ],
+    [
+      "caaced\u80cc\u049ebebeeaab",
+      "aaeecbdbadedcdbc",
+      "ceecceacccdeddde",
+      "aceccbabadaaabba",
+      "cbeecccbedbdhaad",
+      "dd    FaC    ccd",
+      "ebcddbehcbaabdcb",
+      "bc    FaC    eda",
+      "W\u03dcebbcbcddadhW\u4e3be",
+      "aWWWWWWWWWWW\u80ccece",
+      "cdeedeeceddbbccc",
+      "bddabbaabeaaaecb",
+      "dadcdccbcebcabbd",
+      "baebbdcecedcbaae",
+      "ecceddbeeeeeddae",
+      "aeaddecbeabcbcbd"
+    ],
+    [
+      "ed\u8d30uuuuuuuuuFeh ",
+      "  uuuuuuuuuu\u9068eed",
+      "  uuuuuuuuuuu   ",
+      " euuuuuuuuuuu   ",
+      "ed\u5b9d\u5b9d\u5b9d\u5b9d\u821c \u4ead\u5b9d\u5b9d\u5b9d\u5b9dbea",
+      " a           d\u9aa4\u9769",
+      " h\u5b9d\u5b9d\u5b9d\u821c   \u4ead\u5b9d\u5b9d\u5b9dh\u51d1 ",
+      " d           b\u9aa4\u8212",
+      "ff\u5b9d\u5b9d\u5b9d\u5b9d\u821c \u4ead\u5b9d\u5b9d\u5b9d\u5b9ddce",
+      " fuuuuuuuuuuu   ",
+      "  uuuuuuuuuu    ",
+      "  uuuuuuuuuu\u8d2bdbb",
+      "bauuuuzzzuuuFah ",
+      "hch\u7b51\u7b51\u7b51eae\u7b51\u7b51\u7b51heR ",
+      "\u03decbe\u80ccbhhhcbbbdR ",
+      "cdhAA\u5a1cr\u6e832222heR "
+    ],
+    [
+      "ff           fh ",
+      "             fff",
+      "                ",
+      " f              ",
+      "ff           fff",
+      " f           f  ",
+      " h           h  ",
+      " f           f  ",
+      "ff           fff",
+      " f              ",
+      "                ",
+      "             fff",
+      "ff           fh ",
+      "hfh   zzz   hf  ",
+      "\u541dfff\u72f1febafffff\u4e22 ",
+      "ffh      \u8a79  hf\u4e22 "
+    ],
+    [
+      "ff           fh ",
+      " h           fff",
+      " h           h  ",
+      " f           h  ",
+      "ff           fhf",
+      " f           f  ",
+      " h           h  ",
+      " f           f  ",
+      "ff           fhf",
+      " f           h  ",
+      " h           h  ",
+      " h           fff",
+      "ff           fh ",
+      "hfh         hf  ",
+      " fff\u6f2bfzzzfffff  ",
+      "hfh         hf  "
+    ],
+    [
+      "aabeab   dadbdab",
+      "eebaddeeaceadcee",
+      "ebbbceeedebeeced",
+      "eebecdbeeadcecee",
+      "acdceaceeddbbdac",
+      "eebeaaddbeeacbec",
+      "hhccdhhhaachhhda",
+      "aaeadaacccdaebbd",
+      "bcbacaedeaadbbce",
+      "ecebdbbcaddabcca",
+      "cadbacabebdebbac",
+      "cdbdcd   bedcaab",
+      "dbcbbd   daecdeb",
+      "eaddbe   dcbbcac",
+      "daacbc   cdadcea",
+      "ceaedazzzbbbbcca"
+    ],
+    [
+      " \u5238\u68a8f \u505c   \u505c f\u6ee8\u5435 \u5435",
+      "\u5238\u5238\u6627f \u8bf1\u5b9d\u5b9d\u5b9d\u80a2 f\u6ee8\u5435\u5435 ",
+      "\u5238\u7cfb\u7cfbf       f\u6ee8\u5201 \u5435",
+      "\u7cfb\u7cfbhfh     hf\u6ee8 ea",
+      "bcdabbdb  dccdbb",
+      "    afc         ",
+      "                ",
+      "    c\u76f8b         ",
+      "cbbaeeab  baeeea",
+      "\u03dd\u672dmh       hh Pf",
+      "mmmf \u7504\u5b9d\u5b9d\u5b9d\u5f77 fh Pf",
+      "\u03dd\u672dmf \u505c   \u505c fh\u8650Pf",
+      "mmmf \u505c   \u505c ff   ",
+      "\u03dd\u672dmf \u505c   \u505c f\u5a18   ",
+      "mmmf \u505c   \u505c f\u8be2   ",
+      "\u03dd\u672dmf \u810f   \u810f ff   "
+    ],
+    [
+      "   f       f\u536b\u7fc1  ",
+      "   f       f\u536b\u7fc1  ",
+      "  \u6627f       f\u536b\u7fc1\u552c\u552c",
+      " \u6627hfh     hf\u536b\u7fc1\u796d\u796d",
+      "ffffffff  ffffff",
+      "    dfc         ",
+      "                ",
+      "   \u62d4\u049e\u76f8W\u5154        ",
+      "ffffffff  ffffff",
+      "   h       hh Fh",
+      "   f       fh Fh",
+      "   f       fh\u7a83Fh",
+      "   f       ff   ",
+      "   f       f\u5a18   ",
+      "   f       f\u8be2   ",
+      "   f       ff   "
+    ],
+    [
+      "   f       f\u536b   ",
+      "   f       f\u536b   ",
+      "   f       f\u536b   ",
+      "  hfh     hfh   ",
+      "ffffffffhhffffff",
+      "    bba         ",
+      "    eda         ",
+      "    bac         ",
+      "ffffffffhhffffff",
+      " \u6251hh       hh Pf",
+      "   f       fh Pf",
+      " \u5242 f       fh\u7199Pf",
+      "   f       f    ",
+      " \u5242 f       f    ",
+      "   f       f    ",
+      " \u5242 f       f    "
+    ],
+    [
+      "beeadcdcbdacbbdd",
+      "eeabbbccbccebbeb",
+      "ebddddaddcaebcbc",
+      "ecceccaabadeabca",
+      "bcbdbcbebecbabcb",
+      "deebebcdebaccaec",
+      "aababcbbbcaeedbb",
+      "eabcaceadbdbddbc",
+      "aedabdecbadddacc",
+      "abcbdaaeaebeabbb",
+      "eeaabdccbbdedcce",
+      "bdeeecacdeccbbdb",
+      "bdebebcecabcaced",
+      "hcccaddadbbaeeec",
+      "bcdcaaeddebdcdeb",
+      "adaebdabeeaedbee"
+    ],
+    [
+      "\u03de  \u6f8e\u51fbf\u8fc1mm\u5200m\u5200m\u5200m\u5200",
+      "\u03de  fff\u8fc1mm\u5200m\u5200m\u5200m\u5200",
+      "   \u6f8e\u53f9f\u8fc1mm\u5200m\u5200m\u5200m\u5200",
+      "     f\u8fc1mm\u5200m\u5200m\u5200m\u5200",
+      "ecedcdeeccbdebcd",
+      "    afe         ",
+      "                ",
+      "    b\u76f8d         ",
+      "cdecbbbcdccccddc",
+      "\u6ce8\u5751   f\u7a77xxxxxxxxx",
+      "ff  \u03def\u7a77x\u5ef7\u7a77x\u5ef7\u7a77xxx",
+      "\u6ce8\u5751  \u03def\u7a77x\u5ef7\u7a77x\u5ef7\u7a77xx\u6b47",
+      "ff  \u03def\u7a77x\u5ef7\u7a77x\u5ef7\u7a77xx\u541d",
+      "\u6ce8\u5751  \u03def\u7a77x\u5ef7\u7a77x\u5ef7\u7a77xx\u541d",
+      "ff  \u03def\u7a77x\u5ef7\u7a77x\u5ef7\u7a77xx\u9e7f",
+      "\u03de\u5751  \u03def\u7a77x\u5ef7\u7a77x\u5ef7\u7a77xx\u6ca6"
+    ],
+    [
+      "\u7fc1  \u7942 fp         ",
+      "\u7fc1  fffp         ",
+      "   \u7942 fp         ",
+      "     f\u7a77         ",
+      "ffffffffffffffff",
+      "    bfe         ",
+      "                ",
+      "   \u9b45\u049e\u76f8W\u5154        ",
+      "ffffhfffffffffff",
+      " \u4fa3   f\u836f         ",
+      "ff  \u6db2f\u836f \u5bbd\u836f \u5bbd\u836f   ",
+      " \u4fa3  \u6db2f\u836f \u5bbd\u836f \u5bbd\u836f   ",
+      "ff  \u6db2f\u836f \u5bbd\u836f \u5bbd\u836f   ",
+      " \u4fa3  \u6db2f\u836f \u5bbd\u836f \u5bbd\u836f   ",
+      "ff  \u6db2f\u836f \u5bbd\u836f \u5bbd\u836f   ",
+      "3\u4fa3  \u6db2f\u836f \u5bbd\u836f \u5bbd\u836f   "
+    ],
+    [
+      "\u739b  3\u6db2fp         ",
+      "\u739b \u4ff1fhfp         ",
+      "   3\u6db2fp         ",
+      "     f\u7a77\u8282 \u8282 \u684c \u5145 \u8282",
+      "ffffffffffffffff",
+      "\u5145  \u8d70dcc     \u5145   ",
+      "    eda         ",
+      "\u5145  \u8282aba     \u5145   ",
+      "ffffhfffffffffff",
+      "\u7fc1\u6f2b\u987d\u987d\u987df\u5145         ",
+      "hf\u739b \u4ff1f          ",
+      "\u7fc1\u6f2b  \u4ff1f          ",
+      "hf\u739b \u4ff1f          ",
+      "\u7fc1\u6f2b  \u4ff1f          ",
+      "hf\u739b \u4ff1f          ",
+      " \u6f2b  \u4ff1f\u8282         "
+    ],
+    [
+      "deaabhhcccaeeeab",
+      "bedabacchheeacdd",
+      "eeebbebbedbhhbbe",
+      "cacadbececbddbhh",
+      "dcdbddcdcdebeecd",
+      "eaeaeebbbcbeaaab",
+      "hhdcdhhhcabhhhcd",
+      "daeeebeceddceace",
+      "dcaeecedccdceaea",
+      "acdbbdaaebdabdhh",
+      "edeccddbabehhcea",
+      "ddbcaeddhhccdacb",
+      "ccdaahhbbccccbed",
+      "cchhdeebcecaceea",
+      "hbbaddbddcdcdceb",
+      "beddebbadbcedaab"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "bceacdbcbcccaabe",
+      "bdaaedbedceddecc",
+      "deebcbaceedcdcde",
+      "eeebbdacbccedadc",
+      "ebbcdaecdebbaaca",
+      "bdceedebbdeaecae",
+      "hkadckhkbaakhkba",
+      "adecdeccaaebeabb",
+      "cbbadeadcbdeecac",
+      "ecbcabeaeaebddea",
+      "aacaddebeaeddbda",
+      "ddecaaeabddebabb",
+      "adeaebccdaeebcac",
+      "cdcbceddeceebceb",
+      "kkkkkkkkkkkkkkkk",
+      "cabceaacdadeddbb"
+    ],
+    [
+      "lg  ggjj  ggjggl",
+      "g g   gljgjg   g",
+      " g  g gg  l gg g",
+      "gg gj  jggg gjjg",
+      "ggg g jjggg    g",
+      "ggggjjlgjgggg   ",
+      "j gjlgglgjj g gj",
+      " gggjggjgjjggjgg",
+      " gg g  ggg g jg ",
+      " g  gj ggjjl  gg",
+      "gjg ljjgsgg    j",
+      " g  g g ljlggggl",
+      " jg 0gg gj j  j ",
+      "ljg sljggg lgjls",
+      "gjgjl g  gljjl g",
+      "ggsl g ggg   ggg"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

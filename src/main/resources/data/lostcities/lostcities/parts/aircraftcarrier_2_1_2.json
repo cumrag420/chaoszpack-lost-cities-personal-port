@@ -1,0 +1,216 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u5211",
+        "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=middle]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "\u591c",
+        "block": "minecraft:blue_carpet"
+      },
+      {
+        "char": "\u8d4f",
+        "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=middle]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u56ca",
+        "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=corner_right]"
+      },
+      {
+        "char": "\u9e23",
+        "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=middle]"
+      },
+      {
+        "char": "\u94a9",
+        "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=corner_left]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u672a",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": 948,
+          "x": -513,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-141012362379147L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u7236",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 953,
+          "x": -457,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-125619199569803L",
+          "Connections": [
+            "L"
+          ]
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "             edc",
+      "         ebdab  ",
+      "     ddead fg   "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "            ebdb",
+      "        bbdebg  ",
+      "    deadeg fg   ",
+      "cbebag     fg   "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "           eeccb",
+      "       cbccbdbac",
+      "   ececbdcdbeace",
+      "bceecaaeabbbeddc",
+      "cdcebaaaacadbaab"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "               b",
+      "          aceddb",
+      "      cbeab\u5211u\u591c\u8d4f\u591c",
+      "  abaaaurur\u56ca\u9e23\u9e23\u94a9u",
+      "ccd   f\u591cu\u591cu\u591cu\u591cu\u591c",
+      "       ururururu",
+      "       \u591cu\u591cu\u591cu\u591ckk"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "               d",
+      "          deeeaa",
+      "      acdde     ",
+      "  acdea         ",
+      "cea   f         ",
+      "                ",
+      "              kk"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "              dd",
+      "         eabecbf",
+      "     aceaaffffff",
+      " abebaffggf \u672a\u672a  ",
+      "ccg   f\u7236        ",
+      "      f         ",
+      "      f         ",
+      "      f       kk"
+    ]
+  ]
+}

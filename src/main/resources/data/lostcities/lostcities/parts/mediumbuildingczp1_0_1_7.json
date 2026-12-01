@@ -1,0 +1,202 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03bc",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03b0",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+      },
+      {
+        "char": "\u03fc",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]"
+      },
+      {
+        "char": "\u0446",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03b4",
+        "block": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u040e",
+        "block": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03e0",
+        "block": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0428",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "\u0443",
+        "block": "minecraft:oak_log[axis=x]"
+      },
+      {
+        "char": "\u03e2",
+        "block": "minecraft:oak_log[axis=y]"
+      },
+      {
+        "char": "\u048e",
+        "block": "minecraft:oak_log[axis=z]"
+      },
+      {
+        "char": "\u04b9",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03ae",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03de",
+        "block": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u048b",
+        "block": "minecraft:rail[shape=south_east,waterlogged=false]"
+      },
+      {
+        "char": "\u0491",
+        "block": "minecraft:rail[shape=south_west,waterlogged=false]"
+      },
+      {
+        "char": "\u04c5",
+        "block": "minecraft:rail[shape=north_east,waterlogged=false]"
+      },
+      {
+        "char": "\u04bb",
+        "block": "minecraft:rail[shape=north_west,waterlogged=false]"
+      },
+      {
+        "char": "\u0417",
+        "block": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u04a1",
+        "block": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "       \u03bc      \u03b0 ",
+      "       \u03bc     \u03fc  ",
+      "       \u03bc   \u03b0 \u03fc  ",
+      "       \u0446        ",
+      "                ",
+      "      \u03b4\u040e\u03e0\u03b4   \u0428\u0428 ",
+      "     \u03b4\u03e0\u0443\u03e2\u03e0   \u0428\u0428 ",
+      "      \u03b4\u03e0\u048e\u03e0      ",
+      "       \u03b4\u03e0   \u04b9\u03ae\u03ae\u03ae",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      \u03b4\u03e0\u03b4\u03de   \u048b\u0491 ",
+      "     \u03b4\u03e0\u03e2\u03e0\u03b4\u03de  \u04c5\u04bb ",
+      "     \u03b4\u03e0\u0443\u03e2\u03e0      ",
+      "     \u03de\u03b4\u03e0\u03e0\u03b4      ",
+      "      \u03de         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      \u03de\u03b4\u03de       ",
+      "     \u03de\u03b4\u03e0\u03b4\u03de      ",
+      "     \u03de\u03b4\u03e0\u03e0\u03b4      ",
+      "     \u0417\u03de\u03b4\u03b4       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       \u03de        ",
+      "      \u03de\u03b4        ",
+      "     \u0417\u03de\u03b4        ",
+      "      \u0417\u03de\u03de       ",
+      "        \u0417       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      \u0417\u03de        ",
+      "       \u0417        ",
+      "       \u04a1        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

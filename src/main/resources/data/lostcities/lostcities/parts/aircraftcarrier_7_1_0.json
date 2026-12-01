@@ -1,0 +1,273 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:observer[facing=south,powered=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u8083",
+        "block": "minecraft:redstone_ore[lit=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "\u624b",
+        "block": "minecraft:observer[facing=down,powered=false]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "\u56de",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u6e58",
+        "block": "minecraft:water[level=6]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u96c1",
+        "block": "minecraft:water[level=5]"
+      },
+      {
+        "char": "\u6296",
+        "block": "minecraft:water[level=4]"
+      },
+      {
+        "char": "\u761f",
+        "block": "minecraft:water[level=3]"
+      },
+      {
+        "char": "\u7f69",
+        "block": "minecraft:water[level=2]"
+      },
+      {
+        "char": "\u0497",
+        "block": "minecraft:water[level=1]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:water[level=8]"
+      },
+      {
+        "char": "\u6398",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=up]"
+      },
+      {
+        "char": "\u9716",
+        "block": "minecraft:redstone_block"
+      },
+      {
+        "char": "\u611a",
+        "block": "minecraft:sticky_piston[extended=false,facing=west]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:observer[facing=east,powered=false]"
+      },
+      {
+        "char": "\u722a",
+        "block": "minecraft:player_wall_head[facing=south]",
+        "tag": {
+          "z": 936,
+          "x": -443,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 104
+        }
+      },
+      {
+        "char": "\u03d1",
+        "block": "minecraft:birch_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 953,
+          "x": -527,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 112,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Workshop\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u5c3f",
+        "block": "minecraft:repeater[delay=1,facing=east,locked=false,powered=false]"
+      },
+      {
+        "char": "\u987d",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u8682",
+        "block": "minecraft:sticky_piston[extended=false,facing=east]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        \u03d4       ",
+      "        \u03d4       ",
+      " accabbc\u03d4c      ",
+      "bdccadad\u8083cac    ",
+      "ebddbbadcdecadda",
+      "aadbcdbbbeedbbaa",
+      "bababaeebaaecacc"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "   abddc\u624b       ",
+      "bebbbbabaddb    ",
+      "bgcbebbdagaeb   ",
+      "djjjjjjj\u56deje\u6e58add ",
+      "cjwjwjwjwjd\u96c1\u6296bcd",
+      "bjjjjjjjjjc\u6296\u761f\u7f69\u0497\u7f69",
+      "cjjjjjjjjjd\u761f\u7f69\u0497m\u0497"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "  ccdcadda      ",
+      "bea\u6398 \u9716\u611aO\u624bbaaa   ",
+      "aedaccddeac ba  ",
+      "eg\u722a \u722a \u722a \u03d1ge  bcc",
+      "d         e    a",
+      "a         e     ",
+      "a         c     ",
+      "a         a   m\u03d4"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        e       ",
+      " dadebaaecd     ",
+      "bag      gdbcc  ",
+      "\u5c3f\u987d\u987d     \u611a\u8682c  ce ",
+      "aeaeacdbbee  gea",
+      "dg       ge    g",
+      "b         a     ",
+      "a         d     ",
+      "e         d     ",
+      "b         e   \u0497 "
+    ]
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:blue_concrete"
+      },
+      {
+        "char": "\u0405",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 471,
+          "x": 31,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 138,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Birch logs\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u04a7",
+        "block": "minecraft:oak_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 463,
+          "x": 74,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 138,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Aisle 6\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u6ca1",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u5929",
+        "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u4ed6",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "g\u0405     \u04a7gggggg\u0405 ",
+      "gj     lg\u6ca1gg\u6ca1g  ",
+      "g       g\u6ca1gg\u6ca1gj ",
+      "gj     lggggggj ",
+      "gj      gggggg  ",
+      "gj      g\u6ca1gg\u6ca1gj ",
+      "g      lg\u6ca1gg\u6ca1g  ",
+      "gj     lggggggj ",
+      "gj     lgggggg  ",
+      "g       g\u6ca1gg\u6ca1g  ",
+      "g      lg\u6ca1gg\u6ca1gj ",
+      "g       ggggggj ",
+      "gj     lggggggj ",
+      "gj     lg\u6ca1gg\u6ca1gj ",
+      "gj      g\u6ca1gg\u6ca1g  ",
+      "g\u0405     \u04a7gggggg\u0405 "
+    ],
+    [
+      "O       O    O  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "O       O    O  "
+    ],
+    [
+      "O       O    O  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "O       O    O  "
+    ],
+    [
+      "O       O    O  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "O       O    O  "
+    ],
+    [
+      "O       O    O  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "O       O    O  "
+    ],
+    [
+      "t\u5929ttttttt\u5929tttttt",
+      " t       t      ",
+      " t       t      ",
+      "v\u4ed6  vv   t  v v ",
+      " \u4ed6     v t v    ",
+      " t       t      ",
+      " \u4ed6v  v  v\u4ed6  v   ",
+      " t       t      ",
+      "t\u5929ttttttt\u5929tt\u4ed6ttt",
+      " t       t  vv  ",
+      " t    vv t    v ",
+      " t v  v  t vvv v",
+      " t    v vt v  v ",
+      " \u4ed6v vv   t     v",
+      " t  v    t  v   ",
+      "Ot      Ot   O  "
+    ]
+  ]
+}

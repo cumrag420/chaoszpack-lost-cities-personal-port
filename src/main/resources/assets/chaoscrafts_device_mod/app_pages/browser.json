@@ -1,0 +1,54 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/browser_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Browser - Web & Docs",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Open web pages from the device and read their text in-game.",
+    {
+      "heading": "Features",
+      "color": "#58A6FF",
+      "scale": 1.1
+    },
+    {
+      "bullet_list": [
+        "Enter an HTTPS URL and press **Go**",
+        "Fetch page text over the network",
+        "Strip HTML tags before display",
+        "6-second request timeout",
+        "Keyboard and mouse input"
+      ]
+    },
+    {
+      "hr": true
+    },
+    {
+      "heading": "How to Use",
+      "color": "#3FB950",
+      "scale": 1.1
+    },
+    "Enter a full URL (for example, {#3FB950}https://example.com{/}) and press {#BC8CFF}Go{/}.",
+    "The page is fetched in the background, then shown as plain text.",
+    {
+      "spacer": 6
+    },
+    {
+      "section": {
+        "title": "Technical Details",
+        "content": [
+          {
+            "bullet_list": [
+              "Uses Java's HttpClient",
+              "Requests run on a background thread",
+              "Extracts readable text from HTML"
+            ]
+          },
+          "{#FF6B6B}Experimental app. Enable experimental apps in the config to use it.{/}"
+        ]
+      }
+    }
+  ]
+}

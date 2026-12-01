@@ -1,0 +1,297 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:observer[facing=east,powered=false]"
+      },
+      {
+        "char": "\u0476",
+        "block": "minecraft:chest[facing=south,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 940,
+          "x": -437,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 115,
+          "Items": []
+        }
+      },
+      {
+        "char": "k",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u0495",
+        "block": "minecraft:chest[facing=south,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 942,
+          "x": -502,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 112,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03d6",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u5632",
+        "block": "minecraft:dark_oak_door[facing=east,half=lower,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u5582",
+        "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u62ac",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u8fd4",
+        "block": "minecraft:gray_bed[facing=south,occupied=false,part=foot]",
+        "tag": {
+          "z": 962,
+          "x": -415,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 105
+        }
+      },
+      {
+        "char": "\u4fac",
+        "block": "minecraft:gray_bed[facing=south,occupied=false,part=head]",
+        "tag": {
+          "z": 963,
+          "x": -413,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 105
+        }
+      },
+      {
+        "char": "\u4e61",
+        "block": "minecraft:ladder[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u624b",
+        "block": "minecraft:observer[facing=down,powered=false]"
+      },
+      {
+        "char": "\u5954",
+        "block": "minecraft:tripwire_hook[attached=false,facing=south,powered=false]"
+      },
+      {
+        "char": "\u67c4",
+        "block": "minecraft:dark_oak_door[facing=east,half=upper,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u6ecb",
+        "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u997c",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u5bb6",
+        "block": "minecraft:white_wall_banner[facing=south]",
+        "tag": {
+          "z": 939,
+          "Patterns": [
+            {
+              "Color": 8,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 0,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "gru"
+            },
+            {
+              "Color": 8,
+              "Pattern": "bo"
+            }
+          ],
+          "x": -499,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 117
+        }
+      },
+      {
+        "char": "\u6062",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u80de",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u71c3",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "hh       hh     ",
+      "hhhhhhhhhhhhhhhh",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "hh       hh     ",
+      "hhhhhhhhhhhhhhhh",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "hhhhhhhhhhhhhhhh",
+      "ecbdaddbdbbcacce",
+      "cecdbcbaebeeddab",
+      "edbcadeedcdcaabc",
+      "ccdabeceaaeabdcb",
+      "beaabdcdcba     ",
+      "ecacabcee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "ccebceeOOOOOOOOO",
+      "\u0476kk\u0495\u0476kka\u03d6\u03d6\u03d6\u03d6\u03d6\u03d6\u03d6\u03d6",
+      "       \u5632        ",
+      "       d   c\u5582b\u5582e",
+      "\u62ac \u62ac \u62ac \u62acd\u5582b\u5582e\u03d6a\u03d6b",
+      "\u8fd4 \u8fd4 \u8fd4 \u8fd4d\u03d6d\u03d6deadb",
+      "\u4fac\u4e61\u4fac\u4e61\u4fac\u4e61\u4facaaee     ",
+      "cbabccb         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "acacdee\u624bdabdaacc",
+      " kk  kka\u5954\u5954\u5954\u5954\u5954\u5954\u5954\u5954",
+      "       \u67c4        ",
+      "       e   c\u6ecbb\u6ecbb",
+      "\u62ac \u62ac \u62ac \u62acd\u6ecba\u6ecbbPdPe",
+      "\u8fd4 \u8fd4 \u8fd4 \u8fd4d\u997cc\u997cddbdb",
+      "\u4fac\u4e61\u4fac\u4e61\u4fac\u4e61\u4faccaedce   ",
+      "accbcecbc       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "OOOOOOO\u624beddaedca",
+      "gkkggkkc\u5bb6\u5bb6\u5bb6\u5bb6\u5bb6\u5bb6\u5bb6\u5bb6",
+      "      \u6062e   \u80de \u80de \u80de",
+      "      \u6062c \u80de b\u71c3e\u71c3d",
+      "\u62ac \u62ac \u62ac \u62acc\u71c3d\u71c3g g g",
+      "\u8fd4 \u8fd4 \u8fd4 \u8fd4e g gcdde",
+      "\u4fac\u4e61\u4fac\u4e61\u4fac\u4e61\u4facgdedba   ",
+      "bdagbd ce       ",
+      "cb              ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:light_blue_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0429",
+        "block": "refurbished_furniture:spruce_drawer[facing=east,left=true,open=false,right=false]",
+        "loot": "suburbanloot",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -402,
+          "y": -59,
+          "Items": [],
+          "z": -157,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "B",
+        "block": "minecraft:stripped_oak_wood[axis=y]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6709",
+        "block": "doomsday_decoration:door_5[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u037a",
+        "block": "minecraft:spruce_button[face=floor,facing=west,powered=false]"
+      },
+      {
+        "char": "\u043a",
+        "block": "refurbished_furniture:spruce_drawer[facing=east,left=false,open=false,right=true]",
+        "loot": "suburbanloot",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -400,
+          "y": -55,
+          "Items": [],
+          "z": -185,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "\u03df",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0386",
+        "block": "minecraft:spruce_button[face=floor,facing=south,powered=false]"
+      },
+      {
+        "char": "\u048c",
+        "block": "doomsday_decoration:door_5[facing=south,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u04b6",
+        "block": "doomsday_decoration:lockers[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u53ea",
+        "block": "doomsday_decoration:washbasin[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u04d9",
+        "block": "doomsday_decoration:washingmachine[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u7528",
+        "block": "doomsday_decoration:closestool[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u610f",
+        "block": "doomsday_decoration:door_5[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u04c8",
+        "block": "doomsday_decoration:door_5[facing=south,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u5de5",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0490",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u037d",
+        "block": "create:oak_window_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03cd",
+        "block": "minecraft:oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:oak_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:brick_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cb \u0429BG          ",
+      "\u6709\u037a \u043ac           ",
+      "c\u03df\u0386bc           ",
+      "cc\u048ccc           ",
+      "c\u04b6\u0386\u53eacG          ",
+      "c\u04d9 \u7528cG          ",
+      "ccccB           ",
+      " DD             ",
+      "      b         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "c   BG          ",
+      "\u610f   c           ",
+      "c   cG          ",
+      "cc\u04c8ccG          ",
+      "c   c           ",
+      "c   c           ",
+      "ccccBG          ",
+      "  D D           ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "c   B           ",
+      "\u5de5   c           ",
+      "c   cG          ",
+      "cc\u0490cc           ",
+      "c   c           ",
+      "c   c           ",
+      "cc\u037dcB           ",
+      " \u03cd D            ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "cdddBq          ",
+      "cdddcq          ",
+      "cdddcq          ",
+      "cccccq          ",
+      "cdddcq          ",
+      "cdddcq          ",
+      "ccccBq          ",
+      "\u0373\u0373\u0373\u0373qq          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  qupt          ",
+      "  qppt          ",
+      "  qup           ",
+      "  qppt          ",
+      "  qpp           ",
+      "  qup           ",
+      "cccup           ",
+      "  qup           ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "qu              ",
+      "qup             ",
+      "qupt            ",
+      "qpp             ",
+      "qp              ",
+      "qp t            ",
+      "cupt            ",
+      "qup             ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

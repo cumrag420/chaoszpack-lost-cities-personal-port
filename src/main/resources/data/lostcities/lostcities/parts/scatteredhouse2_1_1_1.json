@@ -1,0 +1,294 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u0376",
+        "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u040a",
+        "block": "minecraft:oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:oak_leaves[distance=3,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0444",
+        "block": "minecraft:oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "\u03a4",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u0372",
+        "block": "minecraft:oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:oak_leaves[distance=4,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:oak_log[axis=z]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:oak_log[axis=y]"
+      },
+      {
+        "char": "\u03c9",
+        "block": "minecraft:oak_log[axis=x]"
+      },
+      {
+        "char": "\u03db",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0410",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03ec",
+        "block": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03cf",
+        "block": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:oak_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 329,
+          "x": 138,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 144,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"West Side\"}",
+              "{\"text\":\"Watch\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u03cc",
+        "block": "minecraft:oak_leaves[distance=5,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03c8",
+        "block": "minecraft:oak_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u0453",
+        "block": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0375",
+        "block": "minecraft:crafting_table"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u042b",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03c7",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u03f7",
+        "block": "minecraft:oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03c5",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u03e2",
+        "block": "minecraft:oak_fence[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:oak_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03f0",
+        "block": "minecraft:oak_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u041a",
+        "block": "minecraft:oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u046b",
+        "block": "minecraft:brick_slab[type=top,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "  a   d\u0376        ",
+      "  adddd\u0376        ",
+      " \u040aa\u0376\u0376\u0376\u0376\u0376lm      ",
+      "\u0444ca\u03a4  ml\u0372lm     ",
+      "aaa oml\u0372\u03ca\u0372l     ",
+      "\u0376\u0376  oml\u0372\u03ca\u0372l     ",
+      "   oml\u0372\u03ca\u0372lm     ",
+      "  oml\u0372\u0372h\u0372lm     ",
+      "   l\u0372\u03c9\u03c9\u0372lm      ",
+      "     \u0372\u0372lmo      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  a\u0376\u0376\u03db\u0410         ",
+      "  a\u03a4 \u0410          ",
+      "  a\u03a4   mlm      ",
+      " \u03eca\u03a4  ml\u0372l      ",
+      "hha  \u03cfl\u0372\u03ca\u0372l     ",
+      "\u03a3\u03a3    ml\u0372lm     ",
+      "    oml\u0372\u03c9\u0372l     ",
+      "   oml\u0372h\u0372lm     ",
+      "   ml\u0372\u0372\u0372lmo     ",
+      "   omlllmo      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  a\u03a4            ",
+      "  a\u03a4            ",
+      "  a\u03a4   om       ",
+      " \u03eca\u03a4  omlm      ",
+      "hha  \u03cfml\u0372l      ",
+      "\u03a3\u03a3    l\u0372l\u0372l     ",
+      "    ml\u0372\u03ca\u0372\u03c9\u03ec     ",
+      "   oml\u0372h\u03c9\u0372l     ",
+      "   omll\u0372\u0372l      ",
+      "   \u03ccomml        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "aaa             ",
+      "aaa             ",
+      "aaa    \u03cco       ",
+      "aaa   \u03ccomo      ",
+      "aaa  \u03cfomlm      ",
+      "\u03c8\u03c8\u03c8  omlml      ",
+      "     ml\u0372l\u0372\u0453     ",
+      "     l\u0372h\u0372l      ",
+      "    oml\u0372lm      ",
+      "     o          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "\u0375 ai            ",
+      "  ai \u042b          ",
+      "  ai\u03dbj          ",
+      " \u03c7ai\u0376j  o       ",
+      "aaai\u0376\u03f7\u03ccomo      ",
+      "\u03c5\u03c5\u03e2\u03d4\u03d4\u03ccomom      ",
+      "\u0371\u0371\u03f0  omlml      ",
+      "     ml\u0372lm      ",
+      "     omlmo      ",
+      "      omo       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  i             ",
+      "  i             ",
+      "  i             ",
+      "  i             ",
+      "aai  \u041a          ",
+      "\u03c5\u046b\u03d4\u0371\u0371\u03f0\u03cco\u03cc       ",
+      "     \u03ccomom      ",
+      "     omlmo      ",
+      "     \u03ccomo\u03cc      ",
+      "      \u03cco\u03cc       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

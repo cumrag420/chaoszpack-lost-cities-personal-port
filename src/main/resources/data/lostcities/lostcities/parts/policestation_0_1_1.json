@@ -1,0 +1,397 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u037d",
+        "block": "minecraft:petrified_oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:spruce_planks"
+      },
+      {
+        "char": "\u037a",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=true]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u0374",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u0411",
+        "block": "refurbished_furniture:computer[facing=south,powered=false]",
+        "tag": {
+          "z": 339,
+          "x": 70,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:computer",
+          "y": 138,
+          "NodePos": "19241454874762L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "n",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u0388",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03ed",
+        "block": "refurbished_furniture:computer[facing=north,powered=false]",
+        "tag": {
+          "z": 341,
+          "x": 57,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:computer",
+          "y": 138,
+          "NodePos": "15668042092682L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u039d",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "\u037b",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "\u043c",
+        "block": "minecraft:oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "\u03f7",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": 346,
+          "x": 62,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 140,
+          "NodePos": "17042431647884L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u03df",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03de",
+        "block": "minecraft:oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03fc",
+        "block": "minecraft:oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03fa",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "\u040f",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03da",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": 334,
+          "x": 74,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 141,
+          "NodePos": "20340966482061L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u03f1",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03e2",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:daylight_detector[inverted=false,power=0]",
+        "tag": {
+          "z": 337,
+          "x": 75,
+          "ForgeCaps": {},
+          "id": "minecraft:daylight_detector",
+          "y": 145
+        }
+      },
+      {
+        "char": "\u03e3",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u03f5",
+        "block": "minecraft:oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u037f",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u03dc",
+        "block": "minecraft:oak_trapdoor[facing=east,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03d8",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03fd",
+        "block": "minecraft:oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u043d",
+        "block": "minecraft:white_wall_banner[facing=south]",
+        "tag": {
+          "z": 351,
+          "Patterns": [
+            {
+              "Color": 11,
+              "Pattern": "cs"
+            },
+            {
+              "Color": 11,
+              "Pattern": "mr"
+            },
+            {
+              "Color": 0,
+              "Pattern": "mc"
+            }
+          ],
+          "x": 62,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 141
+        }
+      },
+      {
+        "char": "\u03bb",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03be",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03c9",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u03d1",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 347,
+          "x": 52,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 143,
+          "NodePos": "14293652582543L",
+          "Connections": [
+            "L"
+          ]
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "  re\u037d  z\u037a\u037az   \u038ap",
+      "  rk\u0374  z     \u038a  ",
+      "   e\u037d  z  z  o  ",
+      "   k\u0374  \u037a \u0411\u037a  o  ",
+      "   n         \u0388 l",
+      "   B   z \u03edz   \u039d ",
+      "   B   \u037a  z     ",
+      "   B   \u037a        ",
+      "   B   \u037a\u037a\u037az     ",
+      "   n            ",
+      "   k            ",
+      "   k\u0388ll     \u0374\u0374  ",
+      "   ien\u037b\u037b\u037b\u037b\u037b\u037bncn\u043c",
+      "              i ",
+      "    ia          ",
+      "    ha          "
+    ],
+    [
+      "  rn\u037d         \u038ap",
+      "  rk\u0374        \u038a  ",
+      "   k\u037d        o  ",
+      "   k\u0374        o  ",
+      "   n         \u0388 l",
+      "   B          \u039d ",
+      "   B            ",
+      "   B            ",
+      "   B            ",
+      "   n            ",
+      "   n            ",
+      "   k\u0388ll     \u0374\u0374  ",
+      "   hkn\u037b\u037b\u037b\u037b\u037b\u037benf\u037b",
+      "              a ",
+      "    ii          ",
+      "    aa          "
+    ],
+    [
+      "  rk\u037d         \u038ap",
+      "   k\u0374        \u038a  ",
+      "   f\u037d        o  ",
+      "   k\u0374        o  ",
+      "   k         \u0388 l",
+      "   B          \u039d ",
+      "   B            ",
+      "   B            ",
+      "   B            ",
+      "   n            ",
+      "   g          \u03f7 ",
+      "   g\u0388ll     \u037d\u037d\u03df ",
+      "   ikn\u037b\u037b\u037b\u037b\u037b\u037bnnen",
+      "            \u03de fe",
+      "    ah      \u03fc \u03fa ",
+      "    ah          "
+    ],
+    [
+      "  rd\u037d         \u038ap",
+      "   b\u037d        \u038a  ",
+      "   f\u037d        o  ",
+      "   k\u037d        o  ",
+      "   a\u040f\u03da       \u0388 l",
+      "   i          \u039d ",
+      "   h            ",
+      "   a            ",
+      "   h            ",
+      "   h            ",
+      "   n          \u03f1 ",
+      "   n\u0388ll       \u03e2 ",
+      "   inhhhihhkkcnn",
+      "            \u0373  \u03e3",
+      "    ai     \u03f5\u037f\u03dc\u03d8 ",
+      "    ai      \u03fd \u043d "
+    ],
+    [
+      "   c          \u038ap",
+      "   k         \u038a  ",
+      "   g         o  ",
+      "   g         o  ",
+      "   k\u03bb\u03be       \u0388 l",
+      "   n          \u039d ",
+      "   c            ",
+      "   k            ",
+      "   k            ",
+      "   f            ",
+      "   k            ",
+      "   k            ",
+      "   ifndkkknckkn\u037b",
+      "                ",
+      "    ih          ",
+      "    ha          "
+    ],
+    [
+      "   b          \u038ap",
+      "   n         \u038a  ",
+      "   b         o  ",
+      "   k         o  ",
+      "   n         \u0388 l",
+      "   k          \u039d ",
+      "   k            ",
+      "   k            ",
+      "   c            ",
+      "   g            ",
+      "   \u03c9            ",
+      "   k\u03d1           ",
+      "   hnkkkkcgnngn\u037b",
+      "                ",
+      "    hh          ",
+      "    ii          "
+    ]
+  ]
+}

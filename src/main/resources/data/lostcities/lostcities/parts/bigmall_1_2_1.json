@@ -1,0 +1,379 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6211",
+        "block": "minecraft:white_wool"
+      },
+      {
+        "char": "9",
+        "block": "minecraft:red_wool"
+      },
+      {
+        "char": "\u96c4",
+        "block": "minecraft:stone_button[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "\u603b",
+        "block": "minecraft:stone_button[face=wall,facing=east,powered=false]"
+      },
+      {
+        "char": "\u5de6",
+        "block": "minecraft:yellow_wool"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "char": "\u7075",
+        "block": "minecraft:acacia_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0492",
+        "block": "minecraft:oak_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 336,
+          "x": 144,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 135,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"MALL\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"CLOSED\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"DUE TO\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"OUTBREAK\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u8bf8",
+        "block": "minecraft:jungle_door[facing=south,half=upper,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u9669",
+        "block": "minecraft:jungle_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "\u8f6c",
+        "block": "minecraft:jukebox[has_record=false]",
+        "tag": {
+          "RecordStartTick": "0L",
+          "IsPlaying": "0b",
+          "z": 335,
+          "x": 113,
+          "TickCount": "0L",
+          "ForgeCaps": {},
+          "id": "minecraft:jukebox",
+          "y": 126
+        }
+      },
+      {
+        "char": "\u04c9",
+        "block": "minecraft:oak_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 326,
+          "x": 175,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 144,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"1. Wcdouble\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"2. Quarter\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Pounder\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"3. Filet O' Fish\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "p",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "\u0412",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 332,
+          "x": 143,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 126,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"16th Century\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Loom\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"$530.99\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u5440",
+        "block": "minecraft:player_head[rotation=8]",
+        "tag": {
+          "z": 305,
+          "x": 137,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 126
+        }
+      },
+      {
+        "char": "\u6743",
+        "block": "minecraft:white_stained_glass"
+      },
+      {
+        "char": "\u79d1",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u98ce",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u04e9",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u6218",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u8d77",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:stone_brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "4",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u53d7",
+        "block": "minecraft:yellow_carpet"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u5185",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u4eba",
+        "block": "minecraft:redstone_lamp[lit=true]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "   \u6211\u6211\u6211  999     ",
+      "  \u96c4\u6211\u6211\u6211\u603b 9 9     ",
+      "   \u6211\u6211\u6211  9 9     ",
+      "   \u6211\u6211\u6211  9\u5de69     ",
+      "   \u6211\u6211\u6211  9\u5de69     ",
+      " 8  \u7075    \u7075      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "         \u0492      ",
+      "88iiiiig\u8bf8\u9669jiicii",
+      "g\u8f6c          \u0492  \u0492",
+      "c          \u04c9p\u0412\u04c9p",
+      "c\u8f6c         \u04c9p\u0412\u04c9p",
+      "d\u8f6c      \u5440  \u04c9p\u0412\u04c9p"
+    ],
+    [
+      "   \u6211\u6743\u6211  9\u67439     ",
+      "   \u79d1 \u79d1  \u79d1 \u79d1     ",
+      "   \u6211 \u6211  9 9     ",
+      "   \u98ce\u04e9\u6218  \u98ce\u04e9\u6218     ",
+      "    \u8d77    \u8d77      ",
+      " 8              ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        \u0492\u0492      ",
+      "8ciiiiigecdiieii",
+      "g               ",
+      "c               ",
+      "c               ",
+      "g               "
+    ],
+    [
+      "F  rrr  4\u53d74     ",
+      "F  rDr  4D4     ",
+      "F  rDr  4D4     ",
+      "F  rrr  4\u53d74     ",
+      "F               ",
+      "F8              ",
+      "FFFFFFFFFFFFFFFF",
+      "                ",
+      "                ",
+      "                ",
+      "\u5185FFFFFFFFFFFFFFF",
+      "8cecceeeejccccee",
+      "j               ",
+      "d               ",
+      "g               ",
+      "d               "
+    ],
+    [
+      "jdccccdccgccceec",
+      "ejcHdeHccHccHce\u4eba",
+      "ggcHjcHedHdjHggH",
+      "dcecdccccegccecd",
+      "jcceddceeejcccce",
+      "cjccjggeegjecjec",
+      "gceejdccdcjeedcd",
+      "e\u4ebadceHdceHddcHjd",
+      "gHdgdHeeeHdjjHge",
+      "eHgdgHcejHejcHce",
+      "djgjccecddcgdcge",
+      "jdcgejdcdgejcgcj",
+      "cgjeccgedcjccegg",
+      "ddccgHjdHggHgdHc",
+      "dgcdjHjdHedHeeHe",
+      "ejdgcHgj\u4ebaccHcjHj"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aa9aaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

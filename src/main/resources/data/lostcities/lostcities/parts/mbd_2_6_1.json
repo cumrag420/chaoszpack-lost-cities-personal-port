@@ -1,0 +1,619 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:bricks"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:dark_oak_planks"
+      },
+      {
+        "char": "\u045d",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u70ed",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=inner_right,waterlogged=true]"
+      },
+      {
+        "char": "\u4ef6",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u0464",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u043f",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u8bfb",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "\u8d76",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=inner_right,waterlogged=true]"
+      },
+      {
+        "char": "\u045c",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u6740",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u8ddf",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:bricks"
+      },
+      {
+        "char": "\u0451",
+        "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5404",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u5927",
+        "block": "createdeco:industrial_iron_catwalk_stairs[facing=north,railing_left=true,railing_right=true,waterlogged=false]"
+      },
+      {
+        "char": "\u7ecf",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u534e",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u91cc",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "S",
+        "block": "createdeco:industrial_iron_catwalk[bottom=false,waterlogged=false]"
+      },
+      {
+        "char": "\u045a",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4e94",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u9ad8",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u5317",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u7af9",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u51f0",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "\u5531",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u5f0f",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u523b",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=inner_left,waterlogged=true]"
+      },
+      {
+        "char": "\u738b",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u8bad",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=inner_left,waterlogged=true]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "\u53e3",
+        "block": "minecraft:dark_oak_button[face=floor,facing=north,powered=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u4e3b",
+        "block": "doomsday_decoration:officedrawers_1[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u6708",
+        "block": "doomsday_decoration:officedrawers_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u0462",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04b3",
+        "block": "doomsday_decoration:wastepaper_1[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u60f3",
+        "block": "createdeco:industrial_iron_catwalk_stairs[facing=south,railing_left=true,railing_right=true,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6253",
+        "block": "minecraft:dark_oak_button[face=floor,facing=east,powered=false]"
+      },
+      {
+        "char": "\u53bb",
+        "block": "createdeco:industrial_iron_catwalk_railing[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u80fd",
+        "block": "createdeco:industrial_iron_catwalk_railing[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u00e1",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0455",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u7231",
+        "block": "minecraft:dark_oak_button[face=floor,facing=south,powered=false]"
+      },
+      {
+        "char": "\u7f6e",
+        "block": "doomsday_decoration:bucket[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u8003",
+        "block": "doomsday_decoration:door_7[facing=north,half=lower,hinge=left,open=true,powered=false]"
+      },
+      {
+        "char": "\u7edc",
+        "block": "minecraft:brick_wall[east=none,north=low,south=none,up=true,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u6027",
+        "block": "minecraft:dark_oak_button[face=floor,facing=west,powered=false]"
+      },
+      {
+        "char": "\u0454",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04fc",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0478",
+        "block": "doomsday_decoration:wastepaper_1[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u042d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u627e",
+        "block": "doomsday_decoration:dolly[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u5175",
+        "block": "doomsday_decoration:toolbox[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u04ba",
+        "block": "doomsday_decoration:shelf_4[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u047d",
+        "block": "doomsday_decoration:shelf_3[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u8981",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u751a",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u73a9",
+        "block": "createdeco:decal_no_entry[face=wall,facing=north]"
+      },
+      {
+        "char": "\u4e03",
+        "block": "minecraft:spruce_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": -409,
+          "x": -710,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": -52,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"---------------\"}",
+              "{\"text\":\"STORAGE\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"---------------\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u80dc",
+        "block": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": -409,
+          "x": -708,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": -52,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"---------------\"}",
+              "{\"text\":\"STORAGE\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"---------------\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "r",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u4e1c",
+        "block": "doomsday_decoration:door_7[facing=north,half=upper,hinge=left,open=true,powered=false]"
+      },
+      {
+        "char": "\u602a",
+        "block": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": -441,
+          "x": -699,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": -57,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"Bro got Caught\"}",
+              "{\"text\":\"LACKING\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u042f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0436",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04b0",
+        "block": "minecraft:brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u50cf",
+        "block": "minecraft:brick_wall[east=none,north=tall,south=none,up=true,waterlogged=false,west=tall]"
+      },
+      {
+        "char": "\u628a",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6587",
+        "block": "doomsday_decoration:carton[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u6539",
+        "block": "doomsday_decoration:carton_2[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u4e8b",
+        "block": "doomsday_decoration:carton_3[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u0459",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u043d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u671f",
+        "block": "createdeco:industrial_iron_catwalk_railing[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u53cd",
+        "block": "createdeco:industrial_iron_catwalk_railing[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u5c06",
+        "block": "refurbished_furniture:dark_oak_dark_ceiling_fan[facing=up,lit=true,powered=false]",
+        "tag": {
+          "z": -405,
+          "x": -692,
+          "id": "refurbished_furniture:ceiling_fan",
+          "y": -50,
+          "NodePos": "-189940635353138L",
+          "Connections": [
+            "L",
+            "-188291367923764L",
+            "-191315024908338L"
+          ]
+        }
+      },
+      {
+        "char": "\u540c",
+        "block": "createdeco:industrial_iron_catwalk_railing[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u5fc3",
+        "block": "createdeco:industrial_iron_catwalk_railing[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u7403",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "\u0452",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6d3b",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u63a7",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5341",
+        "block": "minecraft:spruce_fence[east=true,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u5c5e",
+        "block": "doomsday_decoration:monitor_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u7a0b",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0457",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u7248",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5b9e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u8be5",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u9000",
+        "block": "doomsday_decoration:monitor_2[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u6562",
+        "block": "doomsday_decoration:monitor_2[facing=north,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "gcccxx\u045dxx\u045dx\u70edxx\u4ef6x",
+      "j  \u0464c\u043f\u043f\u043f\u043fx\u8bfb\u8d76 \u045c\u6740\u8ddf",
+      "c   v\u0451 \u0451\u0451\u043f ohxxx",
+      "g   vh \u0451hxx xxxx",
+      "gp  v\u0451\u0451 \u0451\u5404xx\u045dx\u045c\u045c",
+      "g  \u5927c\u045c\u045c\u045c\u045c\u7ecfx\u534e\u91cc\u045dx\u043f",
+      "gSSScx\u045a\u045dxx\u045dxx\u045dxx",
+      "jSSSc\u0451\u0451xx\u043f\u0451\u0451x\u4ef6\u7ecf ",
+      "jcgc\u0451 \u0451\u0451x\u0451  \u0451\u045d o",
+      "gx\u043f\u0451\u0451  \u0451\u045d\u0451   \u045dx ",
+      "gxx\u0451  \u0451\u0451\u4e94\u045c\u045c \u0451x\u5404x",
+      "jxx\u0451 \u0451\u0451\u9ad8xx\u043f\u5317xx\u045ax",
+      "g\u7af9\u7ecf\u045c\u045c\u045cx\u045dxxxx\u51f0\u70edxx",
+      "j\u5531\u5f0f\u043fxxxxx\u043fxx\u51f0\u523bxx",
+      "vxx\u043fxx\u043f\u738b\u043fxxxx\u8badxx",
+      "ecggjcgcevcgccgc"
+    ],
+    [
+      "cgjgghhhhhh \u53e3q\u4e3b\u6708",
+      "gq  ghh hh\u0462     ",
+      "jp  chqhh\u0462  ihh\u04b3",
+      "c  ocp  h\u53e3iohhh ",
+      "g   cp  q iihhhh",
+      "g\u60f3  cp n n\u6253 qhhp",
+      "g\u53bb\u80fd c\u6253oh\u00e1h\u0455\u7231\u7f6eq  ",
+      "j\u53bb  cp hhhh \u7231   ",
+      "cg\u8003c\u7edc ohhh      ",
+      "c       h       ",
+      "c \u7231    ohp   i  ",
+      "g\u6253i      i  i\u6027\u0454h",
+      "gphp  \u6027 \u04fch \u0478 nh\u7231",
+      "cphph nihh\u042d\u6253hh\u0478 ",
+      "j\u627e\u627e\u627ehihn \u5175\u04ba \u047dn\u04bai",
+      "eccggggcevcgcgcc"
+    ],
+    [
+      "gjcjchhhhhqq qq ",
+      "j  qc\u8981h\u751ah\u8981     n",
+      "c   j qiq    i\u042ch",
+      "jp  g   i   \u042ch q",
+      "c\u60f3 oc       i hi",
+      "j   cp       i  ",
+      "j   j   ni      ",
+      "v\u73a9 \u4e03g\u80dc \u042ch i  r  ",
+      "jg\u4e1cg\u0462   h       ",
+      "g  \u602a           r",
+      "cp              ",
+      "chp            i",
+      "cn       i   n  ",
+      "gh  in  \u042fi  ihh ",
+      "c   ih \u0454h\u0455  n n ",
+      "egcgggcceccccccg"
+    ],
+    [
+      "gccgghqhh\u8981  q qq",
+      "cSSSgqiq\u0436      n",
+      "gSSSg         oh",
+      "c\u60f3 ojp         q",
+      "j   c         i ",
+      "g  og           ",
+      "g  ojp       n  ",
+      "c   g       ohp ",
+      "gc\u04b0g\u50cf        q n",
+      "g\u0462             h",
+      "c              q",
+      "c  h            ",
+      "c\u628a           n  ",
+      "chp     n    h\u042d ",
+      "gp  \u0454h oh \u6587\u6539\u4e8b\u6587\u6587\u6539",
+      "ecjcgcgceccccccc"
+    ],
+    [
+      "jggcch\u0459qqqq  \u043d \u043d",
+      "g\u671f\u80fd\u53cdg\u0462r\u5c06r rr rr ",
+      "g\u53bb\u540c\u5fc3cp  r   \u5c06  r",
+      "c  \u5927ghrrr r r r ",
+      "j  oc  r     r \u7403",
+      "c   crr  r  r rr",
+      "cp ov h\u5c06 rr  \u0452r ",
+      "vn  c\u0459    r ohp ",
+      "cjgg\u50cf hr rr r  \u0452",
+      "j q  h  r r   oh",
+      "gr   r rr  r rrr",
+      "cp h  r  rr \u5c06 rr",
+      "ch\u0459r  rr r r   r",
+      "g  rnr r  r n\u6d3br ",
+      "c \u0452rh\u63a7\u0452 \u0452\u0452\u0452nhnnr",
+      "egccgccvecvvcccc"
+    ],
+    [
+      "jjgccccgccjccvcj",
+      "g  qcgc\u5341gcjcvcc\u5c5e",
+      "gp  ccgggggc\u5341ggc",
+      "c   jvccgcgjcggc",
+      "g  \u5927cvcccggjvc\u7a0bh",
+      "cp  cvcjgcgcv\u7a0bhh",
+      "cp  ccg\u5341cccc\u0457hh\u043d",
+      "c  \u0454gcjgcccc\u7248h\u5b9er",
+      "ggcccgccvcgohrrj",
+      "ggggjgcgcgcg\u8be5\u0457gg",
+      "ccggcggccjvcvccg",
+      "gccgcggccccc\u5341jgc",
+      "cccgcjjcccgjvv\u9000c",
+      "gcgcjjggccg\u6562vccc",
+      "gccjgjjgjcgcjgjg",
+      "eccggggceccccccc"
+    ]
+  ]
+}

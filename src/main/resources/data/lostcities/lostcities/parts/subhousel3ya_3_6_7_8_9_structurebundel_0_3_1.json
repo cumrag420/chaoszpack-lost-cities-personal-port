@@ -1,0 +1,250 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:cobbled_deepslate_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:cobbled_deepslate_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:dark_oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "3",
+        "block": "minecraft:oak_leaves[distance=4,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0374",
+        "block": "minecraft:dark_oak_leaves[distance=4,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "X",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:oak_wood[axis=y]"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03ae",
+        "block": "minecraft:oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03a8",
+        "block": "minecraft:oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5bf9",
+        "block": "minecraft:spruce_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0484",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "4",
+        "block": "minecraft:oak_leaves[distance=3,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0377",
+        "block": "minecraft:oak_leaves[distance=5,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:pink_terracotta"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:polished_deepslate_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u037e",
+        "block": "minecraft:dark_oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u044f",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03bc",
+        "block": "minecraft:dark_oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03cf",
+        "block": "minecraft:dark_oak_leaves[distance=3,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:oak_leaves[distance=6,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03e7",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:dark_oak_leaves[distance=6,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0466",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03a0",
+        "block": "minecraft:dark_oak_leaves[distance=5,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u043b",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "   yy swH      H",
+      "  Cy  swH      H",
+      "   yC swH      H",
+      "y 3 eyswH      H",
+      " \u0374 XM swH      H",
+      "  \u0415M\u03ae\u03a8swH      H",
+      "  \u5bf9\u0484\u03a84swH      H",
+      "  \u03773  swH      H",
+      "    yyswH      H",
+      "    C swffffffff",
+      "    C IUz  DD  z",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "   y yy swH  Hws",
+      "     e yswH  Hws",
+      "e 3  y  swH  Hws",
+      " 34\u037e\u044fy  swH  Hws",
+      " 4\u037e\u03aeM \u0374 swH  Hws",
+      " \u037e\u03bc\u03bc\u03bc\u03a84 swH  Hws",
+      " \u03aeM  \u03cf\u0374 swH  Hww",
+      "y  4    swH  Hws",
+      "      C swH  Hws",
+      "    y e swffffws",
+      "   Cy   IUzD zUI",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "    C y   swws  ",
+      "y 3 yyy   swws  ",
+      "  4\u03a8    C swws  ",
+      "\u0377 \u037e\u03aeM \u0371y  swws  ",
+      "  4\u037e\u03e7\u03a3\u0377\u0371y swws  ",
+      "y       e swws  ",
+      " \u0466M\u03ae 3\u0377   swws  ",
+      " y\u03e7\u037e  \u0371 C swws  ",
+      " y\u03a3 \u0371y    swws  ",
+      "     y    swws  ",
+      "   C      IUUI  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  y  y          ",
+      " y  e Cy        ",
+      "\u03a0    y  y       ",
+      "34\u037e\u03aeM yy        ",
+      "      \u0371         ",
+      " y\u03a3   y         ",
+      "  \u043b\u03a8   Cy       ",
+      "yy 43\u0377 yC       ",
+      " \u03a3\u03773\u03a0 CC        ",
+      " C \u0377\u03a3 e         ",
+      "   \u0371 y          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "   \u03a0\u0371y          ",
+      "  \u03773  yy        ",
+      " \u03773\u03cf y C        ",
+      "   \u03a8 Cyy        ",
+      " C   yy         ",
+      " \u0371\u03a0 \u0377 yC        ",
+      "  343 y         ",
+      " y              ",
+      "     y          ",
+      "    yy          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "   \u0371            ",
+      "    ye          ",
+      "   3  e         ",
+      " \u03a03\u03cf\u0374 ye        ",
+      "  \u03a03\u0377 C         ",
+      "  \u0371\u0377\u03a3           ",
+      "   3\u0377 y         ",
+      "    \u0371  C        ",
+      "  y  e          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

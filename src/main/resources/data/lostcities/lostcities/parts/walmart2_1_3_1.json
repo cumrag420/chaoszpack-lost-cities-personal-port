@@ -1,0 +1,194 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u6d88",
+        "block": "horror_element_mod:chained_entity[facing=north]"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "\u9ed1",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=true]"
+      },
+      {
+        "char": "\u6293",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=true,west=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:blue_concrete"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "\u81ea",
+        "block": "minecraft:smooth_quartz_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u6ca1",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u6570",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "   m            ",
+      "                ",
+      "            D   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "              mm",
+      "                ",
+      "                ",
+      "       \u6d88        ",
+      "                ",
+      "                ",
+      "                ",
+      "m      mmmm     "
+    ],
+    [
+      "   m            ",
+      "BBBBBBBBBBBBBB  ",
+      "BBBBBBBBBBBBCB  ",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "             Bmm",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "             B  ",
+      "m      mmmm  B  "
+    ],
+    [
+      "   m            ",
+      "  lf\u9ed1\u6293e    Bu   ",
+      "gggyggegggg\u81eau   ",
+      "           Bu   ",
+      "           Bu   ",
+      " \u6ca1\u6ca1\u6ca1  \u6ca1\u6ca1\u6ca1  Bu   ",
+      "           Bu   ",
+      "           Bu   ",
+      "           Bummm",
+      "           Bu   ",
+      "           Bu   ",
+      " \u6ca1\u6ca1\u6ca1  \u6ca1\u6ca1\u6ca1  Bu   ",
+      "           Bu   ",
+      "           Bu   ",
+      "           Bu   ",
+      "       mmm\u6570Bu   "
+    ],
+    [
+      "                ",
+      "B   ff   Bu     ",
+      "\u81eagggfpggg\u81eau     ",
+      "B        Bu     ",
+      "B        Bu     ",
+      "BO O  O OBu     ",
+      "B        Bu     ",
+      "B        Bu     ",
+      "B        Bum mmm",
+      "B        Bu     ",
+      "B        Bu     ",
+      "BO O  O OBu     ",
+      "B        Bu     ",
+      "B        Bu     ",
+      "B        Bu     ",
+      "B      m\u6570Bu     "
+    ],
+    [
+      "                ",
+      " uB    Bu       ",
+      " u\u81eagggg\u81eau       ",
+      " uB    Bu       ",
+      " uB    Bu       ",
+      " uBO  OBu       ",
+      " uB    Bu       ",
+      " uB    Bu       ",
+      "muB    Bum m mmm",
+      " uB    Bu       ",
+      " uB    Bu       ",
+      " uBO  OBu       ",
+      " uB    Bu       ",
+      " uB    Bu       ",
+      " uB    Bu       ",
+      " uB    Bu       "
+    ],
+    [
+      "                ",
+      "   uBBu         ",
+      "   u\u81ea\u81eau         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "mmmuBBu mm m mmm",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         ",
+      "   uBBu         "
+    ]
+  ]
+}

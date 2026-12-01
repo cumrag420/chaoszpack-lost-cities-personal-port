@@ -1,0 +1,272 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u03c5",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "\u0400",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:glass_pane[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:glass_pane[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u0471",
+        "block": "minecraft:skeleton_skull[rotation=7]",
+        "tag": {
+          "z": 618,
+          "x": 72,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 164
+        }
+      },
+      {
+        "char": "y",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+      },
+      {
+        "char": "\u0454",
+        "block": "minecraft:chest[facing=south,type=single,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 617,
+          "x": 72,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u04b4",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u04f4",
+        "block": "minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]"
+      },
+      {
+        "char": "\u0401",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]"
+      },
+      {
+        "char": "\u0498",
+        "block": "minecraft:skeleton_skull[rotation=14]",
+        "tag": {
+          "z": 623,
+          "x": 74,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 170
+        }
+      },
+      {
+        "char": "\u0479",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03f9",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0475",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0493",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0424",
+        "block": "minecraft:dark_oak_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0464",
+        "block": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u044a",
+        "block": "minecraft:dark_oak_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0438",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u045d",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        c\u03c5Fcc cc",
+      "       egighgigh",
+      "       f        ",
+      "       i        ",
+      "       f        ",
+      "       h        ",
+      "       f        ",
+      "       i        ",
+      "       f        "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        cFccc cc",
+      "       dddddaddd",
+      "       ababdbbab",
+      "       abbaa\u0400bba",
+      "       daababaaa",
+      "       dbababaab",
+      "       aabbaabaa",
+      "       daabaabbb",
+      "       ddddabbaa"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        ccccc cc",
+      "       eJegeghJe",
+      "       Il\u0471yl  l\u0454",
+      "       ely l  l ",
+      "       Il     l ",
+      "       hl  \u04b4\u04f4 ll",
+      "       Il \u0401l\u0401   ",
+      "       el \u0401l ll ",
+      "       Ily\u0498l ll "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        ccccc cc",
+      "       iJhghgiJi",
+      "       Il  l  l ",
+      "       il  l  l ",
+      "       Il     l ",
+      "       el     ll",
+      "       Il  l    ",
+      "       il  l ll ",
+      "       Il  l ll "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        ccccc cc",
+      "       adaddaaad",
+      "       dl  l  l ",
+      "       dl  l  l ",
+      "       al     l ",
+      "       dl     ll",
+      "       dl  l    ",
+      "       dl  l ll ",
+      "       al  l ll "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        ccccc cc",
+      "       hghgighgh",
+      "       f\u0479  \u03f9  \u0479 ",
+      "       h\u0475  \u0493  \u03f9 ",
+      "       f\u03f9     \u03f9 ",
+      "       h\u0475     \u0424\u0464",
+      "       f\u03f9  \u0479    ",
+      "       i\u0475  \u03f9 \u044a\u0438 ",
+      "       f\u03f9  \u03f9 \u0424\u045d "
+    ]
+  ]
+}

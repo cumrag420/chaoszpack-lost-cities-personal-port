@@ -1,0 +1,378 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:yellow_concrete"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "\u0452",
+        "block": "minecraft:spawner",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 359,
+          "x": 108,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 132,
+          "SpawnRange": "4s",
+          "Delay": "416s"
+        }
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "Z",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u04d5",
+        "block": "minecraft:yellow_terracotta"
+      },
+      {
+        "char": "5",
+        "block": "minecraft:water[level=0]"
+      },
+      {
+        "char": "\u04dd",
+        "block": "minecraft:water[level=1]"
+      },
+      {
+        "char": "\u5fae",
+        "block": "minecraft:cobblestone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5ba2",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=true]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "\u6d6a",
+        "block": "minecraft:stone_stairs[facing=north,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "\u552f",
+        "block": "minecraft:stone_stairs[facing=east,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "\u6000",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u65c1",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=true]"
+      },
+      {
+        "char": "\u95f4",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:gray_concrete_powder"
+      },
+      {
+        "char": "\u5f8b",
+        "block": "minecraft:stone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03cc",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u5957",
+        "block": "minecraft:stone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u4e0b",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u602a",
+        "block": "minecraft:skeleton_skull[rotation=14]",
+        "tag": {
+          "z": 305,
+          "x": 142,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 133
+        }
+      },
+      {
+        "char": "\u6574",
+        "block": "minecraft:skeleton_skull[rotation=3]",
+        "tag": {
+          "z": 344,
+          "x": 106,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 133
+        }
+      },
+      {
+        "char": "x",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "3",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u67b6",
+        "block": "minecraft:skeleton_skull[rotation=15]",
+        "tag": {
+          "z": 317,
+          "x": 132,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 133
+        }
+      },
+      {
+        "char": "V",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0454",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u7a7a",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": 333,
+          "x": 156,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 137,
+          "NodePos": "42880954847369L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u753b",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": 314,
+          "x": 143,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 137,
+          "NodePos": "39307541979273L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "\u5c55",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 325,
+          "x": 128,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 137,
+          "NodePos": "35184373420169L",
+          "Connections": [
+            "L"
+          ]
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "00AAsss0AYmTsfsS",
+      "EEEETSSo\u0452YjoZTTj",
+      "fYSoZffSgfTSofTS",
+      "fYSSZZYYofYZofTS",
+      "TSYTfYTSSfjZSfSf",
+      "\u04d5EE\u04d5YfTYSfooZffY",
+      "fjYojfSf5ZYfoTjZ",
+      "TZSfYYZ55\u04ddfofYZY",
+      "YooZYT\u5fae5\u5ba2ZZYYbST",
+      "\u04d5\u04d5E\u04d5fZT55ZYTYTbo",
+      "SoogofZ\u6d6a5\u552fEEEEEE",
+      "ZSTYZg\u600055\u65c1\u95f4TSjNf",
+      "ffSSgof\u5ba255\u6000\u5f8bTfNo",
+      "EEEEoog\u03cc\u5ba25\u5957ZZjNS",
+      "fZTSZZoYZZEEEEE\u04d5",
+      "YSZToffYToZSoTNS"
+    ],
+    [
+      "k  kk k  kzqzk  ",
+      "qkkkz zk\u4e0bkkkkk\u602a ",
+      "zzkkzqkkkkqk kqk",
+      "zkk\u6574  kk zkk kkk",
+      "kxk qk\u95f4  q kzUkq",
+      "x   zq   q kkkUq",
+      "xqzk q q  \u95f4qk qz",
+      "kz  k\u95f4k   qqq Dk",
+      "kqk     k qDDDDD",
+      " kkkq     DDDDDD",
+      "   k q   kqzkk3 ",
+      "kqk  kk  qk   kq",
+      "zkqz  kk  kkz kk",
+      "kz k\u67b6\u95f4 qkqk\u95f4   q",
+      "xk  kk k\u95f4zqkkkkk",
+      "kq  kqkkq kqkk  "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "             V  ",
+      "              V ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "              \u0454 ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "              \u0454 ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "              3 ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "\u7a7a               ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "             \u753bh\u753b",
+      "                ",
+      "                ",
+      "\u5c55               ",
+      "                ",
+      "                "
+    ]
+  ]
+}

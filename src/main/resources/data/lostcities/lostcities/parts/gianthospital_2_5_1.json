@@ -1,0 +1,596 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=true]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u9189",
+        "block": "minecraft:repeater[delay=1,facing=north,locked=false,powered=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "\u901b",
+        "block": "minecraft:repeater[delay=1,facing=east,locked=false,powered=false]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u81a8",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=side]"
+      },
+      {
+        "char": "\u6984",
+        "block": "minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5e1c",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:cobblestone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:moss_block"
+      },
+      {
+        "char": "\u67d3",
+        "block": "minecraft:mossy_cobblestone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u949e",
+        "block": "minecraft:oak_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 479,
+          "x": -90,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 153,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u68cb",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u755c",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 473,
+          "x": -89,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 147,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Lab\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Room\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"4A\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "\u54b8",
+        "block": "minecraft:hopper[enabled=true,facing=down]",
+        "tag": {
+          "z": 434,
+          "x": -52,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 146,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u53fd",
+        "block": "minecraft:oak_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 483,
+          "x": -40,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 150,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"QUARANTINE\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"ZONE\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u5587",
+        "block": "refurbished_furniture:birch_table[east=false,north=false,south=true,west=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "\u560e",
+        "block": "minecraft:light_gray_bed[facing=west,occupied=false,part=head]",
+        "tag": {
+          "z": 417,
+          "x": -96,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 140
+        }
+      },
+      {
+        "char": "\u8be0",
+        "block": "minecraft:light_gray_bed[facing=west,occupied=false,part=foot]",
+        "tag": {
+          "z": 421,
+          "x": -74,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 140
+        }
+      },
+      {
+        "char": "\u90ed",
+        "block": "minecraft:iron_bars[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u4fcf",
+        "block": "minecraft:oak_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 409,
+          "x": -87,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 135,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Room\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"9A\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u4f38",
+        "block": "refurbished_furniture:birch_table[east=false,north=true,south=false,west=false]"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u8c26",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u97c6",
+        "block": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+        "loot": "hospital",
+        "tag": {
+          "z": 406,
+          "x": -82,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 152,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u6fb9",
+        "block": "refurbished_furniture:spruce_table[east=false,north=false,south=true,west=false]"
+      },
+      {
+        "char": "\u6775",
+        "block": "refurbished_furniture:spruce_table[east=false,north=true,south=false,west=false]"
+      },
+      {
+        "char": "\u4e8e",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u7a7f",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u808b",
+        "block": "minecraft:hopper[enabled=true,facing=west]",
+        "tag": {
+          "z": 461,
+          "x": -51,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 146,
+          "Items": [
+            {
+              "Count": "2b",
+              "Slot": "0b",
+              "id": "minecraft:comparator"
+            }
+          ]
+        }
+      },
+      {
+        "char": "n",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u852c",
+        "block": "minecraft:oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u63c9",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u6b49",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "\u6652",
+        "block": "minecraft:potted_cactus"
+      },
+      {
+        "char": "\u8f99",
+        "block": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u9e92",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u88d4",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=true]"
+      },
+      {
+        "char": "\u72e1",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u74dc",
+        "block": "minecraft:jungle_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u5212",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": 453,
+          "x": -27,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 148,
+          "NodePos": "-7421701631852L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u6cd5",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": 483,
+          "x": -73,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 160,
+          "NodePos": "-20066085228384L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "a",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u62d4",
+        "block": "minecraft:mossy_cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u9177",
+        "block": "minecraft:cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u5256",
+        "block": "minecraft:glass_pane[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u77b0",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4f0e",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "          D bTmm",
+      "          \u9189 b   ",
+      "         xx el  ",
+      "          D dl  ",
+      "          D cl  ",
+      "          \u9189 dl  ",
+      "         xx d   ",
+      "          D b   ",
+      "   x\u901bEEEEE\u81a8 el  ",
+      "          \u9189 d   ",
+      "         xx c   ",
+      "          D b   ",
+      "          D b   ",
+      "ccedddd   \u9189 bl  ",
+      "e mmm\u6984\u5e1c  xx c   ",
+      "el   \u6984\u5e1c   D e   "
+    ],
+    [
+      "hGgigfbcbbgbcT  ",
+      "iggfBgbdbcfbe   ",
+      "ggfg\u67d3gbhebidd   ",
+      "gggGigdhbbgce   ",
+      "Gh\u67d3ificgccgcc   ",
+      "GiBffgefbcibdl  ",
+      "hiiGgfcgddhce   ",
+      "hhgBGGcgdbgee   ",
+      "ihiiiidhdeide   ",
+      "hfghihebcegcb   ",
+      "iifiB\u67d3bdebgbb   ",
+      "ifgfhhgicehce   ",
+      "GGhfggbhddgde   ",
+      "dbeecbbideiee   ",
+      "b mmmm\u6984bbbhce   ",
+      "dl    \u6984debhdd   "
+    ],
+    [
+      "l    \u949e\u949e\u68cb\u755cjpubT  ",
+      "\u54b8   \u53fd\u68cb\u68cb\u68cb\u755c \u5587vd   ",
+      "\u560e\u8be0\u90ed  \u4fcfu\u4fcf  \u4f38ve   ",
+      "LM\u8c26  \u97c6vl  jvd   ",
+      "\u54b8    \u6fb9v\u5587  jvd   ",
+      "\u560e\u8be0\u90ed  \u6775u\u4f38  \u5587vb   ",
+      "MM\u8c26  ju   \u4f38ud   ",
+      "\u54b8    jul  jvd   ",
+      "\u560e\u8be0\u90ed  \u949eul  jvc   ",
+      "LM\u4e8e \u53fd\u68cb\u68cb\u755c  jvb   ",
+      "\u560e\u8be0\u7a7f\u53fd\u68cb\u68cb\u68cb\u68cb\u755c jvb   ",
+      "\u808bn n\u4fcf\u4fcfu\u4fcf  jvb   ",
+      "vuuuuuup  jub   ",
+      "cebebbu   jue   ",
+      "c  m m    jud   ",
+      "dl         ud   "
+    ],
+    [
+      "l     \u949e  j\u852cddT  ",
+      "\u63c9     \u68cb\u755c  jdb   ",
+      "\u6b49 \u90ed   b   jec   ",
+      "LM\u8c26  jbl  jed   ",
+      "\u63c9    \u6652dl   cd   ",
+      "\u6b49n\u90ed  jcl  jde   ",
+      "ML\u8c26   b    ce   ",
+      "\u63c9    jdl  jbc   ",
+      "  \u90ed   cl  jed   ",
+      "MM\u4e8e  \u949e\u68cb\u755c  jdb   ",
+      "  \u7a7f \u53fd\u68cb\u68cb\u755c  jcc   ",
+      "\u63c9n n \u4fcfd   jbb   ",
+      "cedbbec\u8f99   bc   ",
+      "cdbdccc   jcb   ",
+      "d\u9e92   m    jdd   ",
+      "b\u88d4         cb   "
+    ],
+    [
+      "l     \u72e1  j\u74dcbd   ",
+      "      \u9e92    de  \u5212",
+      "      d \u6cd5\u6cd5jcd   ",
+      "     je   jee   ",
+      "l    jbl   bc  \u5212",
+      "l     bl   bc   ",
+      "      c \u6cd5\u6cd5 db   ",
+      "     jel  jeb  \u5212",
+      "      dl  jbe   ",
+      "      \u949e    dd   ",
+      "     \u53fd\u68cb\u755c\u6cd5\u6cd5 db  \u5212",
+      " n n  d    cb   ",
+      "bcebbed\u74dc   cb   ",
+      "bcddbeb   jec  \u5212",
+      "bfif\u5e1cm  \u6cd5\u6cd5 bb   ",
+      "efhG\u5e1c      cc   "
+    ],
+    [
+      "aaaaracakkkbckaa",
+      "rka aadkkakbekaA",
+      "aakaaadrAAacdrra",
+      "kaaaa\u62d4ekkaadbaaa",
+      "aaaaa\u9177bkaaacbkrA",
+      "aaaaaadkaaaedkra",
+      "aaakareaAAkdckaa",
+      "akaaa\u9177eakakeckaA",
+      "kaaaaaeaakadbaak",
+      "rka\u5256aabraaadekaa",
+      "aararacaAAkebaaA",
+      "a\u9177aaaaeakakeckaa",
+      "eedceddakaabbaaa",
+      "dbcddccaaradckkA",
+      "dT m\u77b0\u4f0eakAArcbark",
+      "c   \u6984\u5e1carraabbara"
+    ]
+  ]
+}

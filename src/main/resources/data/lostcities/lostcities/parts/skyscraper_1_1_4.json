@@ -1,0 +1,233 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u040d",
+        "block": "minecraft:redstone_torch[lit=true]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u0457",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u041d",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+      },
+      {
+        "char": "\u0403",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03f7",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03f4",
+        "block": "minecraft:spruce_log[axis=y]"
+      },
+      {
+        "char": "\u041a",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0473",
+        "block": "minecraft:skeleton_skull[rotation=13]",
+        "tag": {
+          "z": 629,
+          "x": 84,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 219
+        }
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:glass_pane[east=true,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03f6",
+        "block": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03f8",
+        "block": "minecraft:dark_oak_leaves[distance=2,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0413",
+        "block": "minecraft:dark_oak_leaves[distance=3,persistent=true,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "\u040d      h        ",
+      "\u0457\u040d     f        ",
+      "\u040d      i        ",
+      "       f        ",
+      "       h        ",
+      "       f        ",
+      "       h        ",
+      "       f        ",
+      "ghghghgi        ",
+      "   mmm          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "abbbbabd        ",
+      "aaabbaba        ",
+      "babaabaa        ",
+      "abaababa        ",
+      "bbababaa        ",
+      "abbabaaa        ",
+      "aaaaaaba        ",
+      "aabbbbbd        ",
+      "ddddddda        ",
+      "   mmm          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      " L j k e        ",
+      "j   k kf        ",
+      " jjj  ki        ",
+      "   kkj\u041df        ",
+      "k k   \u041dh        ",
+      " kkykk\u041df        ",
+      "k\u0403y  y\u0403i        ",
+      "\u03f7\u03f4\u041ay\u0473\u03f7\u03f4\u038a        ",
+      "geghghPi        ",
+      "   mmm          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "       h        ",
+      "       f        ",
+      "       h        ",
+      "       f        ",
+      "       i        ",
+      "       f        ",
+      "       h        ",
+      " \u03f6    \u03f6f        ",
+      "gighghgi        ",
+      "   mmm          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "       d        ",
+      "       d        ",
+      "       a        ",
+      "       a        ",
+      "       a        ",
+      "       d        ",
+      "       d        ",
+      " \u03f8    \u03f8d        ",
+      "adadadad        ",
+      "   mmm          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "       i        ",
+      "       f        ",
+      "       h        ",
+      "       f        ",
+      "       i        ",
+      "       f        ",
+      "       i        ",
+      " \u0413    \u0413f        ",
+      "gegighgi        ",
+      "   mmm          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

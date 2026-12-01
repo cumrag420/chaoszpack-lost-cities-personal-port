@@ -1,0 +1,36 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/calendar_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Calendar - Plan Your Days",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "A month calendar for events on your base and server.",
+    {"heading": "Features", "color": "#E3B341", "scale": 1.1},
+    {"bullet_list": [
+      "Full month grid view with day-of-week headers",
+      "Move between months with the back and forward buttons",
+      "Create events with a title, date, and time",
+      "Events are highlighted on the calendar grid",
+      "Events persist between sessions"
+    ]},
+    {"hr": true},
+    {"heading": "Event Management", "color": "#58A6FF", "scale": 1.1},
+    "Click a day to add an event. Enter its title and time, then save it.",
+    "Events are stored as {#3FB950}.evt{/} files in your calendar data folder.",
+    {"spacer": 6},
+    {"section": {"title": "Use Cases", "content": [
+      {"bullet_list": [
+          "Mark base-building milestones",
+          "Keep track of multiplayer meetups",
+          "Plan resource-gathering trips",
+          "Record server events"
+      ]}
+    ]}},
+    {"spacer": 6},
+    "{#FF6B6B}Experimental app. Enable experimental apps in the config to use it.{/}"
+  ]
+}
+

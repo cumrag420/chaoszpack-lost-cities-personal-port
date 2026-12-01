@@ -1,0 +1,247 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "V",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0457",
+        "block": "minecraft:water[level=8]"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "char": "\u6025",
+        "block": "minecraft:oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "\u732a",
+        "block": "minecraft:oak_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u9009",
+        "block": "minecraft:tripwire_hook[attached=false,facing=south,powered=false]"
+      },
+      {
+        "char": "\u6bd5",
+        "block": "minecraft:birch_door[facing=north,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u538b",
+        "block": "minecraft:birch_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u54e5",
+        "block": "minecraft:light_gray_wall_banner[facing=south]",
+        "tag": {
+          "z": 318,
+          "Patterns": [
+            {
+              "Color": 0,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "gru"
+            },
+            {
+              "Color": 15,
+              "Pattern": "bo"
+            }
+          ],
+          "x": 107,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 127
+        }
+      },
+      {
+        "char": "B",
+        "block": "minecraft:smooth_stone"
+      },
+      {
+        "char": "\u4f46",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:stone_brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "5",
+        "block": "minecraft:water[level=0]"
+      },
+      {
+        "char": "\u4eba",
+        "block": "minecraft:redstone_lamp[lit=true]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u523b",
+        "block": "minecraft:polished_diorite_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u04dd",
+        "block": "minecraft:water[level=1]"
+      },
+      {
+        "char": "\u03cc",
+        "block": "minecraft:mossy_cobblestone"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "ddecejgcjgeccegg",
+      "gjgedgeggedcdjgj",
+      "cgcejcgjcecjecdc",
+      "jjcejjecjcjcgcec",
+      "eceggcjcccgcegec",
+      "jjgceegjcegceccc",
+      "ccegcgggc       ",
+      "ccgegcjjc VV  \u0457 ",
+      "gegcgeejc V 8   ",
+      "ecgjgcgje       ",
+      "egjeegcge       ",
+      "cjjjjgjce V     ",
+      "gceccgcecV      ",
+      "gjjgcgcdjecg8   ",
+      "ccgcc\u6025m\u732am\u9009\u9009\u9009c   ",
+      "djecc\u6bd5m\u538bm   c   "
+    ],
+    [
+      "ccgcgcejcdgdgeej",
+      "jecedeccggdjcced",
+      "cgecgeedccdejcjc",
+      "gcgejgeejcjecgee",
+      "gjggeecededdcccg",
+      "gggegecgeggccgcg",
+      "eggccccgg       ",
+      "ggcecceee     \u0457 ",
+      "ccjgcggcc   8   ",
+      "ecececjec       ",
+      "cgeceeceg       ",
+      "cceccggge       ",
+      "jgecjjgcg       ",
+      "ejegjccccgcg8   ",
+      "ceece    \u54e5\u54e5\u54e5g   ",
+      "jecce       g   "
+    ],
+    [
+      "dgdgdgcccejdjccc",
+      "cgejcgjcgccjcccg",
+      "jeeejjcdcdggccjc",
+      "cccecdgjjgccjegc",
+      "Bjccecgcgcjeeecc",
+      "Bcccgcjjdeegceeg",
+      "Bjdgegjce       ",
+      "Beegecegj     \u0457 ",
+      "Bcegccded   8   ",
+      "Bejcjgccc       ",
+      "Bgcjgdejc       ",
+      "Bgececdeg       ",
+      "Bgcgccgjc       ",
+      "Beecgegececg8\u4f46  ",
+      "BdjgjgejgecgjF  ",
+      "BcgecccjHeggjF  "
+    ],
+    [
+      "dddjdgegdcdcgccc",
+      "cegjjdjddeeeddce",
+      "ccececgcggccgddd",
+      "Bdeecgdddjcgddde",
+      "BBjjegededcccdce",
+      "BBceeddecdeecdgd",
+      "BBggcedgggeeegdg",
+      "BBedgdcggegcjd5d",
+      "BBgecgedgjdHdded",
+      "BBjccgejgeeegddj",
+      "BBeejegccjdecHgd",
+      "BBcgccgjgdgecHgg",
+      "BBeeececcddgdHjg",
+      "BBjcddedjgeece\u4ebaH",
+      "BBeeccggecdgdgcd",
+      "BBjcgdcedgjejegg"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaa5a",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "BaaaaaaaaaaaaaGa",
+      "Baaaaaaaaaaaa\u523b5G",
+      "Baaaaaaaaaaaaa\u04dd\u03cc",
+      "Baaaaaaaaaaaaa\u03cca",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa"
+    ]
+  ]
+}

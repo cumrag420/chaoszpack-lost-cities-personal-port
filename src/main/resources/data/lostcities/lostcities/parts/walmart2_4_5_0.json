@@ -1,0 +1,425 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:gray_concrete_powder"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:smooth_stone"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u4f53",
+        "block": "horror_element_mod:blood_1[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u897f",
+        "block": "horror_element_mod:blood_9[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u0405",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 471,
+          "x": 31,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 138,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Birch logs\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u53eb",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u4f20",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6839",
+        "block": "minecraft:chest[facing=east,type=single,waterlogged=false]",
+        "loot": "walmart",
+        "tag": {
+          "z": 457,
+          "x": 88,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u516b",
+        "block": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+        "loot": "walmart",
+        "tag": {
+          "z": 436,
+          "x": 135,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 136,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u91d1",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u6848",
+        "block": "horror_element_mod:blood_9[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u90a3",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u6027",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "\u70ed",
+        "block": "horror_element_mod:self_terminated_body[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u54c8",
+        "block": "horror_element_mod:blood_1[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u4e45",
+        "block": "minecraft:oak_sign[rotation=4,waterlogged=false]",
+        "tag": {
+          "z": 483,
+          "x": 81,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"DO NOT ENTER\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"EMPLOYEE ONLY\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u843d",
+        "block": "minecraft:oak_sign[rotation=12,waterlogged=false]",
+        "tag": {
+          "z": 451,
+          "x": 93,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Dark oak slab\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"ceiling fan\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Try me!\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u5ea7",
+        "block": "minecraft:chest[facing=north,type=single,waterlogged=false]",
+        "loot": "walmart",
+        "tag": {
+          "z": 433,
+          "x": 21,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 134,
+          "Items": []
+        }
+      },
+      {
+        "char": "O",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u6ca1",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u4e49",
+        "block": "minecraft:stone_button[face=wall,facing=east,powered=false]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u545c",
+        "block": "minecraft:stone_button[face=ceiling,facing=east,powered=false]"
+      },
+      {
+        "char": "\u4e94",
+        "block": "minecraft:stone_button[face=wall,facing=south,powered=false]"
+      },
+      {
+        "char": "\u6d88",
+        "block": "horror_element_mod:chained_entity[facing=north]"
+      },
+      {
+        "char": "\u04ac",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u5b69",
+        "block": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6b65",
+        "block": "minecraft:dark_oak_fence[east=true,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u901f",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u54c7",
+        "block": "refurbished_furniture:dark_oak_light_ceiling_fan[facing=up,lit=false,powered=false]",
+        "tag": {
+          "z": 451,
+          "x": 93,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_fan",
+          "y": 137,
+          "NodePos": "25563647193225L",
+          "Connections": [
+            "L"
+          ]
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cbdwwbdxdrbcacxa",
+      "wcbbbabxbracadxw",
+      "dcaacacxaaccwwxd",
+      "cwabcarxdwdbcdxw",
+      "wwcaarwxdabbcbxc",
+      "dcrdbbbxdwaccrxb",
+      "cawddwaxabdabbxd",
+      "bbacbacxcaacbaxd",
+      "bcbwdwwxabdwbdxw",
+      "bbbbdaaxdbddbcxd",
+      "drrraddxwrdbdaxd",
+      "bcrdcwrxbcdawbxb",
+      "wdabcdbxwdadawxb",
+      "wcadwrrxabcbbaxa",
+      "adddawcxddabadxb",
+      "waabbrwxwawwccxc"
+    ],
+    [
+      "j        q\u4f53\u897f\u4f53   ",
+      "\u0405j     l qq\u4f53    ",
+      "j       \u53eb    \u53ebj ",
+      "qj   qq \u4f20\u6839  \u516b\u4f20j ",
+      "jj   q  \u91d1    \u91d1q ",
+      "\u0405jq          qj ",
+      "       lm       ",
+      "\u6848j     \u90a3 \u6027  \u90a3 j ",
+      "\u70ed\u54c8    lq      q ",
+      "\u0405      \u4e45\u6839j   \u516b\u843d ",
+      "jqqqq  l q    j ",
+      "  q   qq q    j ",
+      "qjq   ql  \u5ea7  qj ",
+      "\u0405j    \u516bO  Oq O\u6839 ",
+      "qj     \u4e45  \u4e45  \u843d  ",
+      "                "
+    ],
+    [
+      "j               ",
+      " j     l        ",
+      "j             j ",
+      " j      \u4e45    \u843dj ",
+      "jj              ",
+      " j            j ",
+      "       lm       ",
+      " j     \u90a3 \u6027  \u90a3 j ",
+      " j    l  v      ",
+      "       l j      ",
+      "j      l      j ",
+      "              j ",
+      " j     l      j ",
+      " j    lO  O  \u6ca1\u4e49 ",
+      " j     i  i     ",
+      "                "
+    ],
+    [
+      "                ",
+      " j     l        ",
+      "              j ",
+      " j      \u545c     j ",
+      " j              ",
+      " j            j ",
+      "       lm       ",
+      " j     \u90a3\u6ca1\u6027  \u90a3\u6ca1j ",
+      " j    l\u6ca1\u4e94\u6ca1  \u6ca1\u4e94\u6ca1 ",
+      "       l\u6ca1j   \u6ca1  ",
+      "       l      j ",
+      "              j ",
+      " j     l      j ",
+      " j    l\u6ca1\u4e49 \u6ca1   j ",
+      " j     i  i     ",
+      "                "
+    ],
+    [
+      "           \u6d88    ",
+      " j     l\u04ac       ",
+      "        \u04ac     j ",
+      " j    \u04ac\u04ac\u6ca1\u04ac\u04ac   j ",
+      " j      \u04ac       ",
+      " j      \u04ac     j ",
+      "       l        ",
+      " j     l\u53eb    \u53ebj ",
+      " j     \u5b69\u6b65\u901f  \u5b69\u6b65\u901f ",
+      "        \u91d1    \u91d1  ",
+      "       l      j ",
+      "              j ",
+      " j     l      j ",
+      " j     l      j ",
+      " j              ",
+      "                "
+    ],
+    [
+      "                ",
+      " j     l        ",
+      "              j ",
+      " j     lO    \u54c7j ",
+      " j              ",
+      " j            j ",
+      "       l        ",
+      " j     l      j ",
+      " j     lO    O  ",
+      "             v  ",
+      "       l     vj ",
+      "              j ",
+      " j     l      j ",
+      " j     l      j ",
+      " j              ",
+      "                "
+    ]
+  ]
+}

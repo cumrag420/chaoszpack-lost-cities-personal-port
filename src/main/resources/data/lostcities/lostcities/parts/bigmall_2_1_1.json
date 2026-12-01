@@ -1,0 +1,515 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:yellow_concrete"
+      },
+      {
+        "char": "\u8fd1",
+        "block": "minecraft:potted_dead_bush"
+      },
+      {
+        "char": "\u5440",
+        "block": "minecraft:player_head[rotation=8]",
+        "tag": {
+          "z": 305,
+          "x": 137,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 126
+        }
+      },
+      {
+        "char": "\u65e0",
+        "block": "minecraft:birch_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 309,
+          "x": 114,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Register Closed\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u53e5",
+        "block": "minecraft:skeleton_skull[rotation=4]",
+        "tag": {
+          "z": 305,
+          "x": 142,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 126
+        }
+      },
+      {
+        "char": "\u04cb",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "\u0493",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u6389",
+        "block": "minecraft:player_head[rotation=12]",
+        "tag": {
+          "z": 322,
+          "x": 133,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 126
+        }
+      },
+      {
+        "char": "\u0492",
+        "block": "minecraft:oak_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 336,
+          "x": 144,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 135,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"MALL\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"CLOSED\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"DUE TO\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"OUTBREAK\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u533b",
+        "block": "minecraft:iron_door[facing=south,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u0457",
+        "block": "minecraft:water[level=8]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "char": "\u04df",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u4ed6",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u04c9",
+        "block": "minecraft:oak_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 326,
+          "x": 175,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 144,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"1. Wcdouble\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"2. Quarter\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Pounder\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"3. Filet O' Fish\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u561b",
+        "block": "minecraft:birch_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u4e61",
+        "block": "minecraft:birch_door[facing=south,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u534a",
+        "block": "minecraft:chest[facing=south,type=right,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 305,
+          "x": 120,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 125,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u591c",
+        "block": "minecraft:chest[facing=south,type=left,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 305,
+          "x": 121,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 125,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u957f",
+        "block": "minecraft:chest[facing=south,type=single,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 338,
+          "x": 108,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5b9d",
+        "block": "minecraft:player_head[rotation=4]",
+        "tag": {
+          "z": 358,
+          "x": 164,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 134
+        }
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:oak_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 347,
+          "x": 115,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 142,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"<-----\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Carmicheal's\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u6050",
+        "block": "minecraft:yellow_wall_banner[facing=south]",
+        "tag": {
+          "z": 313,
+          "Patterns": [],
+          "x": 135,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 127,
+          "CustomName": "{\"text\":\"HappyNow Insurances\"}"
+        }
+      },
+      {
+        "char": "\u0412",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 332,
+          "x": 143,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 126,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"16th Century\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Loom\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"$530.99\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u04da",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5178",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:stone_brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u4eba",
+        "block": "minecraft:redstone_lamp[lit=true]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "\u03cc",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u95f4",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "5",
+        "block": "minecraft:water[level=0]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "jcEEEEEEEEEEjccc",
+      "jE      \u8fd1\u5440\u65e0 Ej\u53e5\u04cb",
+      "\u0493           Lg  ",
+      "\u0493\u8fd1          Ee  ",
+      "\u0493    \u6389      Eg \u0492",
+      "\u0493           Ee\u533bc",
+      "\u0493\u8fd1   \u6389      Lg  ",
+      "cE      \u0457   Ej  ",
+      "d8LEEEL\u04dfL\u4ed6\u4ed6LE8ee",
+      "        \u65e0\u65e0\u65e0\u65e0    ",
+      "                ",
+      "                ",
+      "                ",
+      "              \u0492 ",
+      " \u04c98gggjee\u04dfi\u561bi\u4e61i\u04df",
+      "  g\u534a\u591c\u957fce\u5b9d       "
+    ],
+    [
+      "geEEEEEEEEEEccgg",
+      "eE          Ej \u03ca",
+      "\u0493           Ee  ",
+      "\u0493           Ec  ",
+      "\u0493           Lc  ",
+      "\u0493           Eeec",
+      "\u0493           Ee  ",
+      "gE      \u0457   Eg  ",
+      "e8EELEE\u04dfLLLLE8gc",
+      "       \u6050 \u03ca\u03ca     ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " \u04c98ceecej\u04dfiiiii\u04df",
+      "  c   jc\u0412       "
+    ],
+    [
+      "ccEEEEEEEEEEjcec",
+      "jE          Eg  ",
+      "eE          Ld  ",
+      "gE          Ed  ",
+      "cE          Ec  ",
+      "dE          Eecj",
+      "eE          Lg  ",
+      "gE      \u0457   Ee  ",
+      "c8ELELEEEEEEE8cc",
+      "\u04da\u04da     \u5178FFFFFFFF",
+      "                ",
+      "                ",
+      "                ",
+      "FFFFFFFFFFFFFFFF",
+      " \u04c98ccgedj\u04dfiiiii\u04df",
+      "  e   je        "
+    ],
+    [
+      "dcddggceedcddjcd",
+      "ecLLLLLLLLLLdjjg",
+      "gdLEEEEEEEELjgdc",
+      "gdLHEEEHEE\u4ebaLejge",
+      "dgL\u4ebaEEEHEEHLcced",
+      "dcLHEEEHEEHLcjec",
+      "gdLEEEEEEEELdcHj",
+      "egLLLLLL\u0457LLLdcHj",
+      "gedccgcccdddegcd",
+      "cdgedjgdcdddddgg",
+      "dHgcgHccgHcedHcc",
+      "eHecdHdccHecdHce",
+      "cHgcdHdcgHcccHgc",
+      "gjdcecjddjdgccdc",
+      "ccgcddgcejddeegc",
+      "eeccgdgdgdceeded"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa\u03ccaaaaaaa",
+      "aaaaaaaa\u0457\u03ccaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa\u03ccaaaaaaa",
+      "aaaaaaaa\u0457\u03ccaaaaaa",
+      "aaaaaaa\u95f45\u03ccaaaaaa",
+      "aaaaaaa\u03cc\u03cc\u95f4aaaaaa",
+      "aaaaaaa\u03cc\u03ccaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaa\u03cca\u03ccaaaaaa",
+      "aaaaaaa\u03cc\u03cc\u03ccaaaaaa",
+      "aaaaaaaa\u03cc\u03ccaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

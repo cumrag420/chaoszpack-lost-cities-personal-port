@@ -1,0 +1,34 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/weather_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Weather - Live Forecast",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Check local weather from the device.",
+    {"heading": "Features", "color": "#2FB3C6", "scale": 1.1},
+    {"bullet_list": [
+      "**Current weather** - fetches live data from open weather APIs",
+      "Approximate location from your IP address",
+      "Current temperature, conditions, and location display",
+      "**5-day forecast** with daily temperatures and conditions",
+      "Weather cards for current and forecast data"
+    ]},
+    {"hr": true},
+    {"heading": "How It Works", "color": "#58A6FF", "scale": 1.1},
+    "The app gets an approximate location from your IP, then queries {#3FB950}Open-Meteo{/}.",
+    "Network requests run in the background.",
+    {"spacer": 6},
+    {"section": {"title": "Data Sources", "content": [
+      {"bullet_list": [
+        "Geolocation: ipapi.co / ipinfo.io",
+        "Weather data: Open-Meteo (no API key required)",
+        "Forecast: five days of temperatures and conditions"
+      ]},
+      "{#FF6B6B}Requires an internet connection.{/}"
+    ]}}
+  ]
+}
+

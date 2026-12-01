@@ -1,0 +1,275 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u04da",
+        "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u041f",
+        "block": "minecraft:barrel[facing=up,open=false]",
+        "tag": {
+          "z": -275,
+          "x": -15,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "minecraft:barrel",
+          "y": 2,
+          "Items": []
+        }
+      },
+      {
+        "char": "H",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u049f",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04d7",
+        "block": "minecraft:tripwire_hook[attached=false,facing=north,powered=false]"
+      },
+      {
+        "char": "\u04d9",
+        "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03bf",
+        "block": "doomsday_decoration:crt[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u0467",
+        "block": "doomsday_decoration:host[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u0477",
+        "block": "doomsday_decoration:crt_3[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u049e",
+        "block": "doomsday_decoration:host_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u04d8",
+        "block": "minecraft:white_wall_banner[facing=north]",
+        "tag": {
+          "z": -268,
+          "Patterns": [
+            {
+              "Color": 8,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 0,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "gru"
+            },
+            {
+              "Color": 8,
+              "Pattern": "bo"
+            }
+          ],
+          "x": -29,
+          "id": "minecraft:banner",
+          "y": -14
+        }
+      },
+      {
+        "char": "\u673a",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u04bc",
+        "block": "minecraft:birch_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": -283,
+          "x": -20,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": -49,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"INFORMATION\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaeabddaddadbaba",
+      "addebebadbddaeae",
+      "dabbbbcbdcdbddad",
+      "ceececbedaeecdeb",
+      "ddeebcbabdaeebab",
+      "abccbaabeadabbde",
+      "dbcedcacaeccedda",
+      "ddbbaaaedabdbbbb",
+      "edbecaecccaeedce",
+      "dcabeadccabeadaa",
+      "eddadbebcadcecac",
+      "cbcceddccddabadd",
+      "badaacbdeddddcde",
+      "decaebbaabdbcdbe",
+      "cdbdbdceeccedece",
+      "cbdecdceeaacbcbg"
+    ],
+    [
+      "bdccccdbx       ",
+      " e xjjjb        ",
+      " a     a     e  ",
+      " c     ax    d  ",
+      " d x   d     d  ",
+      "cdaae\u04dadbc   dbba",
+      " b            x ",
+      "                ",
+      "                ",
+      "                ",
+      " e ead bb\u041f dee d",
+      "    H   H   H   ",
+      "                ",
+      "   bcd dad dec  ",
+      " d  H   H   H   ",
+      "               f"
+    ],
+    [
+      "aeadbbebk       ",
+      " e \u049f   b        ",
+      " e     d     d  ",
+      " e     ak    c  ",
+      " b \u04d7   b     e  ",
+      "bcdae\u04d9ade   ebcc",
+      " c            k ",
+      "                ",
+      "                ",
+      "                ",
+      " a  \u03bf\u0467  \u03bf\u0467  \u03bf\u0467  ",
+      "                ",
+      "                ",
+      "    \u0477\u049e  \u03bf\u0467  \u0477\u049e  ",
+      " e              ",
+      "               f"
+    ],
+    [
+      "cbcbebcck       ",
+      " e     a        ",
+      " a     c     d  ",
+      " d     ek    b  ",
+      " c \u04d8   e     b  ",
+      "deabd\u673aeeb   ebce",
+      " a            k ",
+      "                ",
+      "                ",
+      "                ",
+      " d              ",
+      "                ",
+      "                ",
+      "                ",
+      " c              ",
+      "               f"
+    ],
+    [
+      "cacdbcbd     j  ",
+      " a     e     j  ",
+      " e     b     b  ",
+      " a     b     e  ",
+      " e     b     d  ",
+      "aaeebdaeajjjdebe",
+      " c   \u04bc          ",
+      " j              ",
+      " j              ",
+      " j              ",
+      " d              ",
+      " j              ",
+      " j              ",
+      " j              ",
+      " d              ",
+      " j             f"
+    ],
+    [
+      "babbcbca     d  ",
+      " b     b     d  ",
+      " d     a     b  ",
+      " b     d     c  ",
+      " d     c     c  ",
+      "ebcbceaacdaaaeeb",
+      " b              ",
+      " a              ",
+      " e              ",
+      " a              ",
+      " a              ",
+      " b              ",
+      " c              ",
+      " b              ",
+      " a              ",
+      " b             g"
+    ]
+  ]
+}

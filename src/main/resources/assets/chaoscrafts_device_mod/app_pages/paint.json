@@ -1,0 +1,45 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/paint_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Paint - Digital Canvas",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Draw pixel art and save it as PNG files.",
+    {"heading": "Drawing Tools", "color": "#BC8CFF", "scale": 1.1},
+    {"bullet_list": [
+      "**Brush** - freehand drawing with adjustable size and opacity",
+      "**Pixel** - draw one pixel at a time",
+      "**Eraser** - remove painted pixels",
+      "**Line** - draw straight lines",
+      "**Rectangle** - draw rectangles and squares",
+      "**Circle** - draw circles and ellipses",
+      "**Eyedropper** - pick a color from the canvas"
+    ]},
+    {"hr": true},
+    {"heading": "Canvas & Files", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "Choose a canvas resolution",
+      "GPU rendering through DynamicTexture",
+      "Save images as PNG to your Documents folder",
+      "Recent image gallery with thumbnails",
+      "Open and continue editing saved images"
+    ]},
+    {"spacer": 6},
+    {"heading": "Editing Features", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "**Undo / Redo** history",
+      "Brush size and opacity sliders",
+      "Color palette with custom color selection",
+      "Zoom and pan"
+    ]},
+    {"spacer": 8},
+    {"section": {"title": "Getting Started", "content": [
+      "Choose a resolution or open a recent image, select a tool, and draw.",
+      "PNG files are saved to {#58A6FF}Documents{/} and can be opened from Files."
+    ]}}
+  ]
+}
+

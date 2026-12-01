@@ -1,0 +1,690 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "\u719f",
+        "block": "minecraft:black_wall_banner[facing=west]",
+        "tag": {
+          "z": 322,
+          "Patterns": [],
+          "x": 110,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 138,
+          "CustomName": "{\"text\":\"GO GAME\"}"
+        }
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:acacia_wood[axis=y]"
+      },
+      {
+        "char": "\u821e",
+        "block": "minecraft:end_rod[facing=south]"
+      },
+      {
+        "char": "\u827a",
+        "block": "minecraft:pink_wall_banner[facing=west]",
+        "tag": {
+          "z": 334,
+          "Patterns": [],
+          "x": 110,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 138,
+          "CustomName": "{\"text\":\"Cpencers\"}"
+        }
+      },
+      {
+        "char": "P",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:andesite"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:birch_planks"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:jungle_planks"
+      },
+      {
+        "char": "\u04d4",
+        "block": "minecraft:brown_mushroom_block[down=true,east=true,north=true,south=true,up=true,west=true]"
+      },
+      {
+        "char": "\u04cf",
+        "block": "minecraft:brown_terracotta"
+      },
+      {
+        "char": "\u85cf",
+        "block": "minecraft:brown_mushroom_block[down=true,east=true,north=true,south=true,up=true,west=false]"
+      },
+      {
+        "char": "\u0452",
+        "block": "minecraft:spawner",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 359,
+          "x": 108,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 132,
+          "SpawnRange": "4s",
+          "Delay": "416s"
+        }
+      },
+      {
+        "char": "\u03d0",
+        "block": "minecraft:green_wool"
+      },
+      {
+        "char": "2",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u63d0",
+        "block": "refurbished_furniture:spruce_chair[facing=west,tucked=false]"
+      },
+      {
+        "char": "\u04e6",
+        "block": "minecraft:scaffolding[bottom=false,distance=0,waterlogged=false]"
+      },
+      {
+        "char": "\u56e0",
+        "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+      },
+      {
+        "char": "\u5de5",
+        "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u04e2",
+        "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u04e4",
+        "block": "minecraft:polished_diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u65e0",
+        "block": "minecraft:birch_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 309,
+          "x": 114,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Register Closed\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u4efb",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7ec8",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing=east,shape=default]"
+      },
+      {
+        "char": "\u66f2",
+        "block": "refurbished_furniture:light_gray_kitchen_drawer[facing=east,open=false]",
+        "tag": {
+          "z": 329,
+          "x": 107,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:kitchen_drawer",
+          "y": 141,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5979",
+        "block": "minecraft:birch_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 344,
+          "x": 117,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 141,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"$5,000.00\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u9898",
+        "block": "minecraft:stripped_dark_oak_wood[axis=y]"
+      },
+      {
+        "char": "4",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u6015",
+        "block": "refurbished_furniture:light_microwave[facing=north,open=false]",
+        "tag": {
+          "Processing": "0b",
+          "z": 323,
+          "x": 117,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "Energy": 0,
+          "y": 142,
+          "id": "refurbished_furniture:microwave",
+          "ForgeCaps": {},
+          "Enabled": "0b",
+          "MaxProcessTime": 0,
+          "Powered": "0b",
+          "Items": [],
+          "NodePos": "32160716435598L",
+          "Connections": [
+            "L"
+          ],
+          "ProcessTime": 0
+        }
+      },
+      {
+        "char": "\u8f7d",
+        "block": "refurbished_furniture:light_toaster[facing=north,powered=false]",
+        "tag": {
+          "z": 323,
+          "x": 110,
+          "Heating": "0b",
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "Energy": 0,
+          "y": 142,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:toaster",
+          "MaxProcessTime": 0,
+          "Powered": "0b",
+          "Items": [],
+          "NodePos": "30236571086990L",
+          "Connections": [
+            "L"
+          ],
+          "ProcessTime": 0
+        }
+      },
+      {
+        "char": "\u9e1f",
+        "block": "refurbished_furniture:computer[facing=east,powered=false]",
+        "tag": {
+          "z": 329,
+          "x": 107,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:computer",
+          "y": 142,
+          "NodePos": "29411937390734L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u539f",
+        "block": "minecraft:chest[facing=north,type=single,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 324,
+          "x": 177,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u636e",
+        "block": "refurbished_furniture:light_toaster[facing=south,powered=false]",
+        "tag": {
+          "z": 354,
+          "x": 169,
+          "Heating": "0b",
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "Energy": 0,
+          "y": 142,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:toaster",
+          "MaxProcessTime": 0,
+          "Powered": "1b",
+          "Items": [],
+          "NodePos": "46454367723662L",
+          "Connections": [
+            "L",
+            "47553879351437L"
+          ],
+          "ProcessTime": 0
+        }
+      },
+      {
+        "char": "\u957f",
+        "block": "minecraft:chest[facing=south,type=single,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 338,
+          "x": 108,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5f62",
+        "block": "refurbished_furniture:oak_storage_jar[facing=north]",
+        "tag": {
+          "z": 335,
+          "x": 165,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:storage_jar",
+          "y": 142,
+          "Items": [
+            {
+              "Count": "1b",
+              "Slot": "0b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "1b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "2b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "3b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "4b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "5b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "6b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "7b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "8b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "9b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "10b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "11b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "12b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "13b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "14b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "15b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "16b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            },
+            {
+              "Count": "1b",
+              "Slot": "17b",
+              "id": "minecraft:cookie",
+              "tag": {
+                "RotMultiplier": "1.0d"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "char": "\u95ee",
+        "block": "minecraft:flower_pot"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "        ri     L",
+      "        us     L",
+      "       wym    \u719fL",
+      "        om     L",
+      "        ri     L",
+      "        ri     L",
+      "        ri     L",
+      "        um     L",
+      "       wymmmmvvt",
+      "        yL\u821e   \u821eL",
+      "        ri     L",
+      "        r      L",
+      "        ri     L",
+      "        oL     i",
+      "       wuL    \u827ai",
+      "        uL     i"
+    ],
+    [
+      "       Poslllhlh",
+      "       \u0371uvlllllh",
+      "       womlllhhl",
+      "       Povlhhhhl",
+      "       Gomhhhlll",
+      "       Goslhhhhl",
+      "       Pymlhhlhl",
+      "       Gumllhhll",
+      "       wuslhlhlh",
+      "       Gumllllhh",
+      "       Guslhhlhh",
+      "       Gyvhllhhl",
+      "       Gyshhhlll",
+      "       Gymhlllll",
+      "       wosllllll",
+      "       Gomlhllhh"
+    ],
+    [
+      "        mnnnppnn",
+      "        spnCppCn",
+      "       wmnCpnnCn",
+      "        sp\u04d4\u04cf\u04d4\u04cf\u85cfp",
+      "        sp\u04cf\u04d4\u04cf\u04d4\u04cfn",
+      "        mn\u04d4\u04cf\u04d4\u04cf\u04d4n",
+      "        sp\u04cf\u04d4\u04cf\u04d4\u04cfn",
+      "        sn\u04d4\u04cf\u04d4\u04cf\u04d4n",
+      "       wmn\u04cf\u04d4\u04cf\u04d4\u04cfp",
+      "        vn\u04d4\u04cf\u04d4\u04cf\u04d4n",
+      "        mp\u04cf\u0452\u04cf\u04d4\u04cfn",
+      "        vn\u04d4\u04cf\u04d4\u04cf\u04d4p",
+      "        sn\u04cf\u04d4\u04cf\u04d4\u04cfn",
+      "        mp\u04d4\u04cf\u04d4\u04cf\u04d4p",
+      "       wmnpCnpnn",
+      "        mp\u03d0\u03d02\u03d0\u03d0n"
+    ],
+    [
+      "       Qot\u63d0\u04e6\u56e0  \u5de5",
+      "       Iot \u5de5    ",
+      "       wottttttt",
+      "       Iut   \u04e2\u04e2t",
+      "       \u04e4ut   \u65e0 t",
+      "       Iot     t",
+      "       Qyt\u4efb\u7ec8   t",
+      "       Iut\u63d0\u66f2    ",
+      "       wut \u66f2    ",
+      "       Iyt\u63d0\u66f2    ",
+      "       Qot\u4efb\u7ec8   t",
+      "       Iot     t",
+      "       Qot    \u5979t",
+      "       \u04e4ot   \u04e2\u04e2t",
+      "       wuttttttt",
+      "       Qut\u9898\u9898\u9898\u9898\u9898t"
+    ],
+    [
+      "        r  4    ",
+      "        ov      ",
+      "       wommvmsmm",
+      "        o\u04cf\u04e2\u04e2 \u6015\u8f7ds",
+      "        ri     s",
+      "        r      m",
+      "        r      t",
+      "        y\u04cf \u9e1f    ",
+      "       wo\u04d4      ",
+      "        u\u04cf \u9e1f    ",
+      "        ri     t",
+      "        ri     s",
+      "        ri     m",
+      "        o\u04cf\u04e2\u04e2 \u539f\u636em",
+      "       womvvsmsm",
+      "        o\u03d0\u957f \u957f  v"
+    ],
+    [
+      "        r       ",
+      "        um      ",
+      "       wumsmvssv",
+      "        u\u04d4\u5f62  \u04e2\u04e2m",
+      "        ri     m",
+      "        ri     v",
+      "        ri     t",
+      "        u\u04d4      ",
+      "       wu\u04cf      ",
+      "        y\u04d4      ",
+      "        ri     t",
+      "        ri     m",
+      "        ri     m",
+      "        o\u04d4\u95ee\u95ee \u04e2\u04e2s",
+      "       wymmvmmvm",
+      "        u\u03d0     s"
+    ]
+  ]
+}

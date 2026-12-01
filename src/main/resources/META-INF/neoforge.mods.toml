@@ -1,0 +1,85 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="chaoszpack_port"
+version="1.0.0"
+displayName="ChaosZPack Port"
+description='''
+Unified NeoForge 1.21.1 port and resource pack for ChaosZPack.
+'''
+
+[[dependencies.chaoszpack_port]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.chaoszpack_port]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.chaoszpack_port]]
+    modId="lostcities"
+    type="optional"
+    ordering="BEFORE"
+    side="BOTH"
+
+[[dependencies.chaoszpack_port]]
+    modId="tacz"
+    type="optional"
+    ordering="BEFORE"
+    side="BOTH"
+
+[[mods]]
+modId="survival_instinct"
+version="1.0.2"
+displayName="Survival Instinct"
+displayURL="https://mcreator.net"
+credits="Created using mod maker MCreator; ported to NeoForge 1.21.1"
+authors="tohir, MCreator"
+description='''
+Survival Instinct ported to NeoForge 1.21.1 inside ChaosZPack All-In-One.
+'''
+
+[[dependencies.survival_instinct]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.survival_instinct]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+modId="keerdm_zombie_essentials"
+version="1.4"
+displayName="Keerdm's Zombie Apocalypse Essentials"
+authors="keerdm"
+description='''
+Keerdm Zombie Apocalypse Essentials assets & Lost Cities definitions ported to NeoForge 1.21.1.
+'''
+
+[[dependencies.keerdm_zombie_essentials]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.keerdm_zombie_essentials]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,29 @@
+# Gradle & build outputs
+.gradle/
+build/
+run/
+out/
+
+# Decompiled / temporary work directories
+work_decompiled/
+__pycache__/
+*.py[cod]
+
+# Large binary archives (dependencies & original 1.20.1 inputs)
+libs_1.21.1/*.jar
+input_1.20.1/*.jar
+input_1.20.1/*.zip
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+
+# Crash & debug logs
+*.log
+hs_err_pid*.log

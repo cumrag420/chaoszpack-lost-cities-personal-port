@@ -1,0 +1,241 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u0392",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "\u042d",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "\u03df",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u03b0",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+      },
+      {
+        "char": "\u0478",
+        "block": "minecraft:skeleton_skull[rotation=10]",
+        "tag": {
+          "z": 619,
+          "x": 118,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 139
+        }
+      },
+      {
+        "char": "h",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03b7",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0436",
+        "block": "minecraft:spruce_log[axis=z]"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03b1",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03f9",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=true]"
+      },
+      {
+        "char": "\u03fd",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0426",
+        "block": "minecraft:iron_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u045b",
+        "block": "minecraft:mossy_stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03e5",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u044c",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     oooo       ",
+      "ebbbbbe\u0392\u0392g      ",
+      "fbbbeebbeg      ",
+      "efbfeebe\u042d       ",
+      "bbbbbebbb       ",
+      "bfbebebeb       ",
+      "bbbebfbff       ",
+      "bfbebebbb       ",
+      "fbbbfbbeb       ",
+      "bbfbffbbb       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      ooo       ",
+      "        yg      ",
+      "cc \u03dfkaaagg      ",
+      "w     wdg       ",
+      "    \u03b0 \u03b0d        ",
+      "     \u03b0\u0478h        ",
+      "\u03b7   \u03b0 \u03b0h        ",
+      "\u0436\u038a     h        ",
+      "\u0436\u038a     a        ",
+      "\u03b1     wa\u038a       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      ooo       ",
+      "        zg      ",
+      "ca  \u03dfcddgg      ",
+      "w     wdg       ",
+      "       c        ",
+      "       h        ",
+      "       h        ",
+      "       h        ",
+      "       a        ",
+      "      wc        "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      ooo       ",
+      "        yg      ",
+      "dckkkaca g      ",
+      "w     wdg       ",
+      "       d        ",
+      "       h        ",
+      "       h        ",
+      "       h        ",
+      "       d        ",
+      "      wa        "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      ooo       ",
+      "        yg      ",
+      "dckkkacc g      ",
+      "       c\u03f9       ",
+      "       a        ",
+      "       h        ",
+      "\u03fd      h        ",
+      "\u0426\u045b     h        ",
+      "\u0426\u03e5     a        ",
+      "\u044c      a\u03e5       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "      ooo       ",
+      "bfebbbbeeg      ",
+      "ffefbbbebg      ",
+      "fbbffbfbe       ",
+      "ebbfebfbb       ",
+      "ebbbbfbbb       ",
+      "bebfbfbbb       ",
+      "aebbbbbfb       ",
+      "bfbbbbbbb       ",
+      "fbeebfbbb       "
+    ]
+  ]
+}

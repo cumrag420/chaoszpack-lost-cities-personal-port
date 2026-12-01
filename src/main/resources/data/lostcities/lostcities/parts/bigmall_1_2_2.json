@@ -1,0 +1,413 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:birch_planks"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "\u0452",
+        "block": "minecraft:spawner",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 359,
+          "x": 108,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 132,
+          "SpawnRange": "4s",
+          "Delay": "416s"
+        }
+      },
+      {
+        "char": "R",
+        "block": "minecraft:light_gray_wool"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:gray_concrete_powder"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:jungle_planks"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:yellow_concrete"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "\u5531",
+        "block": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 323,
+          "x": 118,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 132,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u04d5",
+        "block": "minecraft:yellow_terracotta"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "9",
+        "block": "minecraft:red_wool"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u04e4",
+        "block": "minecraft:polished_diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u51fb",
+        "block": "minecraft:polished_diorite_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "\u804a",
+        "block": "minecraft:polished_diorite_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5723",
+        "block": "minecraft:polished_diorite_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "3",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u8fc7",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u0495",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0412",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 332,
+          "x": 143,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 126,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"16th Century\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Loom\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"$530.99\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u0454",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u4e0d",
+        "block": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 340,
+          "x": 170,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 141,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"BeanTown\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u51b2",
+        "block": "minecraft:iron_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u76f8",
+        "block": "minecraft:white_wall_banner[facing=west]",
+        "tag": {
+          "z": 330,
+          "Patterns": [
+            {
+              "Color": 3,
+              "Pattern": "ts"
+            },
+            {
+              "Color": 3,
+              "Pattern": "ls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "bs"
+            },
+            {
+              "Color": 0,
+              "Pattern": "bo"
+            }
+          ],
+          "x": 115,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 136
+        }
+      },
+      {
+        "char": "\u5176",
+        "block": "minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04d8",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "npnnn\u0452RRRnbffA0N",
+      "CnppnRRRRnbffA0E",
+      "ppCnRRRRRnbbfAsN",
+      "npnnRR\u5531RRpbffAAN",
+      "ppnnRRRRRnbffA0N",
+      "CnnpRRRRRpbffA0\u04d5",
+      "npnCRRRRRnbffAAN",
+      "pCnCRRRRRnbffAfN",
+      "pppnRRRRRpbbfA0\u0452",
+      "nnppRRRRRnbffAfE",
+      "nnnnRRRRRpbffA0N",
+      "nnppRRRRRpbffA0N",
+      "pnnnRRRRRpbffA0N",
+      "pppnRRRRRpbffA0E",
+      "nCnCRRRRRnbbfAsN",
+      "ppnnpRRRRpbffAAN"
+    ],
+    [
+      "kzq999kkk9u\u04e4xxxx",
+      "kkkkNqz O9uQxxxx",
+      "qkqk\u51fb\u51fbs O9owxxxz",
+      "kkzqkk\u804aqO9uQxxxx",
+      "q kz\u5723\u5723skz9oQxxxz",
+      "k  kqkzkq9u\u04e4xxx3",
+      " q kkqk k9oQxxxx",
+      "  kz  q O9o\u04e4xxxq",
+      "zkqzkq  O9owxxx\u8fc7",
+      "kqk  k  O9oIxxxx",
+      "qkqzkkkkq9uQxxxx",
+      "k k k   k9oQxxxx",
+      "q q z z k9oOxxxk",
+      "kkzzzq  O9yIxqx3",
+      "kzkkq  kO9owxxzk",
+      "  kqNz  O9oOxxxz"
+    ],
+    [
+      "   999    rx  x ",
+      "    N    Ny xx  ",
+      "         Nywx   ",
+      "      \u0495\u0412 Nux    ",
+      "         irx x  ",
+      "         irxx  \u0454",
+      "         irxx  x",
+      "         Noxxx  ",
+      "         Nuwx   ",
+      "         Nox    ",
+      "          rxxx  ",
+      "         irxxx  ",
+      "\u4e0d        ir x   ",
+      "         Nyxx  \u0454",
+      "         Now    ",
+      "    N    Noxx   "
+    ],
+    [
+      "   999    r     ",
+      "    N    No     ",
+      "         Nyw    ",
+      "         Nu     ",
+      "          r    x",
+      "          rx   \u0454",
+      "         irx    ",
+      "         Nuxx   ",
+      "         Nuw    ",
+      "         Nux    ",
+      "         ir     ",
+      "          r x   ",
+      "         ir     ",
+      "         Nox   \u0454",
+      "         Nuw    ",
+      "    N    Nox    "
+    ],
+    [
+      "   999    r     ",
+      "    N   ONo     ",
+      "    \u51b2   ONow    ",
+      "   \u76f8\u5176   ONo     ",
+      "   \u76f8\u5176    ir    x",
+      "   \u76f8\u5176    ir    3",
+      "   \u76f8\u5176    ir     ",
+      "    \u5176   ONox    ",
+      "   \u76f8\u5176   ONyw    ",
+      "   \u76f8\u5176   ONu     ",
+      "   \u76f8\u5176    ir     ",
+      "   \u76f8\u5176     r     ",
+      "   \u76f8\u5176    ir     ",
+      "   \u76f8\u5176   ONo    3",
+      "\u4e0d   \u5176   ONow    ",
+      "    N   ONy     "
+    ],
+    [
+      "   999    r     ",
+      "    N    Nu     ",
+      "    \u04d8    Nyw    ",
+      "    \u04d8    No     ",
+      "    \u04d8    ir     ",
+      "    \u04d8     r   xh",
+      "    \u04d8    ir     ",
+      "    \u04d8    Nox    ",
+      "    \u04d8    Now    ",
+      "    \u04d8    Nu     ",
+      "    \u04d8    ir     ",
+      "    \u04d8    ir     ",
+      "    \u04d8    ir     ",
+      "    \u04d8    No    h",
+      "    \u04d8    Now    ",
+      "    N    Ny     "
+    ]
+  ]
+}

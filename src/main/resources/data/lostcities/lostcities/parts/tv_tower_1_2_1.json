@@ -1,0 +1,242 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u0466",
+        "block": "minecraft:quartz_bricks"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u5176",
+        "block": "minecraft:birch_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u046e",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u047a",
+        "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+      },
+      {
+        "char": "\u041f",
+        "block": "minecraft:barrel[facing=up,open=false]",
+        "tag": {
+          "z": -275,
+          "x": -15,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "minecraft:barrel",
+          "y": 2,
+          "Items": []
+        }
+      },
+      {
+        "char": "k",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03d0",
+        "block": "refurbished_furniture:computer[facing=north,powered=false]",
+        "tag": {
+          "z": -259,
+          "x": -34,
+          "id": "refurbished_furniture:computer",
+          "y": -21,
+          "NodePos": "-9070971985941L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u9ebd",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0468",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:andesite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03d2",
+        "block": "minecraft:polished_andesite_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aebaddedbdebcdce",
+      "bbeeadaecbdadcdc",
+      "dbeceebbcacebeea",
+      "caecebaebbeeabdc",
+      "ddabddeeeadecebe",
+      "baddbabcdeaacecc",
+      "gaeeecabaa\u0466n\u0466\u0466J\u0466",
+      "iadeebbcag     \u03d5",
+      "aebccddbd       ",
+      "dcdcdbcdd       ",
+      "dadadcabd       ",
+      "aaabcbcdc       ",
+      "ceabcadac       ",
+      "adaedeaee       ",
+      "bdbebecdaa      ",
+      "bdadaabaag      "
+    ],
+    [
+      "        e  abdbd",
+      "       xa   \u5176 x ",
+      "        a       ",
+      "        d       ",
+      "       xe       ",
+      "        e       ",
+      "ia      aaPPP\u046ePP",
+      "aaebecccaa      ",
+      " ece bccd       ",
+      "  \u047a   \u047a b       ",
+      "        d       ",
+      " \u041fac aeba       ",
+      "  \u047a   \u047a b       ",
+      "        e       ",
+      " bdc ddcaa      ",
+      "  \u047a   \u047a aa      "
+    ],
+    [
+      "        b  dbdda",
+      "       kb     k ",
+      "        d       ",
+      "        e       ",
+      "       kb       ",
+      "        a       ",
+      "ag      aa      ",
+      "gicNNNNbai      ",
+      "  \u03d0   \u03d0 a       ",
+      "                ",
+      "        \u9ebd       ",
+      "  \u03d0   \u03d0 \u0468       ",
+      "        \u0468       ",
+      "        b       ",
+      "  \u03d0   \u03d0 aa      ",
+      "        ga      "
+    ],
+    [
+      "        d  ccbab",
+      "       kb     k ",
+      "        d       ",
+      "        a       ",
+      "       ka       ",
+      "        d       ",
+      "aa      aa      ",
+      "gaaNNNNeai      ",
+      "        a       ",
+      "                ",
+      "        \u9ebd       ",
+      "        \u0468       ",
+      "        \u0468       ",
+      "        a       ",
+      "        aa      ",
+      "        aa      "
+    ],
+    [
+      "        c  bdeba",
+      "        a       ",
+      "        b       ",
+      "        a       ",
+      "        d       ",
+      "        e       ",
+      "aa      gg      ",
+      "agebabcaag      ",
+      "        b       ",
+      "        e       ",
+      "        a       ",
+      "        a       ",
+      "        a       ",
+      "        b       ",
+      "        gg      ",
+      "        aa      "
+    ],
+    [
+      "hhhhhhh\u03d2ehhbcdbd",
+      "hhhhhhh\u03d2ehhhhhhh",
+      "hhhhhhh\u03d2ehhhhhhh",
+      "hhhhhhh\u03d2ahhhhhhh",
+      "hhhhhhh\u03d2ahhhhhhh",
+      "hhhhhhh\u03d2ahhhhhhh",
+      "aahhhhh\u03d2iahhhhhh",
+      "aiecaecciahhhhhh",
+      "hhhhhhh\u03d2ahhhhhhh",
+      "hhhhhhh\u03d2ehhhhhTh",
+      "hhhhhhh\u03d2chhhhhhh",
+      "hhhhhhh\u03d2bhhhhhhh",
+      "hhhhhhh\u03d2bhhhhhhh",
+      "hhhhhhh\u03d2dhhhhhhh",
+      "hhhhhhh\u03d2aahhhhhh",
+      "hhhhhhh\u03d2iahhhhTh"
+    ]
+  ]
+}

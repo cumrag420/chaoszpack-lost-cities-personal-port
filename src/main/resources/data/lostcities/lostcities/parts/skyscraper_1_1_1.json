@@ -1,0 +1,273 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03c9",
+        "block": "minecraft:cobblestone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:glass_pane[east=true,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u0418",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=true,west=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u0477",
+        "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u03fb",
+        "block": "minecraft:oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u04a9",
+        "block": "minecraft:skeleton_skull[rotation=12]",
+        "tag": {
+          "z": 622,
+          "x": 76,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 176
+        }
+      },
+      {
+        "char": "e",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u049c",
+        "block": "minecraft:iron_bars[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0409",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0408",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0416",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03c7",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0404",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03aa",
+        "block": "minecraft:oak_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 621,
+          "x": 75,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 219,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"D. Herron\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u0472",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=true]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "       ho       ",
+      "       fo       ",
+      "       ho       ",
+      "       fo       ",
+      "       ho       ",
+      "    \u03c9bb\u038ao       ",
+      "    \u03c9baio       ",
+      "    \u03c9ba\u038ao       ",
+      "ghgighPho       ",
+      " m \u0418Fmmm        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "aabbbabao       ",
+      "bbbbbabdo       ",
+      "bbababbdo       ",
+      "aab\u0477abbao       ",
+      "baababaao       ",
+      "bb   \u03c9aao       ",
+      "bb   \u03c9ado       ",
+      "aa   \u03c9ado       ",
+      "dddadddao       ",
+      " \u0418FF\u0418mmm        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "y     kio       ",
+      "\u03fby\u03fb  k fo       ",
+      "y\u04a9y  k eo       ",
+      "\u03fby    kfo       ",
+      " \u049c\u0409\u0408\u0408\u0416 ho       ",
+      " \u03c7     fo       ",
+      " \u03c7     eo       ",
+      " \u0404     fo       ",
+      "ghgegegio       ",
+      " FmmF\u0418 m        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "       io       ",
+      "       fo       ",
+      "       ho       ",
+      "       fo       ",
+      "       io       ",
+      "       fo       ",
+      "      \u03aaio       ",
+      "       fo       ",
+      "ghgeghgho       ",
+      "FmmmmF \u0418        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "       ao       ",
+      "       ao       ",
+      "       do       ",
+      "       do       ",
+      "       ao       ",
+      "       do       ",
+      "       ao       ",
+      "       do       ",
+      "adaddadd\u0472       ",
+      " mmmmmFF        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "       ho       ",
+      "       f        ",
+      "       ho       ",
+      "       f        ",
+      "       eo       ",
+      "       f        ",
+      "       ho       ",
+      "       f        ",
+      "gigeghgeF       ",
+      " m mmm F        ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

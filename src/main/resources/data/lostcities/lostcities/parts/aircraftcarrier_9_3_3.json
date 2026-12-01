@@ -1,0 +1,231 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "\u6c49",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5f26",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:black_stained_glass"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:quartz_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u79d8",
+        "block": "minecraft:furnace[facing=south,lit=false]",
+        "tag": {
+          "z": 983,
+          "x": -458,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:furnace",
+          "y": 130,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u03d3",
+        "block": "minecraft:quartz_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:quartz_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:quartz_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u79c9",
+        "block": "minecraft:redstone_wall_torch[facing=east,lit=true]"
+      },
+      {
+        "char": "\u7ed8",
+        "block": "minecraft:lever[face=wall,facing=east,powered=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "dccdeebdeedebcee",
+      "beceeadecaaeeaba",
+      "cceedabccadecbae",
+      "dceccdbaddbdecdb",
+      "daaadbdaeabcaacb",
+      "dbebaeaedceddcea",
+      "badcaeaeccadbecc",
+      "eabecbaeadebcebb",
+      "dddadeeaaddbccbc",
+      "badceedeebaecbee",
+      "eebecdacdecdacca",
+      "cbcbdbdecdebcbdd",
+      "cdaabeedacceceaa",
+      "aacbeabbaeadaabc",
+      "edaaaaceeaadddaa",
+      "aabdddaaeededbcc"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "    yy      n   ",
+      "    yy          ",
+      "   ynny   \u6c49     ",
+      "    yy    \u5f26     ",
+      "  y    y        ",
+      "                ",
+      "                ",
+      " n      n       ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "            n   ",
+      "    ss          ",
+      "   szCs         ",
+      "   soos   \u6c49     ",
+      "  ssQQss  \u5f26     ",
+      "  ssQQss        ",
+      "ssssQQssss      ",
+      "zs \u79d8\u03d3\u03d3\u79d8 sC      ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "            n   ",
+      "                ",
+      "                ",
+      "                ",
+      "          \u6c49     ",
+      "          \u5f26     ",
+      "    ss          ",
+      "    ww          ",
+      "    JK          "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "            n   ",
+      "             fff",
+      "            ffff",
+      "            ffff",
+      "            ffff",
+      "          \u6c49 ffff",
+      "          \u5f26 ffff",
+      "            ffff",
+      "             fff"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "               f",
+      "            nff ",
+      "            fgbc",
+      "            fcbe",
+      "           fd\u79c9 c",
+      "           fb  b",
+      "           fc\u7ed8Cd",
+      "          \u6c49fc  d",
+      "          \u5f26fe\u79c9 e",
+      "            fcb "
+    ]
+  ]
+}

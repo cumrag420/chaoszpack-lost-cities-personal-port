@@ -1,0 +1,40 @@
+[gun]
+	#The default fire sound range (block)
+	DefaultGunFireSoundDistance = 64
+	#The silencer default fire sound range (block) - rewards scavenging muzzle suppressors
+	DefaultGunSilenceSoundDistance = 12
+	#The range (block) of other gun sound, reloading sound etc.
+	DefaultGunOtherSoundDistance = 12
+	#Whether or not gunfire sound angers nearby mobs
+	EnableGunSoundAnger = true
+	#The default range (block) for gunfire sound to anger neutral mobs
+	DefaultGunSoundNeutralMobAngerDistance = 20
+	#The default range (block) for unsuppressed gunfire sound to attract hostile mobs
+	DefaultGunSoundHostileMobAngerDistance = 48
+	CreativePlayerConsumeAmmo = true
+	AutoReloadWhenRespawn = false
+
+[ammo]
+	ExplosiveAmmoDestroysBlock = true
+	ExplosiveAmmoFire = false
+	ExplosiveAmmoKnockBack = true
+	EnableSableCompat = true
+	ExplosiveAmmoVisibleDistance = 192
+	PassThroughBlocks = []
+	DestroyGlass = true
+	DestroyBlocks = ["#c:glass_blocks", "#c:glass_panes"]
+	DestroyBlockHardnessThreshold = 1.0
+	IgniteBlock = true
+	IgniteEntity = true
+	IgnoreTeamFriendlyFire = false
+	EnableBulletDamageIgnoreList = false
+	BulletDamageIgnoreList = ["minecraft:painting", "minecraft:item_frame", "minecraft:glow_item_frame"]
+	GlobalBulletSpeedModifier = 2.0
+
+[other]
+	DefaultPackDebug = false
+	HideGunPackCompatibilityWarning = true
+	TargetSoundDistance = 128
+	ServerHitboxOffset = 3.0
+	ServerHitboxLatencyFix = true
+	ServerHitboxLatencyMaxSaveMs = 1000.0

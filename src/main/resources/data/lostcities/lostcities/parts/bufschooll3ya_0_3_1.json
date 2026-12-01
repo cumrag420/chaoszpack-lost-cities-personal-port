@@ -1,0 +1,218 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:dark_oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0376",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:oak_wood[axis=y]"
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03a6",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03ae",
+        "block": "minecraft:spruce_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0463",
+        "block": "minecraft:spruce_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u04e8",
+        "block": "minecraft:spruce_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0375",
+        "block": "minecraft:oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0397",
+        "block": "minecraft:dark_oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:dark_oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u037b",
+        "block": "minecraft:oak_leaves[distance=3,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0396",
+        "block": "minecraft:oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0387",
+        "block": "minecraft:dark_oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u039e",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0377",
+        "block": "minecraft:dark_oak_leaves[distance=3,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03c8",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0384",
+        "block": "minecraft:oak_leaves[distance=4,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04b1",
+        "block": "minecraft:spruce_fence[east=true,north=true,south=true,waterlogged=false,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "     D          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     \u0376H         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     \u03ca\u03a6         ",
+      "     \u03aeH         ",
+      "      \u0463         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     \u0376\u03a6         ",
+      "      H\u04e8        ",
+      "      H         ",
+      "      \u03a3         ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     \u0375          ",
+      "     \u0397  r       ",
+      "   \u037b H   u      ",
+      "    \u0375\u0397H rr      ",
+      "   r  \u0396\u0387 r      ",
+      "      H  r      ",
+      "       r        ",
+      "      uuu       ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "   rr rr        ",
+      "     eu         ",
+      "     r          ",
+      "      \u037b u       ",
+      "    \u0375\u039e\u0375\u0377 r      ",
+      "   \u0375\u0397H\u03a6   u     ",
+      "    \u0375\u03ae\u03c8 rr      ",
+      "     \u0387\u0396\u0387 u      ",
+      "   r \u0397H\u0373u       ",
+      "      h         ",
+      "     u r        ",
+      "     eu ru      ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "      u         ",
+      "   r  h         ",
+      "     eu u       ",
+      "   \u037b\u0375\u039e  h       ",
+      "   \u0387\u0397H\u0397  u      ",
+      "   \u0377  \u0387\u037b\u0384       ",
+      " r  \u0377 \u0377\u0384  e     ",
+      " e r     e      ",
+      "   rh \u0376H u      ",
+      "    rr \u04b1\u0373       ",
+      "       \u03a3  h     ",
+      "      r         ",
+      "      r         "
+    ]
+  ]
+}

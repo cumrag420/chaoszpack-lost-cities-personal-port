@@ -1,0 +1,251 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:chiseled_quartz_block"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "\u8d44",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "\u660e",
+        "block": "refurbished_furniture:light_gray_basin[facing=north]",
+        "tag": {
+          "z": -256,
+          "x": -49,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:basin",
+          "y": -52,
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          }
+        }
+      },
+      {
+        "char": "\u4e8b",
+        "block": "minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u65f6",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u5fc3",
+        "block": "minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u8def",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "V",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u049f",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7ecf",
+        "block": "minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u5de5",
+        "block": "minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u81ea",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5bf9",
+        "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "yyQbadbcbcrrrJCn",
+      "ybbdcQbacaCoonnn",
+      "cabaabcadaonoKro",
+      "ybdQcdacb\u8d44JrJJnJ",
+      "QacyydcaydCorJoJ",
+      "Qdcaddycy\u8d44roKoKo",
+      "cbQcaaaayycaccb\u8d44",
+      "bQydddcyccbbadyb",
+      "cydbayaybcQQaayd",
+      "cbcadadQbaaaaycy",
+      "ddabydaycaQcdcbb",
+      "yQadQddbccdbydcd",
+      "dbQbycadcddycacc",
+      "QbccbaaayaaQadcy",
+      "acydcbddbbbbyddc",
+      "abydddbcayydddaa"
+    ],
+    [
+      "  U     bcxexa \u660e",
+      "     U   b\u4e8bc\u4e8bb  ",
+      "         d      ",
+      "   U    ga      ",
+      "\u65f6       ia\u5fc3b\u5fc3c\u5fc3b",
+      "\u65f6       \u8defcxcxbxe",
+      "  U      acaadac",
+      " U         aa   ",
+      "          UU    ",
+      "       U        ",
+      "          U     ",
+      " U  U           ",
+      "  U             ",
+      "\u65f6          U    ",
+      "                ",
+      "                "
+    ],
+    [
+      "  V      e\u049fd\u049fd  ",
+      "     V   a\u7ecfc\u7ecfd  ",
+      "         a      ",
+      "   V    aa      ",
+      "        ag\u5de5c\u5de5b\u5de5d",
+      "        \u8defe\u81eaa\u81eae\u81eae",
+      "  V      edaacbe",
+      " V         ai   ",
+      "          VV    ",
+      "       V        ",
+      "          V     ",
+      " V  V           ",
+      "  V             ",
+      "           V    ",
+      "                ",
+      "                "
+    ],
+    [
+      "         a b d  ",
+      "         a a e  ",
+      "         c      ",
+      "        aa      ",
+      "        ga a d b",
+      "        \u8defd d e a",
+      "         deaidcc",
+      "           ia   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         e      ",
+      "         a      ",
+      "         e      ",
+      "        aa      ",
+      "        gg      ",
+      "        \u5bf9a      ",
+      "         cdgacda",
+      "           aa   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "         b      ",
+      "         e      ",
+      "         d      ",
+      "        aa      ",
+      "        aa      ",
+      "         d      ",
+      "         ebaadad",
+      "           aa   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

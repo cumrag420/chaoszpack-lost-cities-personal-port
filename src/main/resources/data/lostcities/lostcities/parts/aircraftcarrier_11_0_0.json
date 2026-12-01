@@ -1,0 +1,211 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:water[level=8]"
+      },
+      {
+        "char": "\u0497",
+        "block": "minecraft:water[level=1]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "\u4f6c",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=true]"
+      },
+      {
+        "char": "\u7f69",
+        "block": "minecraft:water[level=2]"
+      },
+      {
+        "char": "\u634f",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "\u77e2",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=true]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u5e9a",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=true]"
+      },
+      {
+        "char": "\u7fdf",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=true]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u8c1c",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u9a7b",
+        "block": "minecraft:furnace[facing=west,lit=false]",
+        "tag": {
+          "z": 953,
+          "x": -551,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:furnace",
+          "y": 120,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:quartz_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:black_stained_glass"
+      },
+      {
+        "char": "\u632f",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4eff",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "       m m      ",
+      "      mm mmm    ",
+      "     m mmmmmmm  ",
+      "     m  mmmm  m ",
+      "     m mmmmmmm  ",
+      "      mm mmm    ",
+      "       m m      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "       m m      ",
+      "      mm mmm    ",
+      "     m mmmmmmm  ",
+      "     m  mmmm  m ",
+      "     m mmmmmmm  ",
+      "      mm mmm    ",
+      "       m m      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "       m m      ",
+      "      mm mmm    ",
+      "     m mmmmmmm  ",
+      "     m  mmmm  m ",
+      "     m mmmmmmm  ",
+      "      mm mmm    ",
+      "       m m      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "       m m      ",
+      "      mm mmm    ",
+      "     m mmmmmmm  ",
+      "     m  mmmm  m ",
+      "     m mmmmmmm  ",
+      "      mm mmm    ",
+      "       m m      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "       m m      ",
+      "      mm \u0497mm    ",
+      "     mnm\u0497\u4f6c\u0497\u0497mm  ",
+      "     m  \u7f69\u0497\u4f6c\u4f6cn m ",
+      "     mnm\u0497\u4f6c\u0497\u0497mm  ",
+      "      mm \u0497mm    ",
+      "       m m      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "       \u0497\u634f\u0497      ",
+      "      m\u0497\u77e2smm    ",
+      "     m\u5e9am\u7fdfsw\u8c1cm\u0497  ",
+      "     m\u9a7bQQQoos\u77e2\u0497 ",
+      "     m\u634fm\u632fsx\u4effm\u0497  ",
+      "      m\u0497\u77e2\u77e2mm    ",
+      "       \u0497\u5e9a\u0497      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

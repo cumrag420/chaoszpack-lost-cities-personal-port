@@ -1,0 +1,397 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u8c01",
+        "block": "minecraft:scaffolding[bottom=true,distance=2,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u7edf",
+        "block": "minecraft:scaffolding[bottom=true,distance=1,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u04e6",
+        "block": "minecraft:scaffolding[bottom=false,distance=0,waterlogged=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "\u04eb",
+        "block": "minecraft:bricks"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:andesite"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:birch_planks"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:dark_oak_planks"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:jungle_planks"
+      },
+      {
+        "char": "\u53f0",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:acacia_wood[axis=y]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u63d0",
+        "block": "refurbished_furniture:spruce_chair[facing=west,tucked=false]"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u767d",
+        "block": "minecraft:smoker[facing=west,lit=false]",
+        "tag": {
+          "z": 326,
+          "x": 178,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:smoker",
+          "y": 141,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u9c7c",
+        "block": "minecraft:yellow_wall_banner[facing=east]",
+        "tag": {
+          "z": 327,
+          "Patterns": [],
+          "x": 176,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 141,
+          "CustomName": "{\"text\":\"WcMonalds\"}"
+        }
+      },
+      {
+        "char": "\u6c34",
+        "block": "minecraft:polished_andesite_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5594",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u771f",
+        "block": "minecraft:packed_ice"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u6797",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u7ea6",
+        "block": "minecraft:nether_brick_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "2",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "\u8bd5",
+        "block": "minecraft:stone_pressure_plate[powered=false]"
+      },
+      {
+        "char": "\u8d70",
+        "block": "minecraft:iron_door[facing=west,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u592e",
+        "block": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u7a0b",
+        "block": "minecraft:birch_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 321,
+          "x": 150,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 126,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"===============\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"---------------\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"===============\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"---------------\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u9519",
+        "block": "minecraft:yellow_stained_glass"
+      },
+      {
+        "char": "\u6708",
+        "block": "minecraft:blue_stained_glass"
+      },
+      {
+        "char": "\u5e38",
+        "block": "minecraft:light_blue_stained_glass"
+      },
+      {
+        "char": "\u8fdb",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u8054",
+        "block": "minecraft:blue_wall_banner[facing=south]",
+        "tag": {
+          "z": 335,
+          "Patterns": [
+            {
+              "Color": 14,
+              "Pattern": "hhb"
+            },
+            {
+              "Color": 0,
+              "Pattern": "ls"
+            },
+            {
+              "Color": 0,
+              "Pattern": "ms"
+            },
+            {
+              "Color": 0,
+              "Pattern": "rs"
+            },
+            {
+              "Color": 11,
+              "Pattern": "bo"
+            }
+          ],
+          "x": 175,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 145
+        }
+      },
+      {
+        "char": "x",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "  \u8c01 r           ",
+      "  \u7edfmy           ",
+      "  \u04e6suw          ",
+      "  \u7edfmy           ",
+      "  \u8c01 r           ",
+      "  \u8c01ir           ",
+      "  \u7edfir           ",
+      "\u8c01\u7edf\u04e6my           ",
+      "vvvsuw          ",
+      "   \u04ebu           ",
+      "   ir           ",
+      "   ir           ",
+      "   ir           ",
+      "   \u04ebo           ",
+      "   \u04ebyw          ",
+      "   \u04ebo           "
+    ],
+    [
+      "hhlmo\u0371          ",
+      "lhlsuP          ",
+      "lhhvow          ",
+      "llhvoP          ",
+      "hlhvoP          ",
+      "llhvoP          ",
+      "lhhmuG          ",
+      "hhlmoG          ",
+      "hllsow          ",
+      "lhhmo\u0371          ",
+      "llhsyP          ",
+      "hllmyG          ",
+      "lllsuP          ",
+      "hhhvoP          ",
+      "llhsow          ",
+      "hlhsy\u0371          "
+    ],
+    [
+      "nnpnm           ",
+      "nnnnm           ",
+      "pnnnsw          ",
+      "KKKns           ",
+      "KKKpv           ",
+      "KKKpv           ",
+      "KKKns           ",
+      "KKKps           ",
+      "KKKnmw          ",
+      "KKKpm           ",
+      "KKKCm           ",
+      "KKKpm           ",
+      "KKKps           ",
+      "KKKCv           ",
+      "npnnmw          ",
+      "hhhnm           "
+    ],
+    [
+      "  \u53f0toI          ",
+      " \u63d0\u53f0toI          ",
+      "ttttuw          ",
+      "  LtuQ          ",
+      "  LtoI          ",
+      "  LtoI          ",
+      "  \u767dtoQ          ",
+      "\u9c7c \u767dtoI          ",
+      "  \u767dtuw          ",
+      "  \u6c34tuQ          ",
+      " \u5594\u771ftuO          ",
+      " \u6797\u771ftoI          ",
+      " \u5594\u771ftyI          ",
+      " \u6797\u771ftuQ          ",
+      "ttttow          ",
+      "  htuO          "
+    ],
+    [
+      "   ir           ",
+      "   mo           ",
+      "mmssow          ",
+      "  \u7ea62y           ",
+      "  \u7ea6ir           ",
+      "  \u7ea6 r           ",
+      "  \u8bd5ir           ",
+      "  \u8bd52o           ",
+      "  \u8bd52ow          ",
+      "   2o           ",
+      " \u8d70\u771fir           ",
+      " \u592e\u771fir           ",
+      " \u8d70\u771fir           ",
+      " \u592e\u771f2o           ",
+      "mvmmow          ",
+      "   2o           "
+    ],
+    [
+      "   ir           ",
+      "   so           ",
+      "mmvmuw          ",
+      " \u7a0b\u95192y           ",
+      " \u7a0b\u6708ir           ",
+      " \u7a0b\u5e38ir           ",
+      "   ir           ",
+      "   2o           ",
+      "   2ow          ",
+      "   2o           ",
+      "  \u8fdbir           ",
+      "  \u8fdbir           ",
+      "  \u8fdbir           ",
+      "  \u8fdb2o           ",
+      "mmmvyw          ",
+      " \u8054 2ox          "
+    ]
+  ]
+}

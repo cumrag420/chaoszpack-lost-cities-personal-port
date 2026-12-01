@@ -1,0 +1,101 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "builtin/entity",
+  "texture_size": [
+    128,
+    128
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        47.25,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -1,
+        -7.25
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        47.25,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -1,
+        -6.25
+      ]
+    },
+    "firstperson_righthand": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "translation": [
+        -1.5,
+        0,
+        0.25
+      ]
+    },
+    "gui": {
+      "rotation": [
+        180,
+        -34.5,
+        180
+      ],
+      "translation": [
+        1.75,
+        -6,
+        0
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        1.5,
+        -14.25
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        180,
+        -90,
+        180
+      ],
+      "translation": [
+        3.25,
+        -5,
+        -0.25
+      ]
+    },
+    "on_shelf": {
+      "rotation": [
+        180,
+        0,
+        180
+      ],
+      "translation": [
+        0,
+        0,
+        4
+      ]
+    }
+  },
+  "textures": {
+    "particle": "minecraft:block/iron_block"
+  }
+}

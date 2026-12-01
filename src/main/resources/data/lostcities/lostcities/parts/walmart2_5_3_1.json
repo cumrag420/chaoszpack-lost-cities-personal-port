@@ -1,0 +1,234 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "\u6b7b",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "\u9ed1",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=true]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:blue_concrete"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "\u04b0",
+        "block": "minecraft:vine[east=true,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u04ad",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u601d",
+        "block": "minecraft:vine[east=true,north=true,south=false,up=false,west=true]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u90a3",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u8bf7",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u6cb9",
+        "block": "minecraft:vine[east=true,north=true,south=false,up=true,west=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u6570",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=false]"
+      },
+      {
+        "char": "\u5929",
+        "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u4ed6",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      " mm m m mmm m mm",
+      "mp  e\u6b7b e   p\u9ed1\u6b7bHz",
+      "ggggggggggggggCz",
+      "gggggggggggggggo",
+      "gggggggggggggggp",
+      "gggggggggggggggo",
+      "gCgggggggHgggggp",
+      "fHfeeppfyzeeypof",
+      "\u04b0   \u04ad\u04ad\u601d\u04ad      ii",
+      " i ii   ii  i   ",
+      "                ",
+      "                ",
+      "                ",
+      "          O     ",
+      "                "
+    ],
+    [
+      "                ",
+      " mm m m mmm m mm",
+      "mfepp\u6b7bemo p\u90a3f\u6b7bzC",
+      "ggggggggggggggEC",
+      "gggggggggggggggf",
+      "gggggggggggggggf",
+      "gggggggggggggggf",
+      "gzgggggggCgggggf",
+      "yCoeooeyfDpeyffo",
+      "\u04b0  \u04ad\u8bf7iii\u04ad\u04ad    ii",
+      " i i    ii  i   ",
+      "                ",
+      "                ",
+      "                ",
+      "          O     ",
+      "                "
+    ],
+    [
+      "                ",
+      " m    m  m  m mm",
+      "mo  fmpm om\u90a3f\u90a3Ez",
+      "ggggggggggggggEC",
+      "gggggggggggggggy",
+      "ggggggggggggggge",
+      "gggggggggggggggo",
+      "gzgggggggzgggggf",
+      "oEfpfyepeHfyyypo",
+      "\u04b0 \u04ad iiiii \u04ad\u04ad  ii",
+      " i          i   ",
+      "                ",
+      "                ",
+      "                ",
+      "          O     ",
+      "                "
+    ],
+    [
+      "                ",
+      "      m     m   ",
+      "mmopmmem m mf\u90a3zz",
+      "ggggggggggggggEC",
+      "gggggggggggggggp",
+      "gggggggggggggggo",
+      "gggggggggggggggo",
+      "gHgggggggEggggge",
+      "ozeefpyefzoefeyp",
+      "\u6cb9\u04adj iiii   \u6cb9\u04ad ii",
+      " i          i   ",
+      "                ",
+      "                ",
+      "                ",
+      "          O     ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "mm  mmmm m mm\u90a3zz",
+      "ggggggggggggggDD",
+      "gggggggggggggggo",
+      "gggggggggggggggf",
+      "gggggggggggggggf",
+      "gEgggggggEgggggy",
+      "ozoofoooyCeefyee",
+      "\u04ad   ii     \u04ad    ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          O     ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "mm  \u6570      mm\u90a3Ez",
+      "ggggggggggggggzE",
+      "gggggggggggggggf",
+      "gggggggggggggggf",
+      "gggggggggggggggy",
+      "gCgggggggEgggggp",
+      "pEepfepfyzfeofee",
+      " \u5929       \u4ed6\u04ad     ",
+      " t  vv   t  vv  ",
+      " t v v v t     v",
+      " t v  v  t      ",
+      " \u4ed6v  v   t v  vv",
+      " t v v   tO v   ",
+      " t       t      "
+    ]
+  ]
+}

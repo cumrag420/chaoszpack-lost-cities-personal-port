@@ -1,0 +1,319 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "\u624b",
+        "block": "minecraft:observer[facing=down,powered=false]"
+      },
+      {
+        "char": "\u8f7f",
+        "block": "minecraft:command_block[conditional=false,facing=up]",
+        "tag": {
+          "z": 994,
+          "powered": "0b",
+          "x": -465,
+          "auto": "0b",
+          "UpdateLastExecution": "1b",
+          "ForgeCaps": {},
+          "id": "minecraft:command_block",
+          "y": 136,
+          "conditionMet": "1b",
+          "Command": "",
+          "SuccessCount": 0,
+          "CustomName": "{\"text\":\"@\"}",
+          "TrackOutput": "1b"
+        }
+      },
+      {
+        "char": "\u4fca",
+        "block": "minecraft:observer[facing=north,powered=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u7236",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 953,
+          "x": -457,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-125619199569803L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u6cb9",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": 966,
+          "x": -410,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-112699937890187L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:black_stained_glass"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u537f",
+        "block": "minecraft:chest[facing=east,type=single,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 963,
+          "x": -456,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 107,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u51f9",
+        "block": "refurbished_furniture:spruce_desk[facing=north,left=true,right=false]"
+      },
+      {
+        "char": "\u8038",
+        "block": "refurbished_furniture:spruce_desk[facing=north,left=true,right=true]"
+      },
+      {
+        "char": "\u9a86",
+        "block": "refurbished_furniture:spruce_desk[facing=north,left=false,right=true]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u803f",
+        "block": "refurbished_furniture:spruce_desk[facing=south,left=false,right=false]"
+      },
+      {
+        "char": "\u748b",
+        "block": "refurbished_furniture:dark_ceiling_light[face=wall,facing=east,powered=false]",
+        "tag": {
+          "z": 990,
+          "x": -475,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 139,
+          "NodePos": "-130567001743221L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u78ca",
+        "block": "refurbished_furniture:dark_ceiling_light[face=wall,facing=south,powered=false]",
+        "tag": {
+          "z": 986,
+          "x": -477,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 139,
+          "NodePos": "-131116757573493L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u9171",
+        "block": "refurbished_furniture:dark_ceiling_light[face=wall,facing=north,powered=false]",
+        "tag": {
+          "z": 997,
+          "x": -462,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 139,
+          "NodePos": "-126993588924277L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u62ef",
+        "block": "refurbished_furniture:dark_range_hood[facing=south,powered=false]",
+        "tag": {
+          "z": 998,
+          "x": -455,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:range_hood",
+          "y": 139,
+          "NodePos": "-125069443571573L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:observer[facing=south,powered=false]"
+      },
+      {
+        "char": "\u7a0e",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "b\u624bb             ",
+      "\u8f7f\u4fcaa             ",
+      "cgb             ",
+      " cc\u7236   \u6cb9\u6cb9    \u6cb9eo",
+      "   bedcecbebdaa ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "dbcddbdebdabecdd",
+      "acedeeaadbcceacd",
+      "dbacebdbdaeeeeca",
+      "bceedaecbdcceecd",
+      "edbddededecdbeec",
+      "d\u624bcaeeddbebcacca",
+      " bbbbbdcbebecaec",
+      "   ebcacedbaacdg",
+      "   aecedcabec   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  bcaceecc\u537f     ",
+      "    \u51f9\u8038\u9a86         ",
+      "   w   w        ",
+      "                ",
+      "                ",
+      " \u624b              ",
+      "cb              ",
+      "  b x   x   x ec",
+      "  b   \u803f   \u803f  ba ",
+      "   cabaeaedaa   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  bbacecad\u748b     ",
+      "         \u78ca      ",
+      "                ",
+      "                ",
+      "                ",
+      "\u9171\u624b              ",
+      "e\u748b              ",
+      "da              ",
+      " c \u9171           f",
+      "  ee\u748b \u62ef   \u62ef \u6cb9bef",
+      "   ccaacadcada  ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "cadabebadeabebde",
+      "ddccaddcecccdaeb",
+      "daebebdccbbbedcd",
+      "c\u03d4cecdedabcbadcb",
+      "c\u03d4cebaadeeacdbce",
+      "b\u624bccedbddebacecb",
+      "eedaebaeecbadaba",
+      "  adaaaececbabbe",
+      "  aaeccbeaabbcd ",
+      "   addeacddeb   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "    abedcbcec   ",
+      "    ecabdabca   ",
+      "ab              ",
+      " \u624ba            c",
+      "  ea          d ",
+      "   bc\u7a0e\u7a0e\u7a0e\u7a0e\u7a0e\u7a0e\u7a0e\u7a0ec  ",
+      "oo  cbecbabab   ",
+      "  o            o",
+      "  o          oo ",
+      "   oooooooooo   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

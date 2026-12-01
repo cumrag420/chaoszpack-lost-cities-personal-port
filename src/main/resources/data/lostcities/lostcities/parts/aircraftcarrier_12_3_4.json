@@ -1,0 +1,215 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:iron_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u4ecb",
+        "block": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7ea6",
+        "block": "minecraft:smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u66b4",
+        "block": "minecraft:smooth_quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u987b",
+        "block": "minecraft:smooth_quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "\u95ef",
+        "block": "minecraft:lever[face=ceiling,facing=west,powered=true]"
+      },
+      {
+        "char": "\u5537",
+        "block": "minecraft:white_wall_banner[facing=west]",
+        "tag": {
+          "z": 944,
+          "Patterns": [
+            {
+              "Color": 8,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 0,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "gru"
+            },
+            {
+              "Color": 8,
+              "Pattern": "bo"
+            }
+          ],
+          "x": -405,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 110
+        }
+      },
+      {
+        "char": "\u7a74",
+        "block": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=true,waterlogged=false]"
+      },
+      {
+        "char": "\u6551",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cbdbbaebcddaaaad",
+      "babebcaeadbaaeae",
+      "abbbaaebccbbaecc",
+      "eebbcbcdceadaceb",
+      "deceddabdbcaacbe",
+      "iiiiiiiiiiiiiiii",
+      "bbabdbeedeebabae",
+      "abceecebcbbecbdc",
+      "fdadbddbbbdcabee",
+      "dfeaabcacdedccab",
+      " afdaaaaeeddedda",
+      "edfbeecbdcceeaba",
+      " efdaeeddbecbaAA",
+      " fcbedbeAAAAA\u4ecb  ",
+      "fdbcaAAA        ",
+      "AA              "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "\u7ea6               ",
+      "i\u7ea6              ",
+      "fi\u66b4             ",
+      "ai\u66b4             ",
+      " i\u66b4             ",
+      "i\u66b4              ",
+      "\u987b               ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "i               ",
+      "ai              ",
+      "Mi    \u95ef         ",
+      "\u5537i              ",
+      "i               ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "\u7ea6               ",
+      "c\u66b4              ",
+      "dbdddca\u7a74        ",
+      "d\u66b4              ",
+      "\u987b               ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "\u6551               ",
+      "\u6551               ",
+      "\u6551               ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

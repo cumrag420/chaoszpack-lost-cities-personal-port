@@ -1,0 +1,40 @@
+{
+  "pagefile_banner": "modid:textures/gui/marketplace/banner.png",
+  "aspect_ratio": "12:2",
+  "banner_height": 120,
+  "_banner_height_note": "Optional explicit banner field height in pixels. When set, this overrides aspect_ratio for banner container sizing.",
+  "banner_seperation": 0,
+  "_banner_seperation_note": "Optional gap between multiple banners in pixels. Set to 0 for no separation. Omit it to use the automatic default spacing.",
+  "_banner_width_note": "Default banner height: 120px if 'aspect_ratio' is omitted. Provide aspect_ratio as \"width:height\" (e.g. \"12:4\"). Rendered width = panel width (cw - 40); header height = round(width * (height/width)). Recommended asset width: ~300px",
+  "headline": "Your App Name - Short Description",
+  "headline_scale": 1.4,
+  "curseforge_url": null,
+  "_curseforge_note": "Optional CurseForge link. Set to a URL string to show a CurseForge button on the app page. Set to null or omit to hide.",
+  "modrinth_url": null,
+  "_modrinth_note": "Optional Modrinth link. Set to a URL string to show a Modrinth button on the app page. Set to null or omit to hide.",
+  "needs_addon": false,
+  "_needs_addon_note": "Set to true to display an addon requirement notice. When true, the notice appears at the top of the description area with a black transparent overlay, barrier block icons on the left/right, and the message text in the center.",
+  "needs_addon_text": "This App Requires another Addon to be Installed !",
+  "_needs_addon_text_note": "This is the text displayed in the addon requirement notice. Only used if needs_addon is true.",
+  "addon_required_mod_id": null,
+  "_addon_required_mod_id_note": "The mod ID of the required addon. When set, the Install button is disabled if the addon is not loaded.",
+  "rating": 0.0,
+  "_rating_note": "App rating on a 0-5 scale (e.g. 4.8). Displayed as stars in the marketplace detail view. Set to 0 or omit if no rating.",
+  "rating_count": 0,
+  "_rating_count_note": "Number of ratings (e.g. 1200000). Displayed as '1.2M Ratings' in the action bar. Set to 0 or omit if none.",
+  "rating_enabled": false,
+  "_rating_enabled_note": "Set to true to display the rating as active. When false (default), stars are greyed out with a 'Coming Soon' label.",
+  "description": [
+    "Plain text line — just a string.",
+    {"heading": "Features", "color": "#58A6FF", "scale": 1.2},
+    {"bullet_list": ["Feature one", "Feature two", "Feature three"]},
+    {"hr": true},
+    {"section": {"title": "Requirements", "content": [
+      "Requires Forge 47.4.0+",
+      {"bullet_list": ["Minecraft 1.20.1", "ChaosCrafts Device Mod"]}
+    ]}},
+    {"spacer": 12},
+    "**Bold text**, ~~strikethrough text~~, and {#FF6B6B}colored text{/} are supported inline.",
+    {"image": {"path": "modid:textures/gui/marketplace/screenshot.png", "aspect_ratio": "16:9", "scale": 0.8}}
+  ]
+}

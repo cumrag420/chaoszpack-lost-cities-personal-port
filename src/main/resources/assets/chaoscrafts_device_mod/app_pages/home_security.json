@@ -1,0 +1,59 @@
+{
+  "pagefile_banners": [
+    "chaoscrafts_device_mod:textures/gui/marketplace/home_security_banner0.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/home_security_banner1.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/home_security_banner3.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/home_security_banner4.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/home_security_banner5.png"
+  ],
+  "aspect_ratio": "12:2",
+  "banner_seperation": 0,
+  "banner_animation": "left_to_right",
+  "banner_animation_speed": 30.0,
+  "headline_scale": 1.4,
+  "headline": "Home Security - Surveillance & Control",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "curseforge_url": "https://www.curseforge.com/minecraft/mc-mods/cdm-chaoscrafts-security-essentials-security",
+  "modrinth_url": "https://www.curseforge.com/minecraft/mc-mods/chaoscrafts-devices",
+  "needs_addon": true,
+  "needs_addon_text": "Requires the Security Essentials addon.",
+  "addon_required_mod_id": "chaoscrafts_security_essentials",
+  "description": [
+    "Watch cameras, manage turrets, and control access around your base.",
+    {"heading": "Camera System", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "View multiple cameras",
+      "Switch to a multi-camera grid",
+      "Show detected entities with colored boxes",
+      "Alert when entities appear"
+    ]},
+    {"hr": true},
+    {"heading": "Turret Integration", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "Control linked turrets from the device",
+      "Open a turret camera feed",
+      "Change targeting and fire modes",
+      "Track the current target"
+    ]},
+    {"spacer": 6},
+    {"heading": "Access Control", "color": "#BC8CFF", "scale": 1.1},
+    {"bullet_list": [
+      "Manage linked access points and door locks",
+      "Allow or remove specific players",
+      "Lock linked points after a security alert"
+    ]},
+    {"spacer": 8},
+    {"section": {"title": "Requirements", "content": [
+      "{#FF6B6B}Requires the **ChaosCrafts Security Essentials** addon.{/}",
+      "Install the addon to use cameras, turrets, and access control.",
+      {"bullet_list": [
+        "Minecraft 1.20.1",
+        "Forge 47.4.0+",
+        "ChaosCrafts Device Mod (base)",
+        "ChaosCrafts Security Essentials (addon)"
+      ]}
+    ]}}
+  ]
+}

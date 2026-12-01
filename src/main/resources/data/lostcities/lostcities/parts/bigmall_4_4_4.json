@@ -1,0 +1,323 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:acacia_wood[axis=y]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:birch_planks"
+      },
+      {
+        "char": "\u8d1f",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=west,powered=true]",
+        "tag": {
+          "z": 357,
+          "x": 169,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 144,
+          "NodePos": "46454367735952L",
+          "Connections": [
+            "L",
+            "47279001456784L",
+            "46454367731856L",
+            "47553879351437L"
+          ]
+        }
+      },
+      {
+        "char": "\u5f04",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=north,powered=true]",
+        "tag": {
+          "z": 354,
+          "x": 172,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 144,
+          "NodePos": "47279001444496L",
+          "Connections": [
+            "L",
+            "46454367723664L",
+            "47279001456784L"
+          ]
+        }
+      },
+      {
+        "char": "\u535a",
+        "block": "refurbished_furniture:light_range_hood[facing=west,powered=true]",
+        "tag": {
+          "z": 356,
+          "x": 169,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:range_hood",
+          "y": 144,
+          "NodePos": "46454367731856L",
+          "Connections": [
+            "L",
+            "46454367735952L",
+            "46454367727760L"
+          ]
+        }
+      },
+      {
+        "char": "v",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "\u4eab",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=south,powered=true]",
+        "tag": {
+          "z": 357,
+          "x": 172,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 144,
+          "NodePos": "47279001456784L",
+          "Connections": [
+            "L",
+            "47279001444496L",
+            "46454367735952L"
+          ]
+        }
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "3",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u04e5",
+        "block": "minecraft:birch_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u7406",
+        "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:andesite"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u04e0",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=low,up=false,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u04e1",
+        "block": "minecraft:stone_brick_wall[east=low,north=none,south=none,up=false,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u5e03",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=low,up=true,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u4f17",
+        "block": "minecraft:stone_brick_wall[east=low,north=low,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:coarse_dirt"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "\u6ca1",
+        "block": "minecraft:rail[shape=south_east,waterlogged=false]"
+      },
+      {
+        "char": "\u4e86",
+        "block": "minecraft:rail[shape=south_west,waterlogged=false]"
+      },
+      {
+        "char": "\u5927",
+        "block": "minecraft:rail[shape=north_east,waterlogged=false]"
+      },
+      {
+        "char": "\u4e2d",
+        "block": "minecraft:rail[shape=north_west,waterlogged=false]"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "         tpnt   ",
+      "        t\u8d1f  \u5f04t  ",
+      "        n\u535a   n  ",
+      "vsss    n\u535a   n  ",
+      "uhhs    t\u8d1f  \u4eabt  ",
+      "whhm     tnpt   ",
+      " wys            ",
+      "   oi           ",
+      "   r            ",
+      "    r           ",
+      "    3ri        i",
+      "      romsiiisso",
+      "        yorrroy ",
+      "        w     w ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "         \u04e5\u04e5\u04e5\u04e5   ",
+      "         \u04e5\u7406\u7406\u04e5   ",
+      "smms     \u04e5\u7406\u7406\u04e5   ",
+      "ohhs     \u04e5\u04e5\u04e5\u04e5   ",
+      "whhm            ",
+      " wom            ",
+      "   ui           ",
+      "   r            ",
+      "    ri          ",
+      "    3rii       i",
+      "      rymm iimsu",
+      "        oorrruo ",
+      "        w     w ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "mvmm            ",
+      "uhhv            ",
+      "whhs            ",
+      " wym            ",
+      "   yi           ",
+      "   ri           ",
+      "    r           ",
+      "    3rii       i",
+      "      romviiimso",
+      "        uorrryu ",
+      "        w     w ",
+      "                "
+    ],
+    [
+      "hllhhhhhhhlhhlhl",
+      "hhlllhlhllhlhhlh",
+      "hhlhhllhlllhhhhh",
+      "llhhlllhlhlhlhhl",
+      "shlhhllhlhhlhhhh",
+      "ummhlllhhllllllh",
+      "womlllllhhllllll",
+      " woslhllhhlllhhl",
+      "  \u0371ushhlllllhhll",
+      "  Pumlllhllllhll",
+      "   Gymhlllhhhhhl",
+      "   Guusmlllhhhls",
+      "    \u0371Goovmvmmmvo",
+      "      G\u0371yyouuouG",
+      "        w\u0371GGGPw ",
+      "                "
+    ],
+    [
+      "        \u04e0       ",
+      "   yy\u04e1\u04e1\u04e1\u5e03       ",
+      "   yy   \u04e0    yy ",
+      "        \u4f17\u04e1\u04e1\u04e1\u04e1yy ",
+      "D               ",
+      " DD             ",
+      "A D             ",
+      " A D            ",
+      "  v D           ",
+      "  v D           ",
+      "   A D          ",
+      "   v\u0415 DD       D",
+      "    Av  DDDDDDD ",
+      "      vA       v",
+      "        A0v0AAv ",
+      "                "
+    ],
+    [
+      "                ",
+      "   \u6ca1\u4e86           ",
+      "   \u5927\u4e2d        \u6ca1\u4e86 ",
+      "             \u5927\u4e2d ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "    U           ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "\u0470",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u03d7",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4e5f",
+        "block": "minecraft:stone_brick_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04fa",
+        "block": "refurbished_furniture:computer[facing=west,powered=false]",
+        "tag": {
+          "z": -276,
+          "x": -15,
+          "id": "refurbished_furniture:computer",
+          "y": 27,
+          "NodePos": "-3848291827685L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "p",
+        "block": "minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u70b9",
+        "block": "minecraft:stone_brick_wall[east=tall,north=low,south=low,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u046f",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=low,up=false,waterlogged=false,west=none]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:iron_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u610f",
+        "block": "minecraft:stone_brick_wall[east=low,north=low,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u5728",
+        "block": "minecraft:iron_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7535",
+        "block": "minecraft:stone_brick_wall[east=low,north=none,south=none,up=true,waterlogged=false,west=none]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "eagdDi0DcE      ",
+      "daeadDD0DA      ",
+      "bacaacD0eE      ",
+      "ecbdgc\u0470\u0470D       ",
+      "eccdcabDD       ",
+      "cbdcdacDDaa     ",
+      "acdaeegcDaa     ",
+      "cceeadaca       ",
+      "dabecbacD       ",
+      "eabdcdab0       ",
+      "ddcdbadaa       ",
+      "cebedeead       ",
+      "cacaedbgc       ",
+      "dabacdeib       ",
+      "abbccbdacg      ",
+      "deceedcad       "
+    ],
+    [
+      "  f  i  \u03d7       ",
+      "   fa           ",
+      "\u03d4       \u4e5fE      ",
+      "    f           ",
+      "     f          ",
+      "     f          ",
+      "      f         ",
+      "edaedagbg       ",
+      "      f         ",
+      "      f         ",
+      " bda   f        ",
+      " e     f        ",
+      " a \u03d4   f        ",
+      " e     f        ",
+      "eaeececaai      ",
+      "d               "
+    ],
+    [
+      "  fs a  \u4e5fE      ",
+      "    c           ",
+      "    fl  \u4e5fA      ",
+      "    fl          ",
+      "     fl         ",
+      "      l         ",
+      "      fl        ",
+      "eaabcbaag       ",
+      "      fl        ",
+      "      fl        ",
+      "       fl       ",
+      "       fl       ",
+      " \u04fa     fl       ",
+      "       fl       ",
+      "eebbaccaaa      ",
+      "       fl       "
+    ],
+    [
+      "  fp a  \u70b9A      ",
+      "   fd   \u046f       ",
+      "    ft  \u610fE      ",
+      "    ft          ",
+      "      \u5728         ",
+      "     ft         ",
+      "      f\u5728        ",
+      "daccacadg       ",
+      "      ft        ",
+      "       \u5728        ",
+      "       ft       ",
+      "        t       ",
+      "       ft       ",
+      "       ft       ",
+      "bdbddadaeg      ",
+      "       ft       "
+    ],
+    [
+      "  f  a  \u7535A      ",
+      "   fc           ",
+      "    f    E      ",
+      "    f           ",
+      "     f          ",
+      "     f          ",
+      "      f         ",
+      "cbbeedaaa       ",
+      "      f         ",
+      "                ",
+      "       f        ",
+      "                ",
+      "       f        ",
+      "       f        ",
+      "aeabecbaaa      ",
+      "       f        "
+    ],
+    [
+      "  aa i   E      ",
+      "   ab           ",
+      "    ab          ",
+      "    aa          ",
+      "     ad         ",
+      "     ae         ",
+      "      ab        ",
+      "dcadaaada       ",
+      "      ac        ",
+      "      ad        ",
+      "       gb       ",
+      "       ab       ",
+      "       ad       ",
+      "       ac       ",
+      "cabcbbcaea      ",
+      "       ad       "
+    ]
+  ]
+}

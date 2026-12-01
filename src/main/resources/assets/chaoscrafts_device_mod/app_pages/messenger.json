@@ -1,0 +1,40 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/messenger_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Messenger - Stay Connected",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Send messages to players and groups on your server.",
+    {"heading": "Conversations", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "**Chat List** - see conversations and unread messages",
+      "Send and receive messages",
+      "Scrollable history with timestamps",
+      "Search by player, group, or message text",
+      "Filter by All, Unread, or Groups"
+    ]},
+    {"hr": true},
+    {"heading": "Social Features", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "**Friends** - send and accept requests by email",
+      "**Groups** - create chats with a name and description",
+      "**Profiles** - view player profiles and avatars",
+      "Add or remove members from groups",
+      "Context menu with mute, pin, and delete options"
+    ]},
+    {"spacer": 6},
+    {"heading": "Interface", "color": "#BC8CFF", "scale": 1.1},
+    "Three panes show contacts, the current chat, and its details.",
+    "Player avatars load when a conversation is opened.",
+    "Read receipts show when a message has been seen.",
+    {"spacer": 8},
+    {"section": {"title": "Networking", "content": [
+      "Messages are sent through the server to connected players.",
+      "Conversations and friend lists sync with the server.",
+      "{#FF6B6B}Requires multiplayer. Messenger connects to other online players.{/}"
+    ]}}
+  ]
+}

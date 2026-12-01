@@ -1,0 +1,363 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:acacia_wood[axis=y]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u4e0d",
+        "block": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 340,
+          "x": 170,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 141,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"BeanTown\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u8bf4",
+        "block": "minecraft:spruce_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 310,
+          "x": 112,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 133,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Dee Luxe Winner's\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Trophy Case\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "v",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:oak_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 347,
+          "x": 115,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 142,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"<-----\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Carmicheal's\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u8d77",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u6e05",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u8111",
+        "block": "minecraft:red_wall_banner[facing=east]",
+        "tag": {
+          "z": 322,
+          "Patterns": [],
+          "x": 128,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 125,
+          "CustomName": "{\"text\":\"Laurine Cars\"}"
+        }
+      },
+      {
+        "char": "l",
+        "block": "minecraft:andesite"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "4",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:coarse_dirt"
+      },
+      {
+        "char": "\u672f",
+        "block": "minecraft:stone_brick_wall[east=low,north=none,south=low,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u04e1",
+        "block": "minecraft:stone_brick_wall[east=low,north=none,south=none,up=false,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u5fb7",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=low,up=true,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u04e0",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=low,up=false,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u4ecd",
+        "block": "minecraft:stone_brick_wall[east=low,north=low,south=none,up=true,waterlogged=false,west=low]"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6ca1",
+        "block": "minecraft:rail[shape=south_east,waterlogged=false]"
+      },
+      {
+        "char": "\u4e86",
+        "block": "minecraft:rail[shape=south_west,waterlogged=false]"
+      },
+      {
+        "char": "\u5927",
+        "block": "minecraft:rail[shape=north_east,waterlogged=false]"
+      },
+      {
+        "char": "\u4e2d",
+        "block": "minecraft:rail[shape=north_west,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "   m      r     ",
+      "   s      r     ",
+      "   t     ir     ",
+      "   t     sy     ",
+      "\u4e0d \u8bf4t     vowx   ",
+      "   t     mhhwx  ",
+      "   t     shhoorr",
+      "   s     vsvmmii",
+      "   m     m      ",
+      "   m     m      ",
+      "   mmsmmvm      ",
+      "   \u03ca\u8d77\u8d77\u6e05\u8d77\u8d77       ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "   s      r     ",
+      "   m      r     ",
+      "   t     ir     ",
+      "         mux    ",
+      "   i     muwx   ",
+      "         mhhw   ",
+      "   t     mhhuorr",
+      "   s     mmmms  ",
+      "   m     m      ",
+      "   s     v      ",
+      "   smvmmmv      ",
+      "   \u03ca            ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "   s     ir     ",
+      "   s     ir     ",
+      "   t     irxx   ",
+      "   i     vyx    ",
+      "   i\u8111    vow    ",
+      "   i     mhhw   ",
+      "   t     mhhourr",
+      "   m     vmvmmii",
+      "   s     s      ",
+      "   m     s      ",
+      "   mmsmmmm      ",
+      "   \u03ca            ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "hlllhllhlmyG    ",
+      "lhllhllllsuGx   ",
+      "hhllhhlllmoG    ",
+      "hlhlhhhhlmoG    ",
+      "lhllhlhlhvow    ",
+      "hllhlllhhhhowGGG",
+      "llhhhllllhhhoooo",
+      "lhhhhhllhhhhmmmm",
+      "lhlhhllhlhlhhlhh",
+      "llhhhlhlllhhhhlh",
+      "hhlhhhhllhhhhhlh",
+      "hhlhlhllhhhlhlll",
+      "hlhllhhllhhllllh",
+      "hllhhllllhhlhllh",
+      "hhllhhlhlhlhlllh",
+      "lhhlhhhhhhhlhhlh"
+    ],
+    [
+      "     4   D vx   ",
+      "         D v    ",
+      "         D A    ",
+      "         D A    ",
+      "44444    D A    ",
+      "     4    D\u0415vvvv",
+      "      4   DD    ",
+      "      4     DDDD",
+      "      4         ",
+      "     4          ",
+      "44444   \u672f\u04e1\u04e1\u04e1\u04e1\u5fb7  ",
+      "       yy    \u04e0  ",
+      "       yy    \u04e0  ",
+      "  444        \u04e0  ",
+      " 4   4     yy\u4ecd\u04e1\u04e1",
+      "4     4    yy   "
+    ],
+    [
+      "           x    ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "           U    ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       \u6ca1\u4e86       ",
+      "       \u5927\u4e2d       ",
+      "                ",
+      "           \u6ca1\u4e86   ",
+      "           \u5927\u4e2d   "
+    ]
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "name": "Dry Out",
+  "difficulty": 3,
+  "speed": 5.0,
+  "startMode": "CUBE",
+  "objects": [
+    {"type":"BLOCK","x":8,"y":0},
+    {"type":"BLOCK","x":9,"y":0},
+    {"type":"SPIKE","x":12,"y":0},
+    {"type":"SPIKE","x":13,"y":0},
+    {"type":"BLOCK","x":17,"y":0},
+    {"type":"BLOCK","x":17,"y":1},
+    {"type":"BLOCK","x":18,"y":0},
+    {"type":"SPIKE","x":21,"y":0},
+    {"type":"SPIKE","x":22,"y":0},
+    {"type":"SPIKE","x":23,"y":0},
+    {"type":"PAD_YELLOW","x":27,"y":0},
+    {"type":"BLOCK","x":30,"y":0},
+    {"type":"BLOCK","x":30,"y":1},
+    {"type":"BLOCK","x":30,"y":2},
+    {"type":"SPIKE","x":33,"y":0},
+    {"type":"SPIKE","x":34,"y":0},
+
+    {"type":"PORTAL_GRAVITY_UP","x":40,"y":0},
+    {"type":"PORTAL_GRAVITY_UP","x":40,"y":1},
+    {"type":"PORTAL_GRAVITY_UP","x":40,"y":2},
+
+    {"type":"BLOCK","x":46,"y":7},
+    {"type":"BLOCK","x":47,"y":7},
+    {"type":"SPIKE","x":50,"y":7,"rotation":180},
+    {"type":"BLOCK","x":54,"y":7},
+    {"type":"BLOCK","x":54,"y":6},
+    {"type":"SPIKE","x":57,"y":7,"rotation":180},
+    {"type":"SPIKE","x":58,"y":7,"rotation":180},
+
+    {"type":"PORTAL_GRAVITY_DOWN","x":64,"y":5},
+    {"type":"PORTAL_GRAVITY_DOWN","x":64,"y":6},
+    {"type":"PORTAL_GRAVITY_DOWN","x":64,"y":7},
+
+    {"type":"BLOCK","x":70,"y":0},
+    {"type":"SPIKE","x":73,"y":0},
+
+    {"type":"PAD_BLUE","x":77,"y":0},
+
+    {"type":"BLOCK","x":80,"y":7},
+    {"type":"BLOCK","x":81,"y":7},
+    {"type":"SPIKE","x":83,"y":7,"rotation":180},
+
+    {"type":"PAD_BLUE","x":87,"y":7},
+
+    {"type":"BLOCK","x":90,"y":0},
+    {"type":"BLOCK","x":91,"y":0},
+    {"type":"SPIKE","x":93,"y":0},
+    {"type":"SPIKE","x":94,"y":0},
+
+    {"type":"PAD_BLUE","x":98,"y":0},
+
+    {"type":"BLOCK","x":101,"y":7},
+    {"type":"BLOCK","x":102,"y":7},
+    {"type":"BLOCK","x":103,"y":7},
+
+    {"type":"PORTAL_GRAVITY_DOWN","x":109,"y":5},
+    {"type":"PORTAL_GRAVITY_DOWN","x":109,"y":6},
+    {"type":"PORTAL_GRAVITY_DOWN","x":109,"y":7},
+
+    {"type":"BLOCK","x":115,"y":0},
+    {"type":"BLOCK","x":116,"y":0},
+    {"type":"SPIKE","x":119,"y":0},
+    {"type":"ORB_BLUE","x":123,"y":4},
+    {"type":"BLOCK","x":127,"y":7},
+    {"type":"BLOCK","x":128,"y":7},
+    {"type":"SPIKE","x":130,"y":7,"rotation":180},
+    {"type":"SPIKE","x":131,"y":7,"rotation":180},
+    {"type":"ORB_BLUE","x":135,"y":4},
+    {"type":"BLOCK","x":139,"y":0},
+    {"type":"BLOCK","x":140,"y":0},
+    {"type":"SPIKE","x":142,"y":0},
+
+    {"type":"SPEED_FAST","x":146,"y":0},
+
+    {"type":"PORTAL_GRAVITY_UP","x":150,"y":0},
+    {"type":"PORTAL_GRAVITY_UP","x":150,"y":1},
+    {"type":"PORTAL_GRAVITY_UP","x":150,"y":2},
+
+    {"type":"BLOCK","x":156,"y":7},
+    {"type":"SPIKE","x":158,"y":7,"rotation":180},
+    {"type":"SPIKE","x":159,"y":7,"rotation":180},
+
+    {"type":"PORTAL_GRAVITY_DOWN","x":163,"y":5},
+    {"type":"PORTAL_GRAVITY_DOWN","x":163,"y":6},
+    {"type":"PORTAL_GRAVITY_DOWN","x":163,"y":7},
+
+    {"type":"SPIKE","x":167,"y":0},
+    {"type":"SPIKE","x":168,"y":0},
+    {"type":"SPIKE","x":169,"y":0},
+
+    {"type":"PORTAL_GRAVITY_UP","x":173,"y":0},
+    {"type":"PORTAL_GRAVITY_UP","x":173,"y":1},
+    {"type":"PORTAL_GRAVITY_UP","x":173,"y":2},
+
+    {"type":"SPIKE","x":177,"y":7,"rotation":180},
+    {"type":"SPIKE","x":178,"y":7,"rotation":180},
+
+    {"type":"PORTAL_GRAVITY_DOWN","x":182,"y":5},
+    {"type":"PORTAL_GRAVITY_DOWN","x":182,"y":6},
+    {"type":"PORTAL_GRAVITY_DOWN","x":182,"y":7},
+
+    {"type":"SPEED_NORMAL","x":186,"y":0},
+
+    {"type":"BLOCK","x":190,"y":0},
+    {"type":"BLOCK","x":191,"y":0},
+    {"type":"SPIKE","x":194,"y":0},
+    {"type":"SPIKE","x":195,"y":0},
+    {"type":"PAD_RED","x":199,"y":0},
+    {"type":"BLOCK","x":202,"y":0},
+    {"type":"BLOCK","x":202,"y":1},
+    {"type":"BLOCK","x":202,"y":2},
+    {"type":"BLOCK","x":202,"y":3},
+    {"type":"SPIKE","x":205,"y":0},
+    {"type":"SPIKE","x":206,"y":0},
+    {"type":"SPIKE","x":207,"y":0},
+    {"type":"BLOCK","x":212,"y":0},
+    {"type":"BLOCK","x":213,"y":0},
+    {"type":"BLOCK","x":214,"y":0},
+    {"type":"BLOCK","x":215,"y":0}
+  ]
+}

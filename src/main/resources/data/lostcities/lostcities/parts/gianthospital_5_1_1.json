@@ -1,0 +1,240 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u8bad",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u4f24",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 411,
+          "x": -94,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 136,
+          "NodePos": "-25838521569144L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u8c31",
+        "block": "refurbished_furniture:light_ceiling_light[face=ceiling,facing=east,powered=false]",
+        "tag": {
+          "z": 465,
+          "x": -59,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 136,
+          "NodePos": "-16217794604920L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "K",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u9177",
+        "block": "minecraft:cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u6028",
+        "block": "minecraft:repeater[delay=1,facing=west,locked=false,powered=false]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u7cf8",
+        "block": "minecraft:repeater[delay=2,facing=west,locked=false,powered=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      " ydbbbcecdcel   ",
+      " ydedecdbcepl   ",
+      " wdcebbccbem    ",
+      "     mm jd      ",
+      "        j\u8bad      ",
+      "         \u8bad      ",
+      "         \u8bad l    ",
+      "        j\u8bad l    ",
+      "        j\u8bad l    ",
+      "         \u8bad l    ",
+      "         \u8bad l    ",
+      "         \u8bad l    ",
+      "        j\u8bad      ",
+      "         \u8bad l    ",
+      "         \u8bad l    ",
+      "         \u8bad      "
+    ],
+    [
+      " bbdccbedcdcl   ",
+      " ccdbececbbpl   ",
+      "bdddbcdedbbm    ",
+      "N N      c      ",
+      "y\u4f24    \u8c31 jd      ",
+      " \u4f24    \u8c31  e      ",
+      "         d l    ",
+      "        je l    ",
+      "        je l    ",
+      " \u4f24    \u8c31  e l    ",
+      " \u4f24    \u8c31  e l    ",
+      "         d l    ",
+      "        jc      ",
+      "         e l    ",
+      " \u4f24    \u8c31  d l    ",
+      " \u4f24    \u8c31  c      "
+    ],
+    [
+      "ccdbdcecbe Kl   ",
+      "ddeeebdcbbdpl   ",
+      "dedbbbedecdm    ",
+      "kakkkaaared     ",
+      "aAakkaAaadd     ",
+      "aAaraaAkacd     ",
+      "kaaaaaakaebl    ",
+      "rkaakaraaccl    ",
+      "akaaaaaa\u9177bbl    ",
+      "kAaaarArrecl    ",
+      "aAaarkAkkcbl    ",
+      "aaaakakkaeel    ",
+      "aaaakakkaeb     ",
+      "rkarakrkabel    ",
+      "kAraakAaabcl    ",
+      "aAakkaAakdc     "
+    ],
+    [
+      "bdddccedcK  l   ",
+      "dddeeeedecw l   ",
+      "cbccdbdccdem    ",
+      "         bb     ",
+      " x    x  db     ",
+      "\u6028xEEE\u6028x  cb     ",
+      "         bcl    ",
+      "         bdl    ",
+      "         eel    ",
+      " x    x  del    ",
+      "\u6028xEEE\u6028x  cbl    ",
+      "         bbl    ",
+      "         ec     ",
+      "         bbl    ",
+      " x    x  dwl    ",
+      "\u7cf8xEEE\u6028x  e      "
+    ],
+    [
+      "cbedbeebb   l   ",
+      "cebedddcdcdbl   ",
+      "deedecbecbcm    ",
+      "         db     ",
+      "         dc     ",
+      "         ec     ",
+      "         bel    ",
+      "         ddl    ",
+      "         eel    ",
+      "         bbl    ",
+      "         cdl    ",
+      "         dcl    ",
+      "         eb     ",
+      "         cdl    ",
+      "         e l    ",
+      "         dw     "
+    ],
+    [
+      "ebebbbeddy yl   ",
+      "bdbcecbedcbpl   ",
+      "ebebdcbceecm    ",
+      "         de     ",
+      "         cb     ",
+      "         bd     ",
+      "         cbl    ",
+      "         ddl    ",
+      "         cel    ",
+      "         bbl    ",
+      "         ddl    ",
+      "         dcl    ",
+      "         bb     ",
+      "         eel    ",
+      "         bwl    ",
+      "         d      "
+    ]
+  ]
+}

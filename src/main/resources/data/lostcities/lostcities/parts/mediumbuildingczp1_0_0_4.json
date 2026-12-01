@@ -1,0 +1,322 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0431",
+        "block": "minecraft:glass_pane[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0410",
+        "block": "minecraft:glass_pane[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03ad",
+        "block": "minecraft:oak_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 623,
+          "x": 107,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 156,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Apartment 4\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u038f",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u03be",
+        "block": "minecraft:stone_brick_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0392",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u03b9",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u038c",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "\u0451",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u0416",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u041a",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0460",
+        "block": "minecraft:furnace[facing=east,lit=false]",
+        "tag": {
+          "z": 621,
+          "x": 105,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:furnace",
+          "y": 159,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "p",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "\u038e",
+        "block": "minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0430",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u049c",
+        "block": "minecraft:player_head[rotation=6]",
+        "tag": {
+          "z": 617,
+          "x": 105,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 160
+        }
+      },
+      {
+        "char": "\u04b5",
+        "block": "minecraft:flower_pot"
+      },
+      {
+        "char": "\u0456",
+        "block": "minecraft:detector_rail[powered=false,shape=north_south,waterlogged=false]"
+      },
+      {
+        "char": "\u044b",
+        "block": "minecraft:potted_dead_bush"
+      },
+      {
+        "char": "\u047a",
+        "block": "minecraft:hopper[enabled=true,facing=down]",
+        "tag": {
+          "z": 621,
+          "x": 105,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 161,
+          "Items": []
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       y        ",
+      "      j addccakk",
+      "      j d   aw  ",
+      "      j a   h   ",
+      "      j h   \u0431   ",
+      "      j h       ",
+      "        h   \u0410   ",
+      "        d   a   ",
+      "        a  \u03ada   "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       y        ",
+      "      j caaaaaaa",
+      "      j c   a   ",
+      "      j c   a   ",
+      "      j h   a   ",
+      "      j h   a   ",
+      "        h   a  \u038f",
+      "        a   a  \u038f",
+      "       \u03bed   a   "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       \u0392efbeaffe",
+      "      j\u03b9bbbebbaa",
+      "      j\u0392bcfbebbc",
+      "      jefcbbaabc",
+      "      j\u0392ebbebbbb",
+      "      jefbbbbbbb",
+      "       ebcbdbcde",
+      "       bbbacbbbe",
+      "       fbbebabcf"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       z        ",
+      "        ccddacaa",
+      "        c\u038c\u038c\u038c\u038c\u038cww",
+      "      j a\u038c \u0451\u0451 n ",
+      "      j a\u038c\u0416\u038c\u038c\u041a  ",
+      "      j a\u0460\u0416\u038c\u038c\u041a n",
+      "       \u03bea\u0460\u0416\u038c\u038c\u041anp",
+      "        d\u038c\u0416\u038c\u038c\u041a n",
+      "       \u038ea\u038c \u0430\u0430 p "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       y        ",
+      "        ccckakck",
+      "        d\u049c \u04b5  w ",
+      "      j h       ",
+      "      j a       ",
+      "      j h\u0456  \u044b   ",
+      "      \u03beca\u0456 \u044b    ",
+      "        h       ",
+      "        d       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       y        ",
+      "        daakakak",
+      "        d       ",
+      "      j h       ",
+      "      j a       ",
+      "      j h\u047a      ",
+      "     \u03bedaa\u047a      ",
+      "        h       ",
+      "        a       "
+    ]
+  ]
+}

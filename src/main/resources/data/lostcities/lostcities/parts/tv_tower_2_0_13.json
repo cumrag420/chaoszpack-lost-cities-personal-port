@@ -1,0 +1,200 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03d3",
+        "block": "refurbished_furniture:spruce_table[east=false,north=false,south=false,west=false]"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5982",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u049c",
+        "block": "refurbished_furniture:computer[facing=south,powered=false]",
+        "tag": {
+          "z": -292,
+          "x": -29,
+          "id": "refurbished_furniture:computer",
+          "y": 63,
+          "NodePos": "-7696582590401L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "p",
+        "block": "minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " g              ",
+      "aeadba  aa      ",
+      "aaaagacaeaaa    ",
+      "aabaacgiaaabgg  ",
+      "edabdcaecbaabbaa",
+      "acccdecbdaabaaba",
+      "dccdcceddabdacia",
+      "edddaeeeeeecbedi",
+      "adecdeecdeabbbcd",
+      "eccdbbbdddbdddad"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " a              ",
+      " c      i       ",
+      " af  f  c       ",
+      " d    ffgf      ",
+      " a      c      a",
+      " e      d    fb ",
+      " c c \u03d5  c     f ",
+      " b d    c       ",
+      " a daeaad  \u03d5    ",
+      " c      c O\u03d3\u03d4   "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " a              ",
+      "sdssss  a       ",
+      "faf f s\u5982bs      ",
+      " c    f gfss    ",
+      " e      a f ss g",
+      " c      e   ffa ",
+      " b      e     fl",
+      " c      b       ",
+      " b  \u049c \u049c d       ",
+      " b      c       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " a              ",
+      "pepppp  g       ",
+      "faf ffppep      ",
+      " c    ffifpp    ",
+      " c      d f pp a",
+      " b      b     a ",
+      " d      b      p",
+      " a      a      f",
+      " b      c       ",
+      " c      e       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " a              ",
+      " e      a       ",
+      "fa ff   e       ",
+      " e    ffaf      ",
+      " b      c ff   a",
+      " a      e    fe ",
+      " d      a     f ",
+      " d      e      f",
+      " b      a       ",
+      " d      c       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " a              ",
+      "ebbaae  i       ",
+      "aaagaababe      ",
+      " d    agaabc    ",
+      " c      e aaac g",
+      " e      d   igd ",
+      " a      e     gc",
+      " c      c      a",
+      " a      e       ",
+      " e      a       "
+    ]
+  ]
+}

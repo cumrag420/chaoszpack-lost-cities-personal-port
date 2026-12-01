@@ -1,0 +1,56 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.74'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'ChaosZPack-1.21.1-AllInOne'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+    maven { url = 'https://maven.neoforged.net/releases' }
+    flatDir {
+        dirs 'libs_1.21.1'
+    }
+}
+
+dependencies {
+    fileTree(dir: 'libs_1.21.1', include: '*.jar').each { File jarFile ->
+        String baseName = jarFile.name.replaceAll(/\.jar$/, '')
+        implementation(group: 'chaoszpack.libs', name: baseName, version: '1.0.0')
+        jarJar(group: 'chaoszpack.libs', name: baseName, version: '1.0.0')
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

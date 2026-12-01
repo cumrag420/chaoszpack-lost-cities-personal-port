@@ -1,0 +1,234 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "\u5145",
+        "block": "minecraft:redstone_wire[east=none,north=up,power=15,south=side,west=none]"
+      },
+      {
+        "char": "\u7ebf",
+        "block": "minecraft:sticky_piston[extended=false,facing=east]"
+      },
+      {
+        "char": "\u6b4c",
+        "block": "minecraft:piston_head[facing=east,short=false,type=sticky]"
+      },
+      {
+        "char": "\u547d",
+        "block": "minecraft:piston_head[facing=west,short=false,type=sticky]"
+      },
+      {
+        "char": "\u513f",
+        "block": "minecraft:sticky_piston[extended=false,facing=west]"
+      },
+      {
+        "char": "\u5fb5",
+        "block": "minecraft:repeater[delay=1,facing=south,locked=false,powered=true]"
+      },
+      {
+        "char": "\u563b",
+        "block": "minecraft:redstone_wire[east=none,north=none,power=14,south=side,west=up]"
+      },
+      {
+        "char": "\u6742",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=9,south=side,west=none]"
+      },
+      {
+        "char": "\u505c",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=10,south=none,west=side]"
+      },
+      {
+        "char": "\u667a",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=11,south=none,west=side]"
+      },
+      {
+        "char": "\u8fb9",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=12,south=none,west=side]"
+      },
+      {
+        "char": "\u6cbb",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=13,south=none,west=side]"
+      },
+      {
+        "char": "\u8da3",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=8,south=side,west=none]"
+      },
+      {
+        "char": "\u5a5a",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]"
+      },
+      {
+        "char": "\u6167",
+        "block": "minecraft:repeater[delay=2,facing=east,locked=false,powered=true]"
+      },
+      {
+        "char": "\u6d88",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=6,south=none,west=side]"
+      },
+      {
+        "char": "\u7eaa",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=7,south=none,west=side]"
+      },
+      {
+        "char": "\u541b",
+        "block": "minecraft:repeater[delay=2,facing=west,locked=false,powered=true]"
+      },
+      {
+        "char": "\u514d",
+        "block": "minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]"
+      },
+      {
+        "char": "\u56ed",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "e8jjjj8dgeecccee",
+      "g8jjjj8ddeeecece",
+      "cgejjcccegcggged",
+      "dcejjeedjeeddjee",
+      "ecgjje   ejedjec",
+      "eccjjcjcc\u5145jecege",
+      "c\u7ebf\u6b4cjg\u547d\u513fgg\u5fb5ccgdec",
+      "g\u7ebf\u6b4cjj\u547d\u513fgjcgccgcc"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "ejejjdejdcgdcecg",
+      "jcejjcecdcjjccee",
+      "cgcdceejdgecdceg",
+      "geeceedeedjedddj",
+      "gcggcgdec\u563beeejcc",
+      "jcegegece decdjc",
+      "ejeggjgcd cggecc",
+      "ggcgeeecdegdgcce"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "eeejjcdeejcjjccg",
+      "dcdjjcgjddjceege",
+      "eegdcccdcecgddcc",
+      "edgccddggceeccdd",
+      "jjg \u6742\u505c\u667a\u8fb9\u6cbb ccccjj",
+      "ecc \u8da3cccj cegcce",
+      "g\u5a5a\u6167\u6d88\u7eaa\u541b\u514decgcjegcg",
+      "j\u56ed    \u56edecegcgjce"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "eddddddddddddddd",
+      "dddddddddddddddd",
+      "dddddddddddddddd",
+      "dddddddccddddddd",
+      "egge      dcdgdg",
+      "gccececeedcgdecg",
+      "ccccggcdcgcccedd",
+      "cggeeccjejdgccjd"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

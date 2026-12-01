@@ -1,0 +1,242 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "\u7a3d",
+        "block": "minecraft:rail[shape=south_east,waterlogged=false]"
+      },
+      {
+        "char": "\u5ce8",
+        "block": "minecraft:rail[shape=north_west,waterlogged=false]"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u803b",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u5679",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u5583",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:diorite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u9501",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:cobblestone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u96ce",
+        "block": "minecraft:diorite_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u5506",
+        "block": "minecraft:quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u7b8d",
+        "block": "minecraft:diorite_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u8712",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u8e35",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u8885",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u55c5",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u72e9",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u8499",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4f5a",
+        "block": "minecraft:diorite_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u73c8",
+        "block": "minecraft:rail[shape=south_west,waterlogged=false]"
+      },
+      {
+        "char": "\u9e43",
+        "block": "minecraft:rail[shape=north_east,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "  ecceceb    dde",
+      "  c \u7a3d   e    d \u7a3d",
+      "  c     d    b  ",
+      "  d   \u5ce8 b    e  ",
+      "  bccdbcd    bec",
+      "    L  \u803b      \u803b ",
+      "    \u803b  \u5679      \u803b ",
+      "                ",
+      "   dddecd    dde",
+      "   b\u5583QQQK    wQ\u9501",
+      "   bQQQQw    w\u5583\u9501",
+      "   bQQQ\u9501K    wQQ",
+      "   eQQQ\u9501K    K\u9501\u9501",
+      "   cbecbc    ccd",
+      "                ",
+      "    \u5679  M      \u803b "
+    ],
+    [
+      "  QQQQQQQ    \u9501Q\u9501",
+      "  QQQ\u5583QQ\u9501    QQ\u9501",
+      "  QQQQQ\u9501Q    QQQ",
+      "  \u9501\u9501QQQQQ    \u9501\u9501Q",
+      "  QQQ\u9501QQ\u9501    Q\u9501Q",
+      "                ",
+      "    \u5679  \u5679      L ",
+      "                ",
+      "   bQebQc    eQe",
+      "   e    K    w  ",
+      "   d    K    w  ",
+      "   e    K    w  ",
+      "   c    w    K  ",
+      "   b\u5583cdQd    eQb",
+      "                ",
+      "    L  M      L "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "    L  \u803b      \u5679 ",
+      "    \u803b  L      L ",
+      "   bbcbdd    dbd",
+      "   b    w    w  ",
+      "   e    w    w  ",
+      "   e    K    K  ",
+      "   d    K    w  ",
+      "   cddbbe    bdb",
+      "    \u803b  \u5679      \u5679 ",
+      "    \u803b  M      L "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "   dacbkd    bac",
+      "   b    w    K  ",
+      "   e    w    K  ",
+      "   d    w    K  ",
+      "   d    w    w  ",
+      "   drecke    cab",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "   QQQQQQ    QQQ",
+      "   Q\u96ce\u5506\u7b8d\u8712Q    \u9501\u8e35\u7b8d",
+      "   \u5583\u8885bd\u55c5\u9501    Q\u8885e",
+      "   \u9501\u8885be\u55c5Q    Q\u8885d",
+      "   Q\u72e9\u8499\u8499\u4f5aQ    \u9501\u72e9\u8499",
+      "   \u9501QQQQQ    \u5583\u9501Q",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     \u7a3d\u73c8        \u7a3d",
+      "     \u9e43\u5ce8        \u9e43",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

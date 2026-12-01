@@ -1,0 +1,648 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:spruce_planks"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u04b5",
+        "block": "createdeco:industrial_iron_catwalk_stairs[facing=north,railing_left=true,railing_right=false,waterlogged=false]"
+      },
+      {
+        "char": "S",
+        "block": "createdeco:industrial_iron_catwalk[bottom=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04cb",
+        "block": "minecraft:spruce_stairs[facing=west,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u04c2",
+        "block": "minecraft:spruce_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:spruce_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0426",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u04cc",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04c7",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u7684",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u04cf",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04c8",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u04d8",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u04c0",
+        "block": "minecraft:spruce_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]"
+      },
+      {
+        "char": "\u04e4",
+        "block": "minecraft:spruce_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5f8b",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=west,shape=inside_corner_right]"
+      },
+      {
+        "char": "\u73b0",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=north,shape=default]"
+      },
+      {
+        "char": "\u5e95",
+        "block": "refurbished_furniture:light_freezer[facing=north,open=false]",
+        "tag": {
+          "z": -366,
+          "x": -693,
+          "ForgeData": {},
+          "Energy": 0,
+          "y": -53,
+          "id": "refurbished_furniture:freezer",
+          "Enabled": "0b",
+          "MaxProcessTime": 0,
+          "Powered": "0b",
+          "Items": [],
+          "NodePos": "-190215513100341L",
+          "Connections": [
+            "L"
+          ],
+          "ProcessTime": 0
+        }
+      },
+      {
+        "char": "\u4e00",
+        "block": "doomsday_decoration:pottedplant[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u0433",
+        "block": "minecraft:spruce_button[face=floor,facing=west,powered=false]"
+      },
+      {
+        "char": "\u04b3",
+        "block": "doomsday_decoration:wastepaper_1[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u9648",
+        "block": "refurbished_furniture:spruce_kitchen_drawer[facing=west,open=false]",
+        "tag": {
+          "z": -363,
+          "x": -698,
+          "ForgeData": {},
+          "id": "refurbished_furniture:kitchen_drawer",
+          "y": -53,
+          "Items": []
+        }
+      },
+      {
+        "char": "i",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5dee",
+        "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+      },
+      {
+        "char": "\u04b2",
+        "block": "createdeco:industrial_iron_catwalk_stairs[facing=south,railing_left=true,railing_right=false,waterlogged=false]"
+      },
+      {
+        "char": "\u73af",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=east,shape=outside_corner_left]"
+      },
+      {
+        "char": "\u7ae0",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=south,shape=default]"
+      },
+      {
+        "char": "\u8d8a",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=west,shape=outside_corner_right]"
+      },
+      {
+        "char": "\u0428",
+        "block": "minecraft:spruce_button[face=floor,facing=north,powered=false]"
+      },
+      {
+        "char": "\u96be",
+        "block": "refurbished_furniture:spruce_table[east=true,north=false,south=true,west=false]"
+      },
+      {
+        "char": "\u8c61",
+        "block": "refurbished_furniture:spruce_table[east=true,north=false,south=true,west=true]"
+      },
+      {
+        "char": "\u5c14",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=north,shape=outside_corner_left]"
+      },
+      {
+        "char": "\u56ed",
+        "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=north,shape=outside_corner_right]"
+      },
+      {
+        "char": "\u0436",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5185",
+        "block": "refurbished_furniture:spruce_table[east=true,north=true,south=false,west=false]"
+      },
+      {
+        "char": "\u5b89",
+        "block": "refurbished_furniture:spruce_table[east=true,north=true,south=false,west=true]"
+      },
+      {
+        "char": "\u98de",
+        "block": "doomsday_decoration:door_7[facing=south,half=lower,hinge=left,open=true,powered=false]"
+      },
+      {
+        "char": "\u5e73",
+        "block": "doomsday_decoration:trashcan[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u0448",
+        "block": "doomsday_decoration:wastepaper_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u8d70",
+        "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+      },
+      {
+        "char": "\u0460",
+        "block": "doomsday_decoration:wastepaper_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u044d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u0429",
+        "block": "minecraft:spruce_button[face=floor,facing=south,powered=false]"
+      },
+      {
+        "char": "\u8d85",
+        "block": "doomsday_decoration:damageddoor_52[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u0478",
+        "block": "doomsday_decoration:wastepaper_1[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u04ec",
+        "block": "doomsday_decoration:pottedplant[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u0434",
+        "block": "minecraft:spruce_button[face=floor,facing=east,powered=false]"
+      },
+      {
+        "char": "\u4f17",
+        "block": "doomsday_decoration:woodendrawer[facing=west]"
+      },
+      {
+        "char": "\u4ecb",
+        "block": "doomsday_decoration:woodendrawer_2[facing=west]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04d9",
+        "block": "doomsday_decoration:shelf_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u047d",
+        "block": "doomsday_decoration:shelf_3[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u00fd",
+        "block": "doomsday_decoration:pottedplant[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u044a",
+        "block": "doomsday_decoration:wastepaper_2[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u987b",
+        "block": "doomsday_decoration:door_5[facing=north,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u0458",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u6309",
+        "block": "refurbished_furniture:oak_toilet[facing=north]",
+        "tag": {
+          "z": -354,
+          "x": -693,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:toilet",
+          "y": -53,
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          }
+        }
+      },
+      {
+        "char": "\u04ed",
+        "block": "doomsday_decoration:pottedplant[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u0447",
+        "block": "doomsday_decoration:wastepaper_2[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u90e8",
+        "block": "refurbished_furniture:spruce_drawer[facing=north,left=false,open=false,right=false]",
+        "tag": {
+          "z": -353,
+          "x": -698,
+          "ForgeData": {},
+          "id": "refurbished_furniture:drawer",
+          "y": -53,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u6d0b",
+        "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=left]"
+      },
+      {
+        "char": "\u52a0",
+        "block": "doomsday_decoration:cup_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u6362",
+        "block": "refurbished_furniture:spruce_kitchen_storage_cabinet[facing=north,hinge=right,open=false]",
+        "tag": {
+          "z": -366,
+          "x": -715,
+          "ForgeData": {},
+          "id": "refurbished_furniture:cabinet",
+          "y": -52,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u9664",
+        "block": "refurbished_furniture:light_fridge[facing=north,open=false]",
+        "tag": {
+          "z": -441,
+          "x": -719,
+          "ForgeData": {},
+          "id": "refurbished_furniture:fridge",
+          "y": -51,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u8111",
+        "block": "doomsday_decoration:draw[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u522b",
+        "block": "doomsday_decoration:cup_2[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u5e0c",
+        "block": "doomsday_decoration:radio[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u975e",
+        "block": "doomsday_decoration:cup[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u963f",
+        "block": "doomsday_decoration:newspaper[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u8001",
+        "block": "doomsday_decoration:cup_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u4efd",
+        "block": "doomsday_decoration:door_7[facing=south,half=upper,hinge=left,open=true,powered=false]"
+      },
+      {
+        "char": "\u5b58",
+        "block": "doomsday_decoration:hangingclothes[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u7532",
+        "block": "doomsday_decoration:calendar_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u95f4",
+        "block": "doomsday_decoration:pottedplant_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u042f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u545c",
+        "block": "doomsday_decoration:door_5[facing=north,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u578b",
+        "block": "doomsday_decoration:mirror[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u0464",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u7fa4",
+        "block": "doomsday_decoration:oldtv_3[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u8bb0",
+        "block": "refurbished_furniture:spruce_kitchen_storage_cabinet[facing=north,hinge=left,open=false]",
+        "tag": {
+          "z": -366,
+          "x": -695,
+          "ForgeData": {},
+          "id": "refurbished_furniture:cabinet",
+          "y": -51,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u674e",
+        "block": "doomsday_decoration:draw_4[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u591c",
+        "block": "refurbished_furniture:spruce_kitchen_storage_cabinet[facing=west,hinge=right,open=false]",
+        "tag": {
+          "z": -365,
+          "x": -698,
+          "ForgeData": {},
+          "id": "refurbished_furniture:cabinet",
+          "y": -51,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5594",
+        "block": "refurbished_furniture:spruce_kitchen_storage_cabinet[facing=west,hinge=left,open=false]",
+        "tag": {
+          "z": -363,
+          "x": -698,
+          "ForgeData": {},
+          "id": "refurbished_furniture:cabinet",
+          "y": -51,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0475",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0462",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u82e6",
+        "block": "create:polished_cut_tuff_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u8005",
+        "block": "create:cut_tuff_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "C",
+        "block": "create:polished_cut_tuff_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u7ba1",
+        "block": "minecraft:polished_andesite_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u98ce",
+        "block": "create:polished_cut_tuff_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "I",
+        "block": "create:cut_tuff_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u043a",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u62ff",
+        "block": "minecraft:stone_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5566",
+        "block": "minecraft:stone_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "ffffffffffffffff",
+      "ffffffffffffffff",
+      "ffa  aMdOdddKddd",
+      "ffa  bMdddKdKddd",
+      "ffb\u04b5 adddddddddd",
+      "ffaSSadKdddddd\u04cbM",
+      "ffabbbdddddMdddd",
+      "ff\u04c2ddLdKdKdMdddd",
+      "ffLddddKLdddddOd",
+      "ffdKdddKddMddddd",
+      "ffd\u04c2dOO\u0426\u0426ddddKdd",
+      "ffdLdd\u0426 \u04cc\u0426d\u04c7ddLd",
+      "ffdddd\u7684oh\u04cfdLdddd",
+      "ffd\u04c8Md\u0426\u7684 \u0426d\u04d8dddd",
+      "ffdKdddL\u04cfddLKdd\u04c0",
+      "ffdddLddddddddO\u04e4"
+    ],
+    [
+      "abbaaaabbbbabbbb",
+      "abaaabbbbaabbaab",
+      "aaa qa\u5f8b\u73b0\u73b0\u73b0\u73b0\u5e95\u4e00h\u0433\u04b3",
+      "bbbp b\u9648hhhhhhhi\u5dee",
+      "baa \u04b2b\u9648h\u73af\u7ae0\u8d8ahh\u0428\u96be\u8c61",
+      "bba  a\u9648h\u5c14\u73b0\u56ed \u0436 \u5185\u5b89",
+      "abb\u98deab\u5e73hhhi \u0448 \u0428\u8d70",
+      "aaq \u0460b\u0428q q\u044d \u0428\u044d \u0433",
+      "uap\u0429  \u0448\u8d85 i\u044d\u0478 i  ",
+      "aa\u0433 \u04ecb\u0433 \u0433\u0448  \u0433\u044di\u0434",
+      "ab\u0460 \u4f17b   ihi\u044d \u0448i",
+      "ab  \u4ecba  nhhp \u0429 i",
+      "bap\u0433in ohh\u04d9\u047d \u00fd \u0429",
+      "bb\u044a obp qhbabab\u987b",
+      "ab\u0429 \u0434ai  \u0458h\u6309\u4e00a\u04ed ",
+      "bbh\u0433\u0447b\u90e8\u044d\u6d0bahi ap "
+    ],
+    [
+      "ababbbbaabbbaaab",
+      "aaaaaababbaabaaa",
+      "abbSSba \u52a0\u0460\u6362\u9664qqq\u8111",
+      "aab \u04b2b\u0478hhphi    ",
+      "abb ob\u522bh\u044a\u5e0c\u975e   \u975e\u0447",
+      "aaa nbhp\u522b \u963f    \u8001",
+      "baa\u4efdaapi i      ",
+      "ab\u5b58 qa          ",
+      "ab              ",
+      "aa   a          ",
+      "ba  \u7532bp   i     ",
+      "aa  \u95f4i    i     ",
+      "ab      i     n ",
+      "bbp  \u042f   i\u042cbaaa\u545c",
+      "ba  \u578bbp  ni \u0464up ",
+      "ba\u042d  b\u7fa4  a  ou  "
+    ],
+    [
+      "aababbbababaabaa",
+      "ababbaabaabbaauu",
+      "bab  bb\u8bb0\u8bb0\u8bb0\u6362qq\u674e  ",
+      "aba\u04b5 a\u591ch  i     ",
+      "bbb ob\u5594\u0436        ",
+      "baap b\u5594         ",
+      "bbbabb          ",
+      "aaq obp         ",
+      "bap  b          ",
+      "ab  oap         ",
+      "abp oa          ",
+      "aap  q          ",
+      "ba         n  n ",
+      "bb        oabaab",
+      "abp  \u0475     q\u0464a  ",
+      "ba  oap  \u042f   a  "
+    ],
+    [
+      "aababbbbbabaabba",
+      "baabbbbababbaaaa",
+      "aaa obahq   q  q",
+      "aabpoah\u0462        ",
+      "baa\u04b5 ah         ",
+      "abaSSap         ",
+      "abbbaa          ",
+      "aaq qap         ",
+      "abp oap         ",
+      "bb   ap         ",
+      "ba   \u0436          ",
+      "ab              ",
+      "ba          n   ",
+      "ba         \u042cabab",
+      "ab          qb\u0462 ",
+      "ab   \u042f      ob  "
+    ],
+    [
+      "baabbbababaabbab",
+      "bbaabbababbabbab",
+      "bbaq ba\u82e6yH\u8005CFH\u7ba1F",
+      "aaa oa\u98ceFCCyyCHyI",
+      "bbb \u04b2aCIyyyyyCyI",
+      "baa  bCIyFFyCHHI",
+      "aabaaa\u043ayFCFCCIHy",
+      "bbCHIbFCyFyyyHyH",
+      "abCFIayyFyHCCyyF",
+      "aayCyb\u62ffHHCFIFFIF",
+      "auCHH\u8005HHHCFHICCy",
+      "aaCHHFFHCIyHIHIF",
+      "abIFHyCICyHICyF\u5566",
+      "abIyyHIHIFCCCbba",
+      "abCyFHFCyFICHaFF",
+      "bayIFyCyyyCFIbHF"
+    ]
+  ]
+}

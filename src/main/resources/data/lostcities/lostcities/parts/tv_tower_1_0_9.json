@@ -1,0 +1,196 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u041f",
+        "block": "minecraft:barrel[facing=up,open=false]",
+        "tag": {
+          "z": -275,
+          "x": -15,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "minecraft:barrel",
+          "y": 2,
+          "Items": []
+        }
+      },
+      {
+        "char": "s",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5f88",
+        "block": "doomsday_decoration:host_2[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u5929",
+        "block": "doomsday_decoration:crt_3[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:iron_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "         aa  cde",
+      "       aaaecbaaa",
+      "     igeeaaiacaa",
+      "   agccigabebeed",
+      "  aiegabadcdbddc",
+      " aaaadeeaaabebeb",
+      "iagaccdecccceddb",
+      "bacddaeacedebcbd",
+      "aebebeedcdbebbcd"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          g     ",
+      "          e  ffd",
+      "         faf  bb",
+      "   a   ff c   ae",
+      "    eff   a    e",
+      "    f     d \u03d5   ",
+      "  f       c   \u041f ",
+      "          eecec ",
+      "f    d    a     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          a  sss",
+      "         sessff ",
+      "       ssfiff  a",
+      "   a ssff c     ",
+      "    b f   a     ",
+      "  ssf     d     ",
+      " sff      d     ",
+      "mf        d\u5f88\u5929   ",
+      "f         b     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          g  ppp",
+      "         pcppfff",
+      "       ppfa f   ",
+      "   g ppff c     ",
+      "    eff   c     ",
+      "  pqf     d     ",
+      " pff      b     ",
+      "pf        d     ",
+      "          c     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          a     ",
+      "          c   ff",
+      "         faff   ",
+      "   g   ff a     ",
+      "    bff   c     ",
+      "    f     d     ",
+      "  ff      b     ",
+      "          a     ",
+      "          e     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          a  bce",
+      "         ccbcaga",
+      "       adaaaa   ",
+      "   a dbia d     ",
+      "    daa   d     ",
+      "  bag     a     ",
+      " eaa      d     ",
+      "ea        d     ",
+      "g         d     "
+    ]
+  ]
+}

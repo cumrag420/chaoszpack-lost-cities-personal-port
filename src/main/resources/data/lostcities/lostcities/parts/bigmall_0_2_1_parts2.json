@@ -1,0 +1,271 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u9646",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u7763",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u561b",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u9879",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u65af",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "V",
+        "block": "minecraft:tall_grass[half=upper]"
+      },
+      {
+        "char": "\u5143",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0412",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 332,
+          "x": 143,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 126,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"16th Century\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Loom\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"$530.99\"}],\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u6e38",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 325,
+          "Patterns": [
+            {
+              "Color": 0,
+              "Pattern": "dls"
+            },
+            {
+              "Color": 3,
+              "Pattern": "gru"
+            },
+            {
+              "Color": 15,
+              "Pattern": "bo"
+            }
+          ],
+          "x": 106,
+          "ForgeCaps": {},
+          "id": "minecraft:banner",
+          "y": 127
+        }
+      },
+      {
+        "char": "\u8bf7",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u4f46",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u4eba",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "jcgej       \u9646   ",
+      "gcggjcjcjeggc   ",
+      "jdcjccejejjec   ",
+      "ecccg       \u7763   ",
+      "deece\u561bm\u561bm   c   ",
+      "ceege\u9879m\u9879m\u65af\u65af\u65afc   ",
+      "edcjcjcecdej8   ",
+      "jdgeegdcc       ",
+      "eceeejgceVV     ",
+      "cdecjgeecVV     ",
+      "ddedgegje       ",
+      "ejcgecdde V 8   ",
+      "g\u5143geegjcc  V    ",
+      "\u5143\u0415ejgcgdc       ",
+      "dcceecddjjjecgcc",
+      "cdcecddcddejdedc"
+    ],
+    [
+      "dejje       c\u0412  ",
+      "djcdgccegcecc   ",
+      "jceejccgceggc   ",
+      "jjeec       d\u0412  ",
+      "jdgcg       g   ",
+      "cgjce    \u6e38\u6e38\u6e38c   ",
+      "jgggjceegece8   ",
+      "ejgedjggc       ",
+      "\u0415\u0415cegccec       ",
+      "\u0415\u0415\u0415jjdcjc       ",
+      "\u0415\u0415\u0415dcdgge       ",
+      "\u0415\u0415\u8bf7jedgdc   8   ",
+      "gjjggdeec       ",
+      "gjjcjccdc       ",
+      "cgcjgdccececcded",
+      "ddeccccdcgecgddg"
+    ],
+    [
+      "BccecccjegeecF  ",
+      "BccgcjceejcgdF  ",
+      "BggjgcgdccgeeF  ",
+      "BgececccgcjdcF  ",
+      "BgedcedcgHcegF  ",
+      "BdceedcedgejcF  ",
+      "Bdeecjccjdcc8\u4f46  ",
+      "\u0415gecgcedc       ",
+      "\u0415\u0415ccceecc       ",
+      "\u0415j\u0415ccedcc       ",
+      "jj\u0415jecdeg       ",
+      "jj\u0415jgegee   8   ",
+      "jjjjedcjj       ",
+      "jjjjcgcdd       ",
+      "\u0415cjjcdgdjdcdccde",
+      "gdegegededgcjjgd"
+    ],
+    [
+      "BBccegdeggcddcHH",
+      "BBgddjdcdcddeccd",
+      "BBjcjjdcgjdddjeg",
+      "BBjgejejcdejcgHH",
+      "BBcggcdgedegcjdd",
+      "BBeecddecddjgcdd",
+      "BBcceccedejcecHH",
+      "BBjgegecjgjdjegc",
+      "B\u0415cggceceggcecje",
+      "jj\u0415gcccddedejedd",
+      "jj\u0415jjjjeddcdeedd",
+      "jjjjcdgegdd\u4ebaeccc",
+      "jjjdcejdddcdHede",
+      "jjjjcgdgdcgcddcc",
+      "j\u0415gecededgdcdccc",
+      "jcdgcccjdeggcccc"
+    ],
+    [
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jBaaaaaaaaaaaaaa",
+      "jjaaaaaaaaaaaaaa",
+      "gjaaaaaaaaaaaaaa",
+      "g\u0415gaaaaaaaaaaaaa",
+      "gg\u0415aaaaaaaaaaaaa",
+      "eegaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "jaaaaaaaaaaaaaaa"
+    ],
+    [
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "Baaaaaaaaaaaaaaa",
+      "j\u0415aaaaaaaaaaaaaa",
+      "jaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

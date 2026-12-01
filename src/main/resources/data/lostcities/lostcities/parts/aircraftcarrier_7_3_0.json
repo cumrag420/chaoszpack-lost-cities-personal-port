@@ -1,0 +1,339 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "\u84b8",
+        "block": "minecraft:loom[facing=west]"
+      },
+      {
+        "char": "\u55bd",
+        "block": "minecraft:quartz_stairs[facing=west,half=top,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u03d3",
+        "block": "minecraft:quartz_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u04ee",
+        "block": "minecraft:birch_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 955,
+          "x": -442,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 108,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Exodus Squadron\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Quarters\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "K",
+        "block": "minecraft:quartz_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "C",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u9523",
+        "block": "minecraft:quartz_stairs[facing=west,half=top,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:quartz_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5452",
+        "block": "minecraft:lever[face=wall,facing=south,powered=true]"
+      },
+      {
+        "char": "\u57c3",
+        "block": "minecraft:loom[facing=east]"
+      },
+      {
+        "char": "\u889c",
+        "block": "minecraft:player_head[rotation=4]",
+        "tag": {
+          "z": 970,
+          "x": -444,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 104
+        }
+      },
+      {
+        "char": "\u80bf",
+        "block": "minecraft:player_head[rotation=12]",
+        "tag": {
+          "z": 961,
+          "x": -457,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 104
+        }
+      },
+      {
+        "char": "\u5bd3",
+        "block": "minecraft:comparator[facing=north,mode=compare,powered=true]",
+        "tag": {
+          "z": 966,
+          "x": -449,
+          "OutputSignal": 1,
+          "ForgeCaps": {},
+          "id": "minecraft:comparator",
+          "y": 104
+        }
+      },
+      {
+        "char": "\u94ce",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=1,south=side,west=none]"
+      },
+      {
+        "char": "\u83cc",
+        "block": "minecraft:player_head[rotation=0]",
+        "tag": {
+          "z": 967,
+          "x": -434,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 104
+        }
+      },
+      {
+        "char": "\u9ece",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]"
+      },
+      {
+        "char": "\u886b",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u814a",
+        "block": "minecraft:lever[face=floor,facing=south,powered=true]"
+      },
+      {
+        "char": "\u6668",
+        "block": "minecraft:chest[facing=south,type=single,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 947,
+          "x": -390,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 108,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u7409",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=true,waterlogged=false]"
+      },
+      {
+        "char": "\u04ef",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u71c3",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u8be1",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u80de",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "    hh       hh ",
+      "hhhhhhhhhhhhhhhh",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "    hh       hh ",
+      "hhhhhhhhhhhhhhhh",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "hhhhhhhhhhhhhhhh",
+      "bdbceddbcbcedabc",
+      "daaacaaebcdeebda",
+      "dbdcbabedbcebbbe",
+      "abbebadadceabccd",
+      "bcadbebdcdbebbcb",
+      "decbdeedddaedcdc",
+      "ccbcacebcaceeeed",
+      "cbccaceebecabcdd",
+      "dacbdcedaeceaabe",
+      "abaeabacdcbcdbbe",
+      "eccadaadcccbecab",
+      "eacacaaabecdbcab",
+      "aeedaeeddaaecccd",
+      "bbcebadedbbe    ",
+      "   ddbacdb      "
+    ],
+    [
+      "bd  kbceaccedcbc",
+      "kgjb kkkkkk\u84b8kkkk",
+      "jjja            ",
+      "jjja            ",
+      "jjjb            ",
+      "jjjd            ",
+      "jjjc\u55bd\u03d3          ",
+      "\u04ee\u04eegdK    K      ",
+      "bdaaK Cz K x x x",
+      "c  bK    K      ",
+      "dede\u9523HHHHHHHHHHH",
+      "b  bedddeaadaead",
+      "b  dgK          ",
+      "a  bKK C    gbad",
+      "b  agK     gcba ",
+      "bebbaeaeeecbc   "
+    ],
+    [
+      "be\u5452 kdedcaeakdea",
+      "kg b \u57c3\u57c3kkkkkkkkk",
+      "   a            ",
+      "   d            ",
+      "   d            ",
+      "   a            ",
+      "   d            ",
+      " \u04eegb            ",
+      "aace\u889c    \u80bf      ",
+      "\u5bd3  b            ",
+      "\u94ce  b   \u04ee   \u83cc \u83cc \u83cc",
+      "\u9ece  dcbaadcbcbeda",
+      "\u9ece  dg           ",
+      "\u9ece  da\u889c      gacc",
+      "\u886b  eg      ga  a",
+      "   aeddddbddeadc"
+    ],
+    [
+      "bdaee\u814abeaeba\u6668dd ",
+      "kg dg\u7409\u04ef\u04ef\u04ef\u04ef\u04ef\u71c3\u71c3\u04ef\u04ef\u04ef",
+      "   b\u8be1           ",
+      "   c\u8be1           ",
+      "   b\u8be1           ",
+      "   b\u8be1           ",
+      "   a\u8be1           ",
+      "\u04ee\u04eegb\u8be1           ",
+      "dacc\u8be1           ",
+      "   b\u8be1           ",
+      "   bg\u80de\u80de\u80de\u80de\u80de\u80de\u80de\u80de\u80de\u80deP",
+      "   ecedabeadcebb",
+      "   cg       dbgg",
+      "   da       b   ",
+      "   eg      ga   ",
+      "   bebbecdcaa   "
+    ]
+  ]
+}

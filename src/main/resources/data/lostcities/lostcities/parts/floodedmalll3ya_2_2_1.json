@@ -1,0 +1,706 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_voiducture_voiducture_void"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:deepslate_bricks"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "T",
+        "block": "create:polished_cut_tuff_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:cracked_deepslate_bricks"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "\u03a6",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03a7",
+        "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "create:cut_tuff_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:polished_basalt[axis=y]"
+      },
+      {
+        "char": "\u0411",
+        "block": "minecraft:acacia_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u4ed6",
+        "block": "doomsday_decoration:newspaper[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u652f",
+        "block": "doomsday_decoration:antitheftinfrared_2[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u4e0b",
+        "block": "doomsday_decoration:wastepaper_2[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042f",
+        "block": "doomsday_decoration:wastepaper_1[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u611f",
+        "block": "doomsday_decoration:metalcabinet_2[facing=east]"
+      },
+      {
+        "char": "\u0484",
+        "block": "doomsday_decoration:redbrick[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03f5",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u6295",
+        "block": "doomsday_decoration:waterdispenser[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "R",
+        "block": "minecraft:dark_oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u6027",
+        "block": "refurbished_furniture:spruce_table[east=false,north=false,south=true,west=false]"
+      },
+      {
+        "char": "\u7b2c",
+        "block": "refurbished_furniture:red_sofa[facing=east,shape=left]"
+      },
+      {
+        "char": "\u76f8",
+        "block": "doomsday_decoration:metalcabinet[facing=north]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0458",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04cd",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03e7",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u52a8",
+        "block": "doomsday_decoration:pottedplant[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u5f3a",
+        "block": "refurbished_furniture:red_sofa[facing=west,shape=default]"
+      },
+      {
+        "char": "\u5b57",
+        "block": "refurbished_furniture:spruce_table[east=false,north=true,south=false,west=false]"
+      },
+      {
+        "char": "\u5148",
+        "block": "refurbished_furniture:red_sofa[facing=east,shape=right]"
+      },
+      {
+        "char": "\u04fc",
+        "block": "doomsday_decoration:metalcabinet[facing=west]"
+      },
+      {
+        "char": "\u04a5",
+        "block": "doomsday_decoration:ironrod[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u04ce",
+        "block": "doomsday_decoration:dummymodel[facing=west]"
+      },
+      {
+        "char": "\u04ec",
+        "block": "doomsday_decoration:redbrick[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u975e",
+        "block": "doomsday_decoration:caution_wet_floor[facing=north]"
+      },
+      {
+        "char": "\u8f6c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5566",
+        "block": "minecraft:light_gray_banner[rotation=7]",
+        "tag": {
+          "z": 4,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -603,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u044e",
+        "block": "doomsday_decoration:wastepaper_1[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u6708",
+        "block": "minecraft:red_banner[rotation=7]",
+        "tag": {
+          "z": 4,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            },
+            {
+              "Color": 15,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u4e86",
+        "block": "minecraft:brown_banner[rotation=9]",
+        "tag": {
+          "z": 8,
+          "Patterns": [
+            {
+              "Color": 15,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u793e",
+        "block": "minecraft:red_banner[rotation=9]",
+        "tag": {
+          "z": 5,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            },
+            {
+              "Color": 15,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u00ed",
+        "block": "doomsday_decoration:redcurtains[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u03de",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u4f4f",
+        "block": "minecraft:light_gray_banner[rotation=8]",
+        "tag": {
+          "z": 6,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -603,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u53f0",
+        "block": "minecraft:brown_banner[rotation=7]",
+        "tag": {
+          "z": 6,
+          "Patterns": [
+            {
+              "Color": 15,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u04a4",
+        "block": "doomsday_decoration:wastepaper_2[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u6b63",
+        "block": "doomsday_decoration:mirror[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u51fa",
+        "block": "minecraft:stripped_spruce_wood[axis=y]"
+      },
+      {
+        "char": "\u80fd",
+        "block": "refurbished_furniture:spruce_drawer[facing=west,left=false,open=false,right=true]",
+        "tag": {
+          "z": 11,
+          "x": -607,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "refurbished_furniture:drawer",
+          "y": -53,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u4e1c",
+        "block": "minecraft:gray_banner[rotation=7]",
+        "tag": {
+          "z": 7,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u73b0",
+        "block": "doomsday_decoration:office_chair[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u65e5",
+        "block": "refurbished_furniture:spruce_desk[facing=west,left=true,right=true]"
+      },
+      {
+        "char": "\u5144",
+        "block": "minecraft:black_banner[rotation=7]",
+        "tag": {
+          "z": 8,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -603,
+          "id": "minecraft:banner",
+          "y": -53
+        }
+      },
+      {
+        "char": "\u0475",
+        "block": "doomsday_decoration:redbrick[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u0419",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04ad",
+        "block": "doomsday_decoration:cup[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u732b",
+        "block": "refurbished_furniture:spruce_drawer[facing=west,left=true,open=false,right=false]",
+        "tag": {
+          "z": 9,
+          "x": -607,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "refurbished_furniture:drawer",
+          "y": -53,
+          "Items": []
+        }
+      },
+      {
+        "char": "m",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "\u51e0",
+        "block": "doomsday_decoration:office_chair[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u4e0e",
+        "block": "doomsday_decoration:bottle[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u0452",
+        "block": "doomsday_decoration:shelf_3[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u03d3",
+        "block": "doomsday_decoration:acrate[waterlogged=false]",
+        "tag": {
+          "z": -14,
+          "x": -598,
+          "ForgeData": {},
+          "id": "doomsday_decoration:acrate",
+          "y": -48,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0483",
+        "block": "doomsday_decoration:wastepaper_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u9700",
+        "block": "doomsday_decoration:office_chair[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u04e5",
+        "block": "doomsday_decoration:carton[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u771f",
+        "block": "refurbished_furniture:spruce_desk[facing=west,left=true,right=false]"
+      },
+      {
+        "char": "\u673a",
+        "block": "doomsday_decoration:shelf_2[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u045d",
+        "block": "doomsday_decoration:carton[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u73a9",
+        "block": "doomsday_decoration:forklift[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u00e1",
+        "block": "doomsday_decoration:redbrick[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u7ba1",
+        "block": "doomsday_decoration:carton_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5173",
+        "block": "doomsday_decoration:cashregister[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u4e94",
+        "block": "doomsday_decoration:bookpile[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u9ebd",
+        "block": "doomsday_decoration:cup[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u04c5",
+        "block": "minecraft:red_wall_banner[facing=north]",
+        "tag": {
+          "z": 6,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            },
+            {
+              "Color": 15,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -52
+        }
+      },
+      {
+        "char": "\u97f3",
+        "block": "doomsday_decoration:hangingclothes[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u04e0",
+        "block": "minecraft:gray_wall_banner[facing=north]",
+        "tag": {
+          "z": 7,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -52
+        }
+      },
+      {
+        "char": "\u0432",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u540c",
+        "block": "minecraft:light_gray_wall_banner[facing=north]",
+        "tag": {
+          "z": 8,
+          "Patterns": [
+            {
+              "Color": 12,
+              "Pattern": "ss"
+            }
+          ],
+          "x": -601,
+          "id": "minecraft:banner",
+          "y": -52
+        }
+      },
+      {
+        "char": "\u8bf4",
+        "block": "doomsday_decoration:host_2[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u4f1a",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5973",
+        "block": "doomsday_decoration:crt_3[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u048c",
+        "block": "doomsday_decoration:wastepaper_1[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:deepslate_bricks"
+      },
+      {
+        "char": "\u04c8",
+        "block": "doomsday_decoration:carton_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u5b9e",
+        "block": "doomsday_decoration:crt[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u95e8",
+        "block": "doomsday_decoration:ladder_4[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u044a",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u043e",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0446",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0461",
+        "block": "doomsday_decoration:shutter_3[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03e3",
+        "block": "createdeco:andesite_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cccqcccccccdeeee",
+      "Tccdccccccckeeee",
+      "ic\u03a6kccccccckeeee",
+      "cc\u03a7qccccccckeeee",
+      "P\u03a6Pkcccccccqeeee",
+      "cTTiccccccckeeee",
+      "nkikcccccccieeee",
+      "cccqccccccckeeee",
+      "cccncccccccdeeee",
+      "cccdinikqkkneeee",
+      "cccicccccccdeeee",
+      "cccicccccccneeee",
+      "cccdcccccccieeee",
+      "ccckcccccccqeeee",
+      "dnikccccccckeeee",
+      "cccicccccccieeee"
+    ],
+    [
+      "\u0411 \u4ed6\u652f\u4e0b o \u042f\u611f\u0484qffff",
+      " \u03f5sn\u6295R\u6027\u7b2c \u76f8\u76f8krfff",
+      "q\u0458\u04cd\u03e7\u52a8\u5f3a\u5b57\u5148o\u042f\u04fcqrfff",
+      "\u04a5 R\u03e7\u04ceR\u04ecoo\u975e\u04fcqrfff",
+      "R\u8f6c \u03e7\u04ce\u5566\u044e\u6708 \u0484Rqffff",
+      "\u04cdRRdR\u4e86R\u793eo\u00ed kffff",
+      "\u03de\u03e7dkR\u4f4f \u53f0\u04a4\u6b63\u51faqrfff",
+      "R\u80fdRkR\u4e86R\u4e1c o\u042fqrfff",
+      "\u73b0\u65e5\u73b0nR\u5144R\u4e86\u0475\u044e\u0419irfff",
+      "\u04ad\u732bRqmqjql qkffff",
+      "\u51e0R\u4e0ed\u0452\u03d3\u0452\u03d3\u0452 \u03d3krfff",
+      "\u0483\u80fd\u9700k \u03d3 \u04e5   irfff",
+      "\u042f\u771fRd\u0452\u03d3\u0452 \u673a  qrfff",
+      "R\u04adRd   \u04a5   mfoff",
+      "k nn \u04e5 \u045d  \u73a9dfoff",
+      "   \u00e1\u04a5     \u7ba1iffff"
+    ],
+    [
+      "   v     \u5173sj    ",
+      "   i  \u4e94  \u4ed6\u04cedr   ",
+      "k  p  \u9ebd   \u4e0ed    ",
+      "     \u04c5 \u97f3  \u04cek    ",
+      "   v \u04c5 \u04e0  \u0432q    ",
+      "  Rm \u04e0 \u540c \u00ed qr   ",
+      "rslnR\u04c5 \u04c5 \u6b63\u51fak    ",
+      " \u8bf4RdR\u04c5 \u04e0 \u00ed\u4f1ai    ",
+      " \u5973RdR\u04e0R\u540cv \u0419k    ",
+      " \u048cRlnjEdl id    ",
+      "  sn \u045d \u04c8  \u04c8qr   ",
+      " \u8bf4 q \u03d3     i    ",
+      " \u5b9esk       m    ",
+      "v Rq       d    ",
+      "i ji \u95e8     dr   ",
+      "           j    "
+    ],
+    [
+      "   v      sdr   ",
+      "   jr      l    ",
+      "d         sd    ",
+      "          sd    ",
+      "   v \u044a \u044a  sdr   ",
+      "  vdr\u044a \u044a  \u043edr   ",
+      " sdd \u044a \u044a  \u043ed    ",
+      "  pdR\u044a \u044a  \u043el    ",
+      "  sd \u044av\u044av \u0446ir   ",
+      "  sddljjd dmr   ",
+      "   m\u0452 \u0452 \u0452  lr   ",
+      "  sd       j    ",
+      "  sd\u0452 \u673a    dr   ",
+      "v sd       m    ",
+      "d lm       d    ",
+      "           jr   "
+    ],
+    [
+      "   \u0461       \u03a6    ",
+      "   jr      O    ",
+      "l    \u03e3\u03e3 \u03e3\u03e3 O    ",
+      "          sd    ",
+      "           mr   ",
+      "  \u0446d \u03e3\u03e3 \u03e3\u03e3 O    ",
+      "  ddr      O    ",
+      "  pm       O    ",
+      "   mvv v vvd    ",
+      "  smddddmddd    ",
+      "   l       m    ",
+      "   m       d    ",
+      "  sm       d    ",
+      "   l       d    ",
+      "ldjd       jr   ",
+      "           d    "
+    ],
+    [
+      "\u03a7Pclcccccccjx   ",
+      "TOcjcccccccjx   ",
+      "d\u03a7cjcccccccdc   ",
+      "PcPjcccccccdc   ",
+      "cOPdccccccclc   ",
+      "OTOmcccccccdc   ",
+      "jjldcccccccdc   ",
+      "cccdcccccccdc   ",
+      "cccmcccccccmx   ",
+      "cccdjddddjjdx   ",
+      "cccdcccccccdx   ",
+      "cccdccccccclc   ",
+      "ccclcccccccdx   ",
+      "cccdcccccccmc   ",
+      "dlddccccccclc   ",
+      "cccjcccccccdc   "
+    ]
+  ]
+}

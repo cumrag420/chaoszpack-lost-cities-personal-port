@@ -1,0 +1,441 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "2",
+        "block": "minecraft:podzol[snowy=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:coarse_dirt"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03bb",
+        "block": "refurbished_furniture:dark_oak_hedge[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u041c",
+        "block": "refurbished_furniture:dark_oak_hedge[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04c5",
+        "block": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u03ea",
+        "block": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03d8",
+        "block": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u5979",
+        "block": "doomsday_decoration:red_jeep_1[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:spruce_planks"
+      },
+      {
+        "char": "6",
+        "block": "minecraft:spruce_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03b2",
+        "block": "refurbished_furniture:dark_oak_hedge[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u038c",
+        "block": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "V",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u037f",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "\u03ab",
+        "block": "refurbished_furniture:dark_oak_hedge[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:pink_terracotta"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:stripped_oak_wood[axis=y]"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u048e",
+        "block": "refurbished_furniture:oak_drawer[facing=north,left=false,open=false,right=false]",
+        "loot": "suburbanloot",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -397,
+          "y": -59,
+          "Items": [],
+          "z": -157,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "\u7cfb",
+        "block": "doomsday_decoration:bottle_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u0414",
+        "block": "doomsday_decoration:bed[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u037b",
+        "block": "minecraft:spruce_button[face=floor,facing=north,powered=false]"
+      },
+      {
+        "char": "\u5f97",
+        "block": "doomsday_decoration:bookpile[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u03b8",
+        "block": "minecraft:spruce_button[face=floor,facing=east,powered=false]"
+      },
+      {
+        "char": "\u80fd",
+        "block": "doomsday_decoration:office_chair[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u534e",
+        "block": "doomsday_decoration:desk_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u548c",
+        "block": "minecraft:oak_door[facing=north,half=lower,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u0387",
+        "block": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u04af",
+        "block": "refurbished_furniture:spruce_toilet[facing=north]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -399,
+          "ForgeCaps": {},
+          "y": -59,
+          "z": -179,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "\u679c",
+        "block": "minecraft:oak_door[facing=east,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u047d",
+        "block": "doomsday_decoration:cup[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u6837",
+        "block": "minecraft:oak_door[facing=south,half=lower,hinge=left,open=true,powered=false]"
+      },
+      {
+        "char": "\u04ef",
+        "block": "doomsday_decoration:bed[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u591a",
+        "block": "doomsday_decoration:newspaper[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u5462",
+        "block": "refurbished_furniture:oak_drawer[facing=east,left=false,open=false,right=false]",
+        "loot": "suburbanloot",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -397,
+          "y": -59,
+          "Items": [],
+          "z": -147,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "\u04f0",
+        "block": "doomsday_decoration:classroomchairs[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u9ad8",
+        "block": "doomsday_decoration:classroomdesk[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u04b4",
+        "block": "doomsday_decoration:bookpile_2[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u6700",
+        "block": "doomsday_decoration:bottle[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u041d",
+        "block": "create:vertical_framed_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u52a8",
+        "block": "doomsday_decoration:host_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u04ad",
+        "block": "doomsday_decoration:crt_3[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u04fd",
+        "block": "minecraft:oak_door[facing=north,half=upper,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u0497",
+        "block": "doomsday_decoration:bullethole[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u628a",
+        "block": "minecraft:oak_door[facing=east,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u04d0",
+        "block": "minecraft:oak_door[facing=south,half=upper,hinge=left,open=true,powered=false]"
+      },
+      {
+        "char": "\u04e0",
+        "block": "doomsday_decoration:newspaper_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u03ec",
+        "block": "create:vertical_framed_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u042a",
+        "block": "create:tiled_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0390",
+        "block": "minecraft:oak_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0457",
+        "block": "minecraft:oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "9",
+        "block": "minecraft:oak_trapdoor[facing=east,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03cd",
+        "block": "minecraft:oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u4f5c",
+        "block": "doomsday_decoration:missingpersonnotice[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u03e9",
+        "block": "create:tiled_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaovmaiokk",
+      "aaaaaaaaaiikmimi",
+      "aaaaaaaakoovoimm",
+      "aaaaaaaakivamikv",
+      "aaaaaaaaavivovkm",
+      "aaaaaaaamomkmmoa",
+      "aaaaaaaaioiokaoo",
+      "aaaaaaaamviiivvv",
+      "aaaaaaaamivikoav",
+      "aaaaaaaakvvkimkk",
+      "aaaaaaaamkakammk",
+      "aaaaaaaaivovmkok",
+      "aaaaaaaaaavmkkvm",
+      "aaaaaaaaakvkikom",
+      "aaaaa2aaviioooii",
+      "aaaaaPaakokkkiko"
+    ],
+    [
+      "eebn\u03bb\u041cee j j    ",
+      "bbnbbn\u04c5ejj   j  ",
+      "hhhhh\u03ea\u03d8e    \u5979t j",
+      "llllh\u03d8ne   t  j ",
+      "lll6hnbet    j  ",
+      "ll\u038a6hbnb       j",
+      "l6llhb\u03b2b t  jj  ",
+      "\u038clllhnbe   tjVj ",
+      "llllhbne     jt ",
+      "lll\u037fh\u03abnb    j   ",
+      "66\u037f\u037fh\u03abee tjtj j ",
+      "llllhbeb      j ",
+      "llllh\u03abnbtt  jjjj",
+      "llllhbnet    jjj",
+      "llllhbnb     t  ",
+      "hhhhh\u03abnnj t   j "
+    ],
+    [
+      "   r            ",
+      "  r  r          ",
+      "ffffB\u03d4          ",
+      "\u048e  \u048ef r         ",
+      "\u7cfb\u0414\u0414 fr          ",
+      " \u037b  f r         ",
+      "\u037b \u5f97 f b         ",
+      " \u03b8\u80fd\u534efr          ",
+      "\u548cffff\u0387r         ",
+      " \u03b8f\u04affb          ",
+      "  \u679c f\u0387          ",
+      " \u047dfffb          ",
+      "\u6837f\u04ef f\u0387r         ",
+      "  \u591a\u5462fb          ",
+      "  \u04f0\u9ad8f           ",
+      "ffffB  r        "
+    ],
+    [
+      "                ",
+      "                ",
+      "ffffB           ",
+      "\u04b4  \u6700f           ",
+      "    \u041d           ",
+      "    f           ",
+      "   \u52a8\u041d           ",
+      "   \u04adf           ",
+      "\u04fdffffb          ",
+      " \u0497f f\u0387          ",
+      "  \u628a fb          ",
+      "  fffb          ",
+      "\u04d0f  fb          ",
+      "   \u047df\u0387          ",
+      "   \u04e0f           ",
+      "f\u03ec\u03ecfB           "
+    ],
+    [
+      "                ",
+      "                ",
+      "ffffB           ",
+      "    f           ",
+      "    \u042a\u0390          ",
+      "    f           ",
+      "    \u042a\u0390          ",
+      "    f           ",
+      "\u0457ffff\u0387          ",
+      "  f fb          ",
+      "  9 f\u0387          ",
+      " \u0497fffb          ",
+      "\u03cdf  f\u0387          ",
+      "   \u4f5cfb          ",
+      "    f           ",
+      "f\u03e9\u03e9fB           "
+    ],
+    [
+      "                ",
+      "qqqqqq          ",
+      "ffffBq          ",
+      "ddddfq          ",
+      "ddddfq          ",
+      "ddddfq          ",
+      "ddddfq          ",
+      "ddddfq          ",
+      "fffffq          ",
+      "ddf fq          ",
+      "ddf fq          ",
+      "ddfffq          ",
+      "ffddfq          ",
+      "ddddfq          ",
+      "ddddfq          ",
+      "ffffBq          "
+    ]
+  ]
+}

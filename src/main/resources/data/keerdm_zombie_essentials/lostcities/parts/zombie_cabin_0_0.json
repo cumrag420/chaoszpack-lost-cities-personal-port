@@ -1,0 +1,1312 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:stone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:moss_block"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:cobblestone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:stone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:stripped_spruce_wood[axis=y]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:dark_oak_planks"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:stripped_spruce_wood[axis=x]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:stripped_spruce_log[axis=x]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:smoker[facing=south,lit=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:blast_furnace[facing=south,lit=false]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:furnace[facing=south,lit=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:water_cauldron[level=3]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:barrel[facing=west,open=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:spruce_planks"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:oak_wall_sign[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:birch_leaves[distance=6,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:water[level=6]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:water[level=7]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:campfire[facing=west,lit=false,signal_fire=false,waterlogged=false]"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:oak_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:birch_leaves[distance=4,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:anvil[facing=south]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:birch_leaves[distance=3,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:oak_wall_sign[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:birch_leaves[distance=2,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "R",
+        "block": "minecraft:birch_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "U",
+        "block": "minecraft:spruce_fence_gate[facing=west,in_wall=false,open=false,powered=false]"
+      },
+      {
+        "char": "V",
+        "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "W",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "X",
+        "block": "minecraft:spruce_fence_gate[facing=south,in_wall=false,open=false,powered=false]"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "Z",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:spruce_fence_gate[facing=north,in_wall=false,open=false,powered=false]"
+      },
+      {
+        "char": "1",
+        "block": "minecraft:stripped_spruce_log[axis=y]"
+      },
+      {
+        "char": "2",
+        "block": "minecraft:tripwire_hook[attached=false,facing=south,powered=false]"
+      },
+      {
+        "char": "3",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "4",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "5",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "6",
+        "block": "minecraft:oak_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "7",
+        "block": "minecraft:potted_fern"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:birch_leaves[distance=5,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "9",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "\u0370",
+        "block": "minecraft:stripped_spruce_log[axis=z]"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0372",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u0374",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u0375",
+        "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0376",
+        "block": "minecraft:potted_dark_oak_sapling"
+      },
+      {
+        "char": "\u0377",
+        "block": "minecraft:potted_oak_sapling"
+      },
+      {
+        "char": "\u0378",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0379",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u037a",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u037b",
+        "block": "minecraft:poppy"
+      },
+      {
+        "char": "\u037c",
+        "block": "minecraft:fern"
+      },
+      {
+        "char": "\u037d",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u037e",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u037f",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0380",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0381",
+        "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0382",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0383",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0384",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0385",
+        "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u0386",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0387",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0388",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "\u0389",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:cracked_deepslate_tiles"
+      },
+      {
+        "char": "\u038b",
+        "block": "minecraft:deepslate_brick_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u038c",
+        "block": "minecraft:deepslate_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u038d",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u038e",
+        "block": "minecraft:deepslate_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u038f",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0390",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0391",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "\u0392",
+        "block": "minecraft:cracked_deepslate_bricks"
+      },
+      {
+        "char": "\u0393",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0394",
+        "block": "minecraft:deepslate_bricks"
+      },
+      {
+        "char": "\u0395",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u0396",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u0397",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u0398",
+        "block": "minecraft:oak_log[axis=x]"
+      },
+      {
+        "char": "\u0399",
+        "block": "minecraft:deepslate_bricks"
+      },
+      {
+        "char": "\u039a",
+        "block": "minecraft:stripped_spruce_wood[axis=z]"
+      },
+      {
+        "char": "\u039b",
+        "block": "minecraft:spruce_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u039c",
+        "block": "minecraft:water[level=2]"
+      },
+      {
+        "char": "\u039d",
+        "block": "minecraft:water[level=3]"
+      },
+      {
+        "char": "\u039e",
+        "block": "minecraft:water[level=4]"
+      },
+      {
+        "char": "\u039f",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03a0",
+        "block": "minecraft:water[level=1]"
+      },
+      {
+        "char": "\u03a1",
+        "block": "minecraft:water[level=5]"
+      },
+      {
+        "char": "\u03a2",
+        "block": "minecraft:water[level=8]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:vine[east=true,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u03a4",
+        "block": "minecraft:ladder[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u03a5",
+        "block": "minecraft:oak_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03a6",
+        "block": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03a7",
+        "block": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03a8",
+        "block": "minecraft:spruce_fence_gate[facing=east,in_wall=false,open=false,powered=false]"
+      },
+      {
+        "char": "\u03a9",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03aa",
+        "block": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03ab",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03ac",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03ad",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03ae",
+        "block": "minecraft:oak_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03af",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03b0",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03b1",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03b2",
+        "block": "minecraft:dark_oak_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03b3",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=true]"
+      },
+      {
+        "char": "\u03b4",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03b5",
+        "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03b6",
+        "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u03b7",
+        "block": "minecraft:dark_oak_planks"
+      },
+      {
+        "char": "\u03b8",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03b9",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u03ba",
+        "block": "minecraft:green_carpet"
+      },
+      {
+        "char": "\u03bb",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "\u03bc",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u03bd",
+        "block": "minecraft:lantern[hanging=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03be",
+        "block": "minecraft:gold_block"
+      },
+      {
+        "char": "\u03bf",
+        "block": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03c0",
+        "block": "minecraft:stone_button[face=wall,facing=east,powered=false]"
+      },
+      {
+        "char": "\u03c1",
+        "block": "minecraft:stone_button[face=wall,facing=north,powered=false]"
+      },
+      {
+        "char": "\u03c2",
+        "block": "minecraft:dark_oak_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03c3",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u03c4",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u03c5",
+        "block": "minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03c6",
+        "block": "minecraft:spruce_door[facing=east,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u03c7",
+        "block": "minecraft:oak_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03c8",
+        "block": "minecraft:lectern[facing=north,has_book=false,powered=false]"
+      },
+      {
+        "char": "\u03c9",
+        "block": "minecraft:oak_log[axis=y]"
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:brewing_stand[has_bottle_0=false,has_bottle_1=false,has_bottle_2=false]"
+      },
+      {
+        "char": "\u03cb",
+        "block": "minecraft:spruce_stairs[facing=west,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u03cc",
+        "block": "minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03cd",
+        "block": "minecraft:spruce_door[facing=east,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u03ce",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03cf",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=true]"
+      },
+      {
+        "char": "\u03d0",
+        "block": "minecraft:oak_wood[axis=y]"
+      },
+      {
+        "char": "\u03d1",
+        "block": "minecraft:potted_allium"
+      },
+      {
+        "char": "\u03d2",
+        "block": "minecraft:oak_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03d3",
+        "block": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03d6",
+        "block": "minecraft:spruce_fence_gate[facing=north,in_wall=false,open=true,powered=false]"
+      },
+      {
+        "char": "\u03d7",
+        "block": "minecraft:spruce_fence_gate[facing=south,in_wall=false,open=true,powered=false]"
+      },
+      {
+        "char": "\u03d8",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03d9",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03da",
+        "block": "minecraft:oak_wood[axis=z]"
+      },
+      {
+        "char": "\u03db",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03dc",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03dd",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u03de",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u03df",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03e0",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03e1",
+        "block": "minecraft:spruce_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u03e2",
+        "block": "minecraft:spruce_door[facing=west,half=lower,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u03e3",
+        "block": "minecraft:spruce_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u03e4",
+        "block": "minecraft:spruce_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03e5",
+        "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03e6",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03e7",
+        "block": "minecraft:crafting_table"
+      },
+      {
+        "char": "\u03e8",
+        "block": "minecraft:spruce_door[facing=west,half=upper,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u03e9",
+        "block": "minecraft:oak_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03ea",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=false]"
+      },
+      {
+        "char": "\u03eb",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u03ec",
+        "block": "minecraft:dark_oak_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03ed",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03ee",
+        "block": "minecraft:gray_bed[facing=north,occupied=false,part=head]"
+      },
+      {
+        "char": "\u03ef",
+        "block": "minecraft:gray_bed[facing=north,occupied=false,part=foot]"
+      },
+      {
+        "char": "\u03f0",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03f1",
+        "block": "minecraft:dark_oak_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]"
+      },
+      {
+        "char": "\u03f2",
+        "block": "minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03f3",
+        "block": "minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03f4",
+        "block": "minecraft:potted_poppy"
+      },
+      {
+        "char": "\u03f5",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=true,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################",
+      "################"
+    ],
+    [
+      "bebbeeebcgffhfii",
+      "gdfgjbdeibifffbg",
+      "dgjfdhdegegebdcb",
+      "jhdecbbfffbb hbf",
+      "jfbeegjeifjffgce",
+      "ebddbbhbbhbgbbgg",
+      "bdihfbfjbbddiiff",
+      "dgddfghfdfdbhffh",
+      "fddhbeifffdbb cg",
+      "eefgefdbffebfbke",
+      "egbdgbeffbghigij",
+      "fbefkjekhbebbddf",
+      "jfbfdfbjbeeffjif",
+      "defjfibbf dcfhfg",
+      "gbbbgeeebdcigbbf",
+      "didghfdbcgbdfcdd"
+    ],
+    [
+      "jcdfjigjdbfedebf",
+      "egbdhbfddbgfbbff",
+      "fgfc bgehdejdbdc",
+      "kdddbeibfbfffhfb",
+      "bhg ffbjdhedidb ",
+      "edceiifggddbffih",
+      "ffdfidjfggbgfeff",
+      "deegdhhbebbbebbi",
+      "hiddgffiefhfdggd",
+      "bbgbgfefbbdjjebb",
+      "dffbcbeebefbifbg",
+      "dgcghfefkgefdbdd",
+      "egdgfffkfbedcbif",
+      " b fgd gffefdibb",
+      "dijhkdedhbe jbeb",
+      "fgiddggjbf fegbf"
+    ],
+    [
+      "gdibfbgbdffidbeh",
+      "fifddcdbifdcdc d",
+      "gfeeiegbdgbbfbjd",
+      "fd iibebbbbgfbib",
+      "dhfdfdffbebbdged",
+      "bbfdf cegfhibebf",
+      "h fiede bghebfdj",
+      "d edhfiebfgcdbeb",
+      "fcbgdbiffdbfhbcf",
+      "fbbgeedefhbefjfj",
+      "bfhebbfgcgfffjbj",
+      "dedjeifbdifbbgkh",
+      "fbieebdhdbdjjjdb",
+      "fideegdfjhfdgfff",
+      "fbbfegijhigfbedh",
+      "e iieeeid ffbbbb"
+    ],
+    [
+      "efeefbiidfkfedhg",
+      "bgb febfdbg ikje",
+      "bfdbgbffgbhkbb c",
+      "jihfkdjfdffhffbb",
+      "ddbdeefebjcgeibe",
+      "fbdigbfefffbbbfe",
+      "hdedibjfdbhbbfeb",
+      "ebeeefffj fffggh",
+      "jefgffcbbbffj eh",
+      "bjjggbbeffiffbff",
+      "jgjfb egbjbcefji",
+      "jgdbhg ididdbecf",
+      "ejbbgehbeejebie ",
+      "bjfefegjibjghfeg",
+      "bfeebgfdfbbibfeg",
+      "efbgb eeiegdhbdj"
+    ],
+    [
+      "eeghkedbbffebfhi",
+      "eebffede ddfifef",
+      "bfdfbif feddffgb",
+      "hdjijffbh jgbhfd",
+      "bbbfccbebgedbbgi",
+      "ehgedffcf cjfffh",
+      "fegeebhfbbgbgeff",
+      "beifbd gg jhgfhj",
+      "ibhfdhkdfhdgjedb",
+      "ebbfjbif ibefbbe",
+      "ieggjbffbejjgjfj",
+      "iefbejhfefj bbbh",
+      "beiebfdfbfhhbbeb",
+      "jdgegbeieehfifbd",
+      "bedecdfffdkdddei",
+      "fejgijefjebgdegf"
+    ],
+    [
+      "bdbdcfjjffdjbfbd",
+      "bffdgdhfjkhjdfff",
+      "fi dgbijbdffh ig",
+      "djegifbddbbbdfee",
+      "ffbhkbegjhfbbidd",
+      "fddjfbjebdfgbgeb",
+      "ffebebdbeffbeeeb",
+      "ebbebcfbfijibdbc",
+      "f ebbjifefdeiegg",
+      "geibhfdfbfebgebf",
+      "f gdjfegfgg ffkh",
+      "biffffdedidbjbhg",
+      "bdfebgbcfgjdbdfh",
+      "kihgcdbffhjgfdgb",
+      "dgbdeggjbecbbcfh",
+      "ghfkidffgbjdgfee"
+    ],
+    [
+      "bffedegbfffbe bf",
+      "gghcffgdf jjfkh ",
+      "gidfffgjbebhdkbe",
+      "jfdjfdfjbeef gdc",
+      "ekdihfdbibblllhl",
+      "gdfjbbhgbdghllml",
+      "fbbhbeiegdblllll",
+      "bf feeibbfhlmhll",
+      "bfbcgdcfbhbllmlm",
+      "bighcfjgdfglhllm",
+      "gfjdefebigflllml",
+      "fjfedfbbfllhmmll",
+      "gffbge jfhllmhlm",
+      "bjbdgebi lmlhlhl",
+      "ghddbb felnn\u039a\u039all",
+      "hdfkfjgeehhlllll"
+    ],
+    [
+      "                ",
+      "                ",
+      "      \u03dfXX\u03e0\u0370P S  ",
+      "      \u03a8   1\u0393ThTT",
+      "      \u03a8 W \u039buuuuu",
+      "      \u03a8 44\u039bN\u03a6\u03a6  ",
+      "      \u03d8 h \u039fP \u03e1TT",
+      "      \u03a8S  \u03e2  \u039bQQ",
+      "      \u03a8 SR P \u03e3WO",
+      "      \u03a8  \u03c4\u039f   h ",
+      "      \u03e4o T\u03d0\u03a6\u03a6P\u0371 ",
+      "      \u03aaP\u039bu\u03b1    P",
+      "      \u03a7N\u039bu\u03e5z   \u03aa",
+      "      L\u03a7\u03e6u\u03e5yz   ",
+      "       L\u039fu\u039e\u03a1yz  ",
+      "        \u039bu\u039d\u039e\u03a1yz\u03e7"
+    ],
+    [
+      "                ",
+      "                ",
+      "           \u03aa  R ",
+      "         o1\u0393TTTT",
+      "          \u039buuuuu",
+      "        7 hK    ",
+      "          h   RS",
+      "          \u03e8    R",
+      "                ",
+      "        \u0370 \u039b     ",
+      "        hh\u03d0   \u0371 ",
+      "       N\u039bu      ",
+      "       Khu      ",
+      "        \u039bu\u03b0     ",
+      "        \u039bu\u03b0     ",
+      "        \u039bu   \u03e9\u03c7\u03e9"
+    ],
+    [
+      "                ",
+      "                ",
+      "         \u0372\u0370\u0373    ",
+      "         \u03721TYZ\u0393Y",
+      "         \u03aahu\u0382 u\u037f",
+      "          \u039b\u0371  \u03ce ",
+      "         S\u039b    V",
+      "          \u039b     ",
+      "         R\u03e6     ",
+      "          \u039f     ",
+      "       olT\u03d0     ",
+      "       Phu      ",
+      "       \u03a3hu      ",
+      "        \u0371\u037e      ",
+      "        \u0379\u037e      ",
+      "        \u039bu    S7"
+    ],
+    [
+      "                ",
+      "                ",
+      "          \u03ea     ",
+      "         o1TYZTY",
+      "         P\u039bu\u0380\u0380u\u0380",
+      "         Nh\u03ce  \u03ce ",
+      "         \u0372u     ",
+      "          \u0374     ",
+      "          \u0378     ",
+      "        \u0370 u     ",
+      "        lT\u03d0     ",
+      "      \u0372\u03aa\u039fu      ",
+      "       \u0374\u039bu      ",
+      "        \u0371\u037e      ",
+      "        \u0379\u037e      ",
+      "        \u039fu   \u03a6  "
+    ],
+    [
+      "                ",
+      "                ",
+      "          \u0370     ",
+      "          mTYZ\u0393T",
+      "          \u039fu \u037fuu",
+      "          \u039b\u03ce  \u03ce ",
+      "          \u039b     ",
+      "          \u039b     ",
+      "         \u03aa\u039b     ",
+      "         \u03a7\u039b     ",
+      "       olT\u03d0     ",
+      "        huP     ",
+      "        hu\u03aa     ",
+      "        \u0371\u037e      ",
+      "        \u0379\u038f      ",
+      "        \u039bu    R "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "         oh\u0393hTTT",
+      "         P\u0370uuuuu",
+      "        \u0372\u03a6\u0370\u03d5\u03d5\u03d5\u03d5\u03d5",
+      "         \u03a3\u0370v\u0385h\u0385 ",
+      "         \u0372\u0370\u03d5\u03d5\u03d5\u03d5\u03d5",
+      "         P\u0370hh\u0385\u0385h",
+      "        \u0370\u03eb\u0370\u03d5\u03d5\u03d5\u03d5\u03d5",
+      "        lh\u03d0uuuuh",
+      "      \u0372R\u039buhOhhOh",
+      "       R\u039bu\u03a7     ",
+      "        \u039bu      ",
+      "        \u039bu\u03d4  N  ",
+      "        \u039buDL \u03a6  "
+    ],
+    [
+      "                ",
+      "                ",
+      "          \u0370     ",
+      "          hTT\u0393TT",
+      "          \u039bu\u03ecSuu",
+      "          \u039bu\u03ed \u03ee\u03ee",
+      "          \u0371  R\u03ef\u03ef",
+      "           \u03dbR   ",
+      "          \u0379    E",
+      "         \u03ebhu\u03f0   ",
+      "      \u0372olT1u  EE",
+      "       \u0374\u039buTuTThT",
+      "       \u0372\u039fuO\u03b4OOOO",
+      "       \u03aa\u039bu      ",
+      "        \u039buD  N  ",
+      "        \u039buG\u03a7\u03aaP  "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "         olhTh\u03f1T",
+      "          \u039bu  \u03f2\u03f3",
+      "          \u039fu\u03f4   ",
+      "          \u0371\u037e    ",
+      "           \u037e    ",
+      "        \u0397 \u0379\u037e    ",
+      "        \u0370\u03ebhu\u03f4   ",
+      "       \u03f5lhhu    ",
+      "       \u0372muuu    ",
+      "       \u03f5muuuT\u0393T\u0393",
+      "       \u03a6luuuuuuu",
+      "        luuuuuuu",
+      "        muuuuuuu"
+    ],
+    [
+      "                ",
+      "                ",
+      "         \u0394\u0394\u0394\u0394\u0394\u0394\u0394",
+      "         \u038bmuuuuu",
+      "         \u03d4\u039buOOOO",
+      "         8\u039bu    ",
+      "         Ghu    ",
+      "                ",
+      "         S\u039fu    ",
+      "          \u039fu    ",
+      "       olTmu    ",
+      "        \u039buR     ",
+      "       R\u039buRR    ",
+      "        \u039buSR    ",
+      "        \u039buRSS   ",
+      "        \u0371\u038fR     "
+    ],
+    [
+      "                ",
+      "                ",
+      "            RS R",
+      "         \u038e\u038d\u038e\u038d\u038d\u038e\u038c",
+      "         \u038a\u0389\u0394\u0389\u038a\u0392\u0391",
+      "          \u039buOOO\u03b4",
+      "         K\u039bu    ",
+      "          \u03e6u    ",
+      "         R\u039bu    ",
+      "       \u038b\u038b \u039fu\u0390hTT",
+      "       \u038bhTuuO\u03b4OO",
+      "        \u039buQQQQQQ",
+      "       R\u039buSR    ",
+      "        huR     ",
+      "        \u039buS     ",
+      "        \u0371\u037e      "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "           SSS S",
+      "                ",
+      "         \u0389\u0389\u0392\u038a\u0388\u038a\u038a",
+      "         \u03aa\u039buOO\u03b4O",
+      "         Phu    ",
+      "          \u039buTThT",
+      "       \u038c\u038c\u0389\u0389\u0388\u0389\u0388\u038a\u038a",
+      "       \u038c\u038c\u038c\u038c\u038d\u038d\u038e\u038d\u038d",
+      "       \u0388\u0394\u0388\u0388\u038a\u038a\u0388\u0392\u0389",
+      "        \u039buOWOOOO",
+      "       R\u039buR     ",
+      "        \u039fu      ",
+      "        \u0371       "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "            RR  ",
+      "            SS  ",
+      "         \u038a\u0389\u0394\u0388\u0389\u0388\u0388",
+      "        \u0398\u0398\u039buuuuu",
+      "         \u0389\u0392\u038a\u0388\u0388\u0394h",
+      "        S    R  ",
+      "        S       ",
+      "          R   R ",
+      "       \u038a\u0388\u0389\u0394\u0388\u0388\u038a\u0388\u038a",
+      "       ShuOh\u03b4OO\u03b4",
+      "        huR     ",
+      "        \u039bu      "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        \u03a6\u0388\u0389\u0394\u038a\u0388\u038a\u0388",
+      "           R  \u0374\u0374",
+      "                ",
+      "                ",
+      "                ",
+      "       \u0397\u0397\u0372S   \u0397\u0397",
+      "       \u0388\u0389\u038a\u0392\u0394\u0394\u0394\u0394\u0388",
+      "        \u039fuOhOOhO",
+      "        \u039fu      "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "           R    ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       \u0397 S \u0397 \u0397  ",
+      "       \u0394\u0389\u038a\u0389\u0388\u0394\u0388\u0389\u0389",
+      "        \u039fu\u03b4\u03b4O\u03b4OO"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          R     ",
+      "       \u0389\u0391\u0388\u0391\u0394\u0388\u038a\u0389\u0389"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

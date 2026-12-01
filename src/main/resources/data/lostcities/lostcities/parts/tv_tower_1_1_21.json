@@ -1,0 +1,238 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u5c0f",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u9009",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0421",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:iron_bars[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03d3",
+        "block": "refurbished_furniture:spruce_table[east=false,north=false,south=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u0476",
+        "block": "minecraft:spruce_planks"
+      },
+      {
+        "char": "\u0479",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u04df",
+        "block": "minecraft:iron_bars[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u5f8c",
+        "block": "minecraft:stone_pressure_plate[powered=false]"
+      },
+      {
+        "char": "\u671b",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u4ee3",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u5b57",
+        "block": "minecraft:iron_door[facing=west,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u7b97",
+        "block": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u89e3",
+        "block": "minecraft:stone_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u4f5c",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0443",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u60c5",
+        "block": "refurbished_furniture:spruce_table[east=true,north=false,south=false,west=false]"
+      },
+      {
+        "char": "\u04fd",
+        "block": "refurbished_furniture:spruce_table[east=true,north=false,south=false,west=true]"
+      },
+      {
+        "char": "\u5e94",
+        "block": "refurbished_furniture:spruce_table[east=false,north=false,south=false,west=true]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "         acedbae",
+      "       eeacdbdca",
+      "      cedeeebeca",
+      "     bbebadaaeba",
+      "    aacabeaaeeac",
+      "  g badebcccdaac",
+      "aaaaaccebcbdacae",
+      "bdeceeabaadabcce",
+      "cbaeccdcccedcdee",
+      "ddcbebeebccdbbdd",
+      "eadadadbcceaeade",
+      "cdbacbaadddbbbab",
+      "abadadbcedaa\u5c0f\u9009\u0421d",
+      "baebaaedbbbe G a",
+      "ebdbbbbacbce Y b",
+      "babcaaceedee   c"
+    ],
+    [
+      "         eccb \u03d3 ",
+      "       ffad     ",
+      "                ",
+      "                ",
+      "    f       \u0476\u0476  ",
+      "  a f       \u0476\u0476  ",
+      "   cd           ",
+      "\u0479\u0479\u04dfca           ",
+      "  aa            ",
+      "  ba            ",
+      " db             ",
+      " da\u03d3    \u03d3     \u03d3a",
+      "\u5f8c\u671b\u5f8c        d dbe",
+      "\u5f8c\u4ee3\u5f8c        c z a",
+      " ca        d Y a",
+      " ad        c   c"
+    ],
+    [
+      "         caed \u03d3 ",
+      "        fac     ",
+      "      f         ",
+      "     f          ",
+      "            \u0476\u0476  ",
+      "  a f       \u0476\u0476  ",
+      "   cd           ",
+      "   bc           ",
+      "  da            ",
+      "  dd            ",
+      " cc             ",
+      " ec\u03d3    \u03d3     \u03d3d",
+      " \u5b57         a aac",
+      " \u7b97         e z b",
+      " cc        c Y d",
+      " dc        c   d"
+    ],
+    [
+      "         cadb \u03d3 ",
+      "       f da     ",
+      "      f         ",
+      "     f          ",
+      "    f           ",
+      "  g f           ",
+      "   ec           ",
+      "   ce           ",
+      "  ec            ",
+      "  ce            ",
+      " da             ",
+      " dc\u03d3    \u03d3     \u03d3d",
+      " \u89e3\u4f5c        c\u0443aad",
+      " \u89e3\u4f5c        b z c",
+      " ce        d Y b",
+      " ad        c   d"
+    ],
+    [
+      "         bdee \u03d3 ",
+      "       ffee     ",
+      "      f         ",
+      "     f          ",
+      "    f           ",
+      "  a             ",
+      "   ec           ",
+      "   da           ",
+      "  db            ",
+      "  ed            ",
+      " dd             ",
+      " ac\u03d3    \u03d3     \u03d3d",
+      " db        adceb",
+      " dd        b z e",
+      " aa        c Y c",
+      " ec        c   a"
+    ],
+    [
+      "         addb \u03d3 ",
+      "       adda     ",
+      "     Tdca       ",
+      "     ee         ",
+      "    ba          ",
+      "  a ee          ",
+      "   aa           ",
+      "   ee           ",
+      "  db            ",
+      "  cb            ",
+      " db             ",
+      " cb\u60c5\u04fd\u04fd\u04fd\u04fd\u04fd\u04fd\u04fd\u04fd\u04fd\u04fd\u5e94c",
+      " ad        adcaa",
+      " bc        e   c",
+      " ab        e   d",
+      " ce        b   a"
+    ]
+  ]
+}

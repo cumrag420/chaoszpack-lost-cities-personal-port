@@ -1,0 +1,324 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "\u0389",
+        "block": "minecraft:cobweb"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "\u037f",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:smooth_stone"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u03ea",
+        "block": "minecraft:iron_bars[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03ce",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0375",
+        "block": "minecraft:gray_concrete_powder"
+      },
+      {
+        "char": "\u037a",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:spruce_planks"
+      },
+      {
+        "char": "\u03ae",
+        "block": "minecraft:spawner",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 349,
+          "x": 54,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 136,
+          "SpawnRange": "4s",
+          "Delay": "181s"
+        }
+      },
+      {
+        "char": "\u03ba",
+        "block": "minecraft:mossy_cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u0385",
+        "block": "minecraft:vine[east=true,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u037d",
+        "block": "minecraft:petrified_oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u03a3",
+        "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=left]"
+      },
+      {
+        "char": "\u0374",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u03d3",
+        "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+      },
+      {
+        "char": "\u0390",
+        "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u043a",
+        "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=default]"
+      },
+      {
+        "char": "\u0406",
+        "block": "refurbished_furniture:spruce_drawer[facing=south,left=false,open=false,right=false]",
+        "tag": {
+          "z": 339,
+          "x": 57,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:drawer",
+          "y": 137,
+          "Items": []
+        }
+      },
+      {
+        "char": "r",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u03a1",
+        "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=right]"
+      },
+      {
+        "char": "\u0400",
+        "block": "refurbished_furniture:spruce_drawer[facing=north,left=false,open=false,right=false]",
+        "tag": {
+          "z": 341,
+          "x": 57,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:drawer",
+          "y": 137,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03e6",
+        "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:oak_door[facing=north,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u039e",
+        "block": "minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "     a   aaadcfh",
+      "     a   aaaddcd",
+      "     a   aaidfmd",
+      "    \u0389a   aaidced",
+      " \u0389   a   aaidcfd",
+      "     a   aaidmgd",
+      "    \u0389a   aaidmbd",
+      "aaaaaa   aaadfbd",
+      "         aaadmbd",
+      "         aaadgfd",
+      "         aaidgcd",
+      "aaaaaaaaaaaadfmd",
+      "dddadddddddddbfd",
+      "dddddddddddddbbd",
+      "dddddddddddddgcd",
+      "dddddddddddddefd"
+    ],
+    [
+      "\u037f\u037fjjjjjjjfdbfo \u03ea",
+      "jjjjjjjjj\u037fcbeh h",
+      "jjj\u037fjjjjjebdbosh",
+      "jjj\u037fjjjjjbeceo a",
+      "jjjjjjjjj\u037fgfeo i",
+      "\u037f\u037fjjjjjjjfeees a",
+      "jjjjjjjjjfcebs a",
+      "jjjjjjjjjegdg  a",
+      "jjjjjjjjj\u037fggfs a",
+      "jjjjjjj\u037ftcebgo a",
+      "jjjjjjjttegego a",
+      "ccffcbbdedgbfosa",
+      "bfcggeceecgbbo a",
+      "ebgfcgbegcbbe  a",
+      "febfdgfebedbd  a",
+      "dcggbbeedffgb  a"
+    ],
+    [
+      "gggebfgedgccbo  ",
+      "gbcecbggcegebo \u03ea",
+      "gbbfgfbbfdeebo \u03ce",
+      "beeegdggfcgdeo a",
+      "bbeegecccfggfo a",
+      "fecedgeecgbeg  a",
+      "fbccbgeggdgef  a",
+      "eegceggfggcee  a",
+      "gfgceeecgeggco a",
+      "gfcggebcgeeebo a",
+      "gbfbfbfggbbgfo a",
+      "bbcgecgcefebbo a",
+      "bebgcbbgbecbbo a",
+      "fgdefgddbbecf  a",
+      "bfgfdbfcffffg  a",
+      "gfecdbgfbcebb  a"
+    ],
+    [
+      "bececbgggcbcfo h",
+      "dgbgegffgcgceo h",
+      "bgdgefddcbfcfo h",
+      "gcfcecffffgggo a",
+      "gccfccdeedbfeo a",
+      "cffeeccfcgeee  a",
+      "bcegdfdgdeccg  a",
+      "bbfcgeeecbbge  a",
+      "cggcededcbbcfo a",
+      "cddebbbdebgcbo a",
+      "gcdbdcfgcfdcfo a",
+      "gegedbbgffeeco a",
+      "gcbcedbbeefgbo a",
+      "edgeecggdcgfg  a",
+      "effbbgbgefbcg  a",
+      "cbgcfeccfbbcg  a"
+    ],
+    [
+      "d\u0375fec\u0375\u0375bfbffeo h",
+      "cgffffeb\u0375ebeeo h",
+      "b\u0375bgbbccdc\u0375ego a",
+      "fmcmg\u037afgeefeeo a",
+      "b\u0375fcebcbgbccco a",
+      "gcgmmbcbegmgg  a",
+      "\u0375bgeceb\u0375d\u0375\u0375bb  a",
+      "cemcegmbfgecg  a",
+      "eb\u0375beezfefbffo a",
+      "cfbcecebgccego a",
+      "bfgefbgf\u0375efego a",
+      "bcdgegccgebceo a",
+      "ffcgbcbeccfceo a",
+      "meefgfmgf\u03aegfg  a",
+      "bfcgccbfbdbbd  a",
+      "cemcfgbebeeec  a"
+    ],
+    [
+      "\u03ba\u0385uk \u037az\u037a\u037a  \u037dio v",
+      "un\u03a3u    z  \u0374ho v",
+      "unuu z\u03d3 \u037a  \u037dho v",
+      "\u0390u\u043au z\u0406 \u037a  \u0374io v",
+      "nnur        ho v",
+      "u\u03a1\u03a3usz\u0400 z srh  v",
+      "uu u z\u03e6 z   i  v",
+      "u\u03a1\u03a3u  s \u037ai  h  v",
+      "uu u \u037azz\u037a   ho v",
+      " uu      h  io v",
+      "u uu   i  h a  v",
+      " u\u0374\u0374        io v",
+      "\u0415haihihhhaaaio v",
+      " i \u039e\u039e\u039epp ubc   v",
+      "         fiib  v",
+      "  s      bhhb  v"
+    ]
+  ]
+}

@@ -1,0 +1,51 @@
+
+#General settings
+[profiles]
+	#Block to put underneath a bed so that it qualifies as a teleporter bed
+	specialBedBlock = "minecraft:diamond_block"
+	selectedProfile = "aaaaaaaaz15Flat"
+	selectedCustomJson = ""
+	#The size of the todo queues for the lost city generator
+	#Range: 1 ~ 100000
+	todoQueueSize = 20
+	#If this is true then saplings will grow into trees during generation. This is more expensive
+	forceSaplingGrowth = true
+	#List of structures to avoid when generating cities (prevents wilderness camps and horror sites from intersecting skyscrapers/highways)
+	avoidStructures = [
+		"minecraft:mansion",
+		"minecraft:jungle_pyramid",
+		"minecraft:desert_pyramid",
+		"minecraft:igloo",
+		"minecraft:swamp_huts",
+		"minecraft:pillager_outpost",
+		"horror_element_mod:crucifiedsect",
+		"horror_element_mod:deathcamp",
+		"horror_element_mod:devastatedfarm",
+		"horror_element_mod:entitytower",
+		"horror_element_mod:forestbody",
+		"horror_element_mod:fortified_church",
+		"horror_element_mod:graveyard",
+		"horror_element_mod:herobrine_sanctum",
+		"horror_element_mod:laboratory",
+		"horror_element_mod:labyrinth",
+		"horror_element_mod:laststandhouse",
+		"horror_element_mod:militaryritual",
+		"horror_element_mod:psycho_house",
+		"horror_element_mod:villagertree",
+		"horror_element_mod:voodoo_sanctum",
+		"survival_instinct:survivor_camp",
+		"survival_instinct:military_camp",
+		"survival_instinct:the_farm",
+		"survival_instinct:facility",
+		"survival_instinct:old_road",
+		"survival_instinct:survivor_house",
+		"chaoszpack_structures:watch_tower_1"
+	]
+	#If true then also avoid generating the structures mentioned in 'avoidStructures' in chunks adjacent to the chunk with the structure
+	avoidStructuresAdjacent = true
+	#If true then also avoid generating cities in chunks adjacent to the chunks with villages
+	avoidVillagesAdjacent = false
+	#If true then avoid generating cities in chunks with villages
+	avoidVillages = true
+	#If true then avoid flattening the terrain around the city in case there was a structure that was avoided
+	avoidFlattening = true

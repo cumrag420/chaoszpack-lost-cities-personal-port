@@ -1,0 +1,560 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "\u0495",
+        "block": "minecraft:chest[facing=south,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 942,
+          "x": -502,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 112,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0476",
+        "block": "minecraft:chest[facing=south,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 940,
+          "x": -437,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 115,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5987",
+        "block": "minecraft:lever[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "\u0496",
+        "block": "minecraft:observer[facing=west,powered=false]"
+      },
+      {
+        "char": "\u6905",
+        "block": "minecraft:sticky_piston[extended=true,facing=south]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u9e64",
+        "block": "minecraft:piston_head[facing=south,short=false,type=sticky]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u5d14",
+        "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=right,open=true,powered=false]"
+      },
+      {
+        "char": "\u644a",
+        "block": "minecraft:dispenser[facing=south,triggered=false]",
+        "tag": {
+          "z": 939,
+          "x": -457,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:dispenser",
+          "y": 111,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u96d5",
+        "block": "minecraft:repeater[delay=1,facing=south,locked=false,powered=false]"
+      },
+      {
+        "char": "\u9a70",
+        "block": "minecraft:hopper[enabled=true,facing=down]",
+        "tag": {
+          "z": 940,
+          "x": -449,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 111,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u7184",
+        "block": "minecraft:dispenser[facing=east,triggered=false]",
+        "tag": {
+          "z": 939,
+          "x": -459,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:dispenser",
+          "y": 112,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u7a83",
+        "block": "minecraft:dropper[facing=east,triggered=false]",
+        "tag": {
+          "z": 942,
+          "x": -459,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:dropper",
+          "y": 111,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u745f",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]"
+      },
+      {
+        "char": "\u9a7c",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]"
+      },
+      {
+        "char": "\u4e7e",
+        "block": "minecraft:barrel[facing=west,open=false]",
+        "tag": {
+          "z": 978,
+          "x": -462,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:barrel",
+          "y": 113,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u83f8",
+        "block": "minecraft:repeater[delay=1,facing=south,locked=false,powered=true]"
+      },
+      {
+        "char": "\u04ef",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u5452",
+        "block": "minecraft:lever[face=wall,facing=south,powered=true]"
+      },
+      {
+        "char": "\u7ff0",
+        "block": "minecraft:redstone_lamp[lit=true]"
+      },
+      {
+        "char": "\u71c3",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u7409",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=true,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u6602",
+        "block": "minecraft:hopper[enabled=true,facing=north]",
+        "tag": {
+          "z": 988,
+          "x": -472,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 129,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5c3f",
+        "block": "minecraft:repeater[delay=1,facing=east,locked=false,powered=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u7f5a",
+        "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u4ec7",
+        "block": "minecraft:smoker[facing=south,lit=false]",
+        "tag": {
+          "z": 945,
+          "x": -385,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:smoker",
+          "y": 112,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u5507",
+        "block": "minecraft:birch_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u6050",
+        "block": "minecraft:light_gray_bed[facing=north,occupied=false,part=head]",
+        "tag": {
+          "z": 933,
+          "x": -445,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 116
+        }
+      },
+      {
+        "char": "\u70e7",
+        "block": "minecraft:ladder[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u641e",
+        "block": "minecraft:light_gray_bed[facing=north,occupied=false,part=foot]",
+        "tag": {
+          "z": 947,
+          "x": -437,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 116
+        }
+      },
+      {
+        "char": "\u9065",
+        "block": "minecraft:cartography_table"
+      },
+      {
+        "char": "\u6f6d",
+        "block": "minecraft:lectern[facing=south,has_book=false,powered=false]",
+        "tag": {
+          "z": 960,
+          "x": -458,
+          "ForgeCaps": {},
+          "id": "minecraft:lectern",
+          "y": 107
+        }
+      },
+      {
+        "char": "\u675c",
+        "block": "minecraft:birch_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u8c37",
+        "block": "minecraft:birch_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5188",
+        "block": "minecraft:birch_stairs[facing=east,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u532a",
+        "block": "minecraft:lectern[facing=east,has_book=false,powered=false]",
+        "tag": {
+          "z": 968,
+          "x": -439,
+          "ForgeCaps": {},
+          "id": "minecraft:lectern",
+          "y": 115
+        }
+      },
+      {
+        "char": "\u888d",
+        "block": "minecraft:birch_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6f58",
+        "block": "minecraft:birch_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u8fce",
+        "block": "minecraft:birch_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u6c7d",
+        "block": "minecraft:chest[facing=east,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 964,
+          "x": -421,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 112,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u51b2",
+        "block": "minecraft:birch_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u6d82",
+        "block": "minecraft:birch_stairs[facing=east,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u4e88",
+        "block": "minecraft:chest[facing=east,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 962,
+          "x": -466,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 111,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u70bc",
+        "block": "minecraft:birch_stairs[facing=north,half=bottom,shape=inner_right,waterlogged=false]"
+      },
+      {
+        "char": "\u6d8c",
+        "block": "minecraft:birch_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u906e",
+        "block": "minecraft:birch_fence[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u6bbf",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u6655",
+        "block": "minecraft:glass_pane[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "R",
+        "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+      },
+      {
+        "char": "\u4e95",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=east,powered=false]",
+        "tag": {
+          "z": 958,
+          "x": -325,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-89335315832715L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u6cb9",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=south,powered=false]",
+        "tag": {
+          "z": 966,
+          "x": -410,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-112699937890187L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u7236",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 953,
+          "x": -457,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-125619199569803L",
+          "Connections": [
+            "L"
+          ]
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "             cdd",
+      "      becaedcb\u0495\u0476",
+      "ebdcabb\u0495\u0476\u0495\u0476\u0495\u0476   ",
+      "\u5987\u0496\u6905fff          ",
+      "  \u9e64 ff          ",
+      "f ff fg         ",
+      " f fffffffffffff",
+      "                ",
+      "                ",
+      "\u5d14fffffffffffffff",
+      "    gfg \u644a\u96d5     \u9a70",
+      "     f\u7184\u644a\u7a83      \u9a70",
+      "     f\u7a83 \u96d5       "
+    ],
+    [
+      "                ",
+      "                ",
+      "            aaee",
+      "     cbbdcadcg  ",
+      "ceceeee         ",
+      " fdcece         ",
+      " fb\u745f\u9a7c\u4e7ed         ",
+      "  b f\u83f8b         ",
+      "f ff fg         ",
+      "\u04eff\u04efff\u5452\u7ff0gfgggfggg",
+      " \u04ef \u04ef\u71c3\u7409\u04ef\u04ef\u04ef\u04ef\u04ef\u04ef\u04ef\u04ef\u04ef\u04ef",
+      "PPPPPPPPPPPPPPPP",
+      "gffffffffffffggg",
+      "    gfg \u96d5      \u6602",
+      "     f\u5c3f\u7a83        ",
+      "     f          "
+    ],
+    [
+      "                ",
+      "           aabac",
+      "    aeddabecbbaa",
+      "bcacebcddbeadcbc",
+      "aabbcaedcdbaaeec",
+      "badeceddebddedea",
+      "caabcdeccbdaecdc",
+      "aaebaeeadbdeabcd",
+      "cebbcbcccedeccdd",
+      "bcceaaedcdaaadcc",
+      "cbcadcabcabdceab",
+      "eabdbedcdeeecead",
+      "adcceecaecbdabdb",
+      "ebaecdedcdeabeed",
+      "bbcbacaeabceecdd",
+      "cabcecbeaebdedde"
+    ],
+    [
+      "          accace",
+      "   ceebcdbbbz   ",
+      "bbae\u7f5af    fbz   ",
+      "\u0476\u4ec7\u4ec7\u7f5a f    f     ",
+      "   \u7f5a ffffff     ",
+      "                ",
+      "                ",
+      "\u7f5a\u7f5a\u5507  fffffffffff",
+      "     f\u6050\u70e7\u6050kkf\u6050\u70e7\u6050g",
+      "     f\u641e \u641e\u9065\u6f6df\u641e \u641e ",
+      "     f\u675c \u675c  f\u675c \u675c ",
+      "  \u8c37\u8c37\u5188f\u532a    f    ",
+      "  \u888d\u6f58\u8fcefk    f\u6c7d   ",
+      "\u8c37 \u51b2\u51b2\u6d82fk    f\u4e88   ",
+      "\u6f58 \u8c37\u8c37\u70bcf\u6c7d    fk   ",
+      "\u51b2 \u6d8c\u906e\u8fcef\u4e88    f\u532a   "
+    ],
+    [
+      "          adeaae",
+      "   dbdecaeez    ",
+      "dbab f    ez    ",
+      "     f    f     ",
+      "     ffffff     ",
+      "                ",
+      "                ",
+      "\u6bbf\u6bbf\u6655  fffffffffff",
+      "     f\u6050\u70e7\u6050 kf\u6050\u70e7\u6050 ",
+      "     f\u641e \u641e  f\u641e \u641e ",
+      "     f\u675c \u675c  f\u675c \u675c ",
+      "     f     f    ",
+      "  RR fk    f    ",
+      "     fk    f    ",
+      "R    f     fk   ",
+      "  RR f     f    "
+    ],
+    [
+      "  abcbbcaaffffgg",
+      "bde gffffez     ",
+      "\u4ec7\u4ec7\u4ec7\u4ec7 f   ez     ",
+      "     f    f     ",
+      "     fffffg     ",
+      "     fg  \u4e95      ",
+      "\u6cb9 \u6cb9 \u6cb9fg         ",
+      "ffffffffffffffff",
+      "ffffff\u6050\u70e7\u6050 kf\u6050\u70e7\u6050 ",
+      "fffgff\u641e \u641e  f\u641e \u641e ",
+      "ffffff\u675c \u675c  f\u675c \u675c ",
+      "ffffff     f    ",
+      "ffffffk    f  \u7236 ",
+      "ffffffk    f    ",
+      "ffffff     fk   ",
+      "ffffff     f   \u7236"
+    ]
+  ]
+}

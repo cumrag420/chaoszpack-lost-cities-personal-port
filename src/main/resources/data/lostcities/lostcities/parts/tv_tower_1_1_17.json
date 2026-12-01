@@ -1,0 +1,210 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u0420",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u0423",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0421",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5982",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u4e86",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:iron_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0443",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "         bbecada",
+      "       aabdbabda",
+      "      caebaeacaa",
+      "     cbcedbdeaee",
+      "    addecbeaebae",
+      "  a dcdedecaebcc",
+      "aggeebbedbdedebd",
+      "acedeebcacacbbaa",
+      "bcbbcbadbebdaede",
+      "edaeaaedecbbcecb",
+      "acdaecbaceebcace",
+      "bceceadbbacaacdb",
+      "dbaccebcaabe\u0420z a",
+      "debeddacecbc z d",
+      "addcddcedadb Y b",
+      "ebdeccdbaddc   e"
+    ],
+    [
+      "         e      ",
+      "         d      ",
+      "       ff       ",
+      "                ",
+      "     f          ",
+      "  a  f          ",
+      "   bb     x     ",
+      "eeebaacbedbd   d",
+      "  b  x  x       ",
+      "  a             ",
+      "  e             ",
+      "           d a a",
+      "           a z\u0423c",
+      "  b        a z\u0421e",
+      "cbe        c Y e",
+      "  a        b   d"
+    ],
+    [
+      "         a      ",
+      "       \u5982sd      ",
+      "      \u4e86ff       ",
+      "     m          ",
+      "    mf          ",
+      "  a mf          ",
+      "   dc     k     ",
+      "dbabadcbeccb   d",
+      "  e  k  k       ",
+      "  c             ",
+      "  a             ",
+      "           d d c",
+      "           a z e",
+      "  c        c z\u0423b",
+      "bbb        a Y\u0421d",
+      "  e        a   e"
+    ],
+    [
+      "         b      ",
+      "       ppe      ",
+      "      qff       ",
+      "     p          ",
+      "    qf          ",
+      "  a qf          ",
+      "   ae     k     ",
+      "addaacbbabed   a",
+      "  e  k  k       ",
+      "  c             ",
+      "  d             ",
+      "           c a c",
+      "           b z d",
+      "  b        a z b",
+      "bce        c\u0443z\u0423c",
+      "  c        daeda"
+    ],
+    [
+      "         c      ",
+      "         e      ",
+      "       ff       ",
+      "      f         ",
+      "     f          ",
+      "  a  f          ",
+      "   ad           ",
+      "bcccaeddcbebIIIa",
+      "  d             ",
+      "  a             ",
+      "  a             ",
+      "  I        cbace",
+      "  I        a z e",
+      "  a        e\u0443z b",
+      "dbc        c\u0420Y b",
+      "  d        e   e"
+    ],
+    [
+      "         b      ",
+      "       aa       ",
+      "      eba       ",
+      "     eb         ",
+      "    bc          ",
+      "  a be          ",
+      "   b            ",
+      "cdcccccabeaceeac",
+      "  c             ",
+      "  b             ",
+      "  c             ",
+      "  a        ddbae",
+      "  d        b\u0443z e",
+      "  d        a\u0420z c",
+      "caa        c Y d",
+      "  d        c   b"
+    ]
+  ]
+}

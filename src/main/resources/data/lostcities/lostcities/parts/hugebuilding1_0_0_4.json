@@ -1,0 +1,251 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:dark_oak_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "\u0386",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:glass_pane[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:glass_pane[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03b2",
+        "block": "minecraft:light_blue_carpet"
+      },
+      {
+        "char": "L",
+        "block": "minecraft:blue_carpet"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "X",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "\u03c9",
+        "block": "minecraft:oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u046f",
+        "block": "minecraft:player_head[rotation=10]",
+        "tag": {
+          "z": 587,
+          "x": 141,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 160
+        }
+      },
+      {
+        "char": "\u0426",
+        "block": "minecraft:player_head[rotation=7]",
+        "tag": {
+          "z": 587,
+          "x": 144,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 160
+        }
+      },
+      {
+        "char": "\u0401",
+        "block": "minecraft:player_head[rotation=4]",
+        "tag": {
+          "z": 590,
+          "x": 141,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 160
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        j       ",
+      "       icrj     ",
+      "        sdahaheh",
+      "         a      ",
+      "         g  q   ",
+      "        ia  q   ",
+      "         g  q   ",
+      "        ik      "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        j       ",
+      "       iprj     ",
+      "        seahdheh",
+      "         d  \u0386 \u0386 ",
+      "         g      ",
+      "        ik\u03a3     ",
+      "         g      ",
+      "        id\u03a3  K  "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        j       ",
+      "       icrj     ",
+      "        skaDeDkD",
+      "         dbcccbc",
+      "         Bbcbbcb",
+      "        ikbbbbbb",
+      "         Bbbbbbb",
+      "        iabbbbbb"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        j       ",
+      "       iprj     ",
+      "        saahkDeD",
+      "         k\u03b2L\u03b2III",
+      "         g X L L",
+      "        id \u03b2\u03b2I\u03b2L",
+      "         gX XI\u03b2\u03c9",
+      "        id\u03b2\u03b2 I L"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        pr      ",
+      "        seahaheh",
+      "         e   \u046f\u0426\u0426",
+      "         g      ",
+      "        ie      ",
+      "         g   \u0401  ",
+      "        ie      "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "        cr      ",
+      "        sdehdhd ",
+      "         k      ",
+      "         g      ",
+      "        id      ",
+      "         g      ",
+      "        ie      "
+    ]
+  ]
+}

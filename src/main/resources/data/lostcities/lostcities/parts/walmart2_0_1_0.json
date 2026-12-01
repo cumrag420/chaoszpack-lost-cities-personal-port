@@ -1,0 +1,284 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u5f00",
+        "block": "minecraft:spawner",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 387,
+          "x": 24,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 132,
+          "SpawnRange": "4s",
+          "Delay": "584s"
+        }
+      },
+      {
+        "char": "r",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "\u04ab",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u5947",
+        "block": "minecraft:andesite_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u4e0e",
+        "block": "minecraft:oak_log[axis=y]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u4e5d",
+        "block": "minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u8bc6",
+        "block": "minecraft:oak_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u4e14",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u7231",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0405",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 471,
+          "x": 31,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 138,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Birch logs\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u51c6",
+        "block": "minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u5f15",
+        "block": "minecraft:oak_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u628a",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u8baf",
+        "block": "minecraft:cobblestone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "\u800c",
+        "block": "minecraft:cobblestone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u7ebf",
+        "block": "minecraft:cobblestone_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u89c6",
+        "block": "minecraft:cobblestone_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "abakdkcdadckbbbd",
+      "ccacaa\u5f00bkakakaak",
+      "kbccbdbcacddcakc",
+      "dkkakdcc\u5f00kckaaak",
+      "dckbbcabcdakkadk",
+      "kaarbabaaccdrdaa",
+      "akdbkdaadcdbaack",
+      "rdbbdkkdackcdbdb",
+      "adbkdcab\u5f00ccrkkcb",
+      "krbkabcaddacbkkb",
+      "rdkcba\u5f00dkbkdccbk",
+      "rckcabkrckdbdkbb",
+      "rcbkaddcdcdbraac",
+      "rkdkdkkbbbdkkccr",
+      "bdkbdbcdccarbcad",
+      "bbbacdkkbdbabccd"
+    ],
+    [
+      "    \u04ab   \u04abj      ",
+      "    \u04ab \u5947 \u04ab       ",
+      "    \u04ab   \u04ab       ",
+      "    \u4e0e\u04ab\u04ab\u04ab\u4e0e       ",
+      "    ii          ",
+      "   q            ",
+      "                ",
+      "q   m           ",
+      "   l\u4e0e\u04ab\u04ab\u04ab\u4e0e  q    ",
+      " q  \u04ab   \u04ab       ",
+      "q   \u04ab \u5947 \u04ab       ",
+      "q   \u04ab  q\u04ab       ",
+      "    \u4e5d   \u8bc6   q   ",
+      "q  l\u04ab   \u04ab      q",
+      "   l\u04ab   \u04ab  q    ",
+      "   l\u04ab   \u04abj      "
+    ],
+    [
+      "    \u04ab   \u04abj      ",
+      "    \u4e14   \u4e14       ",
+      "    \u04ab   \u04ab       ",
+      "    \u4e0e\u04ab\u7231\u04ab\u4e0e       ",
+      "    ii          ",
+      "                ",
+      "                ",
+      "    m           ",
+      "   l\u4e0e\u04ab\u7231\u04ab\u4e0e       ",
+      "    \u04ab   \u04ab       ",
+      "    \u4e14   \u4e14       ",
+      "    \u04ab   \u04ab\u0405      ",
+      "    \u51c6   \u5f15       ",
+      "   l\u04ab   \u04ab       ",
+      "   l\u4e14   \u4e14       ",
+      "   l\u04ab   \u04abj      "
+    ],
+    [
+      "    \u04ab   \u04abj      ",
+      "    \u04ab   \u04ab       ",
+      "    \u04ab   \u04ab       ",
+      "    \u4e0e\u04ab\u04ab\u04ab\u4e0e       ",
+      "    ii          ",
+      "                ",
+      "                ",
+      "    m           ",
+      "   \u628a\u4e0e\u04ab\u04ab\u04ab\u4e0e       ",
+      "    \u04ab   \u04ab       ",
+      "    \u04ab   \u04ab       ",
+      "    \u04ab   \u04ab       ",
+      "    \u04ab   \u04ab       ",
+      "   l\u04ab   \u04ab       ",
+      "   l\u04ab   \u04ab       ",
+      "   l\u04ab   \u04abj      "
+    ],
+    [
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH\u04ab\u04ab\u04abH\u800c      ",
+      "   \u8baf\u7ebf   \u89c6\u800c      ",
+      "                ",
+      "                ",
+      "   \u8baf\u7ebf   \u89c6\u800c      ",
+      "   \u8bafH\u04ab\u04ab\u04abH\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      ",
+      "   \u8bafH   H\u800c      "
+    ],
+    [
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH\u04abH\u800c       ",
+      "    \u8baf\u7ebf \u89c6\u800c       ",
+      "                ",
+      "                ",
+      "    \u8baf\u7ebf \u89c6\u800c       ",
+      "    \u8bafH\u04abH\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       ",
+      "    \u8bafH H\u800c       "
+    ]
+  ]
+}

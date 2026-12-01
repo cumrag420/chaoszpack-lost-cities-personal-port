@@ -1,0 +1,458 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "\u0466",
+        "block": "minecraft:spawner",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 345,
+          "x": 126,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 132,
+          "SpawnRange": "4s",
+          "Delay": "601s"
+        }
+      },
+      {
+        "char": "\u03a5",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:oak_planks"
+      },
+      {
+        "char": "\u03da",
+        "block": "minecraft:oak_fence[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03c6",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03c4",
+        "block": "minecraft:dandelion"
+      },
+      {
+        "char": "\u03d0",
+        "block": "minecraft:poppy"
+      },
+      {
+        "char": "\u0374",
+        "block": "minecraft:brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03ee",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u044b",
+        "block": "minecraft:green_carpet"
+      },
+      {
+        "char": "\u03d3",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:oak_log[axis=z]"
+      },
+      {
+        "char": "\u03e8",
+        "block": "minecraft:oak_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03a6",
+        "block": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03d1",
+        "block": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03ce",
+        "block": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0448",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0375",
+        "block": "minecraft:crafting_table"
+      },
+      {
+        "char": "\u0429",
+        "block": "minecraft:zombie_head[rotation=9]",
+        "tag": {
+          "z": 330,
+          "x": 131,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 134
+        }
+      },
+      {
+        "char": "\u03db",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u040a",
+        "block": "minecraft:oak_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0370",
+        "block": "minecraft:oak_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 332,
+          "x": 144,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 143,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"North Side\"}",
+              "{\"text\":\"Watch\"}",
+              "{\"text\":\"<----\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u041a",
+        "block": "minecraft:oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0424",
+        "block": "minecraft:zombie_head[rotation=2]",
+        "tag": {
+          "z": 339,
+          "x": 133,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 134
+        }
+      },
+      {
+        "char": "\u03ed",
+        "block": "minecraft:oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0376",
+        "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:oak_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 329,
+          "x": 138,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 144,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"West Side\"}",
+              "{\"text\":\"Watch\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u0409",
+        "block": "minecraft:oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03e2",
+        "block": "minecraft:oak_fence[east=true,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0373",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u03b8",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u0371",
+        "block": "minecraft:oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03e1",
+        "block": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03f7",
+        "block": "minecraft:oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0454",
+        "block": "minecraft:dark_oak_fence[east=true,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0425",
+        "block": "minecraft:jungle_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:oak_log[axis=y]"
+      },
+      {
+        "char": "\u03d7",
+        "block": "minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0407",
+        "block": "minecraft:oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u03e3",
+        "block": "minecraft:glass_pane[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03cf",
+        "block": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03c1",
+        "block": "minecraft:oak_wall_sign[facing=east,waterlogged=false]",
+        "tag": {
+          "z": 333,
+          "x": 128,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"John:\"}",
+              "{\"text\":\"Keep eyes on\"}",
+              "{\"text\":\"city for the\"}",
+              "{\"text\":\"Horde\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u03c9",
+        "block": "minecraft:oak_log[axis=x]"
+      },
+      {
+        "char": "\u03c7",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bba accccccccccc",
+      "bba accccccccccc",
+      "bbcacccccccccccc",
+      "bbcccccccccccccc",
+      "bbbbbccccccccccc",
+      "bbbbbcccccccbbbb",
+      "bbbbbcccccccbbbb",
+      "bbbbbbbbbcccbbbb",
+      "b\u0466bbbbbbbbbbbbcb",
+      "bbbbbbbbbbbbbbcb",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      " \u03a5aeeeeeeeeeeeee",
+      "\u03da\u03a5keeeeeeeeeeeee",
+      "j\u03a5keeeeeeeeeeeee",
+      "j aaaaaaaaaaaeee",
+      "jf ffaaaaaaaaaaa",
+      "j fffaaaaaaa fff",
+      "\u03c6ff\u03c4 aaaaaaaf \u03d0f",
+      "j\u03d0f\u03c4 fff \u0374\u0374\u0374f\u03eeff",
+      "j\u044b f f f\u03d3   ff\u03caf",
+      "\u03e8\u03a6\u03a6\u03d1  \u03ce\u03a6\u0448   \u03ce\u03a6\u03ca\u03a6",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      " \u03a5a  a\u0375 \u0375\u0429\u03db     ",
+      " \u03a5k       \u03db \u040a\u0370  ",
+      "\u041a\u03a5k  a \u0375\u0424  ac\u03ed \u0376",
+      "j kaaa aaa aa\u03a3  ",
+      "\u03c6    j \u0409   \u03e2a\u0373\u03b8\u03b8",
+      "j    j     j \u0373\u0373\u0373",
+      "\u03c6    \u03e8\u0371\u0371\u0371\u03e1 \u03f7    ",
+      "j               ",
+      "j           \u03d3   ",
+      "\u03e8\u03d1 \u03ce\u03d1 \u03ee \u03ee   \u0454\u03d1 \u03ee",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      " \u03a5k  a          ",
+      " \u03a5k             ",
+      " \u03a5k  a     a\u0425   ",
+      "\u03d3 khha aaa aa   ",
+      "\u03d7  \u03a3\u03a3  \u0407 \u03a3  a\u0373\u03e3\u03e3",
+      "             \u0373hh",
+      "     \u03cf   \u03cf \u03cf  \u03a3\u03a3",
+      "\u03d3               ",
+      "\u03c6               ",
+      "\u03d7               ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      " \u03a5k  a     \u03d5    ",
+      " \u03a5k  a\u03c1    \u03d5    ",
+      " \u03a5k  a     a\u0425   ",
+      "  kaaa\u03c9aha\u03c9aa   ",
+      "      \u03a3 \u03a3 \u03a3 a\u03c7\u03e3\u03e3",
+      "             \u0373hh",
+      "     \u03cf   \u03cf \u03cf  \u03a3\u03a3",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  addddddddddddd",
+      " \u03a5kddddddddddddd",
+      "  kddddddddddddd",
+      "  aaaaaaaaaaaddd",
+      "  \u0374\u0374\u0374ddddddda\u0373\u0373\u0373",
+      "     ddddddd \u0373\u0373\u0373",
+      "     \u0376\u0376\u0376\u0376\u0376\u0376\u0376 \u0374\u0374\u0374",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

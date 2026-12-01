@@ -1,0 +1,41 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/notepad_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Notepad - Text Editor",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Edit text files with a menu bar, undo history, and recent files.",
+    {"heading": "Editing Features", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "Multi-line text editing with scrolling",
+      "**Undo / Redo** history",
+      "Status bar with save results",
+      "Modified-file indicator"
+    ]},
+    {"hr": true},
+    {"heading": "File Management", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "**New** - start a blank document",
+      "**Open** - load a text file by path",
+      "**Save / Save As** - write the file with a chosen name",
+      "**Recent Files** - reopen the last 10 documents",
+      "Save-on-exit prompt"
+    ]},
+    {"spacer": 6},
+    {"heading": "Menu Bar", "color": "#BC8CFF", "scale": 1.1},
+    "The {#BC8CFF}File{/} menu contains New, Open, Save, Save As, and Recent Files.",
+    "Toggle the menu bar when you want more room for text.",
+    {"spacer": 8},
+    {"section": {"title": "Keyboard Shortcuts", "content": [
+      {"bullet_list": [
+        "Ctrl+S - Save current file",
+        "Ctrl+Z - Undo",
+        "Ctrl+Y - Redo"
+      ]}
+    ]}}
+  ]
+}
+

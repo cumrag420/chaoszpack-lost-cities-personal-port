@@ -1,0 +1,309 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u03d3",
+        "block": "minecraft:quartz_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u67aa",
+        "block": "minecraft:light_gray_bed[facing=east,occupied=false,part=foot]",
+        "tag": {
+          "z": 957,
+          "x": -364,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 108
+        }
+      },
+      {
+        "char": "\u874e",
+        "block": "minecraft:light_gray_bed[facing=east,occupied=false,part=head]",
+        "tag": {
+          "z": 951,
+          "x": -369,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 107
+        }
+      },
+      {
+        "char": "\u04ef",
+        "block": "minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "\u51dd",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u9996",
+        "block": "minecraft:sticky_piston[extended=false,facing=north]"
+      },
+      {
+        "char": "\u6668",
+        "block": "minecraft:chest[facing=south,type=single,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 947,
+          "x": -390,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 108,
+          "Items": []
+        }
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "K",
+        "block": "minecraft:quartz_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u6108",
+        "block": "minecraft:birch_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 979,
+          "x": -456,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 116,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Officer's bunks\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"^\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"|\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u5f25",
+        "block": "minecraft:lever[face=wall,facing=west,powered=true]"
+      },
+      {
+        "char": "\u0496",
+        "block": "minecraft:observer[facing=west,powered=false]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:observer[facing=east,powered=false]"
+      },
+      {
+        "char": "\u7ed8",
+        "block": "minecraft:lever[face=wall,facing=east,powered=false]"
+      },
+      {
+        "char": "\u903c",
+        "block": "minecraft:fletching_table"
+      },
+      {
+        "char": "\u6c27",
+        "block": "minecraft:composter[level=0]"
+      },
+      {
+        "char": "\u5466",
+        "block": "minecraft:birch_pressure_plate[powered=false]"
+      },
+      {
+        "char": "\u53ea",
+        "block": "minecraft:iron_door[facing=west,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:gold_block"
+      },
+      {
+        "char": "\u7f5a",
+        "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u5507",
+        "block": "minecraft:birch_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u8180",
+        "block": "refurbished_furniture:black_kitchen_sink[facing=south]",
+        "tag": {
+          "z": 951,
+          "x": -390,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:kitchen_sink",
+          "y": 111,
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "bceaac          ",
+      "bcdedbedddea    ",
+      "bbcddbbddbadaddd",
+      "bcdecacceacbdbad",
+      "aceccabeddcadada",
+      "cbeaabaaacaaccce",
+      "cbdecbaadaacdccb",
+      "deaedbcaaddcdabe",
+      "cecacecabdbdeaad"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "eaddcc          ",
+      "  \u03d3\u67aa\u874ebaccaeb    ",
+      "   \u04ef\u04efv  \u03d3\u67aa\u874edaaba",
+      "         \u04ef\u04ef    \u67aa",
+      "\u51ddcecbdbedbdcdecd",
+      "         cfb    ",
+      "                ",
+      "         c\u9996d    ",
+      "\u51ddeadabcccaeaeedb"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "a               ",
+      "dcdedba         ",
+      "\u6668\u6668 \u67aa\u874egbdceedc   ",
+      "   \u04ef\u04efv\u6668\u6668 \u67aa\u874egaaba",
+      "     v   \u04ef\u04efvK \u6668 ",
+      "                ",
+      "\u51dd\u51ddffffffffffffff",
+      "        \u6108dfb    ",
+      "                ",
+      "        \u5f25\u0496\u9996O\u7ed8   ",
+      "\u51dd\u51ddffffffffffffff"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "e               ",
+      "dbccded         ",
+      "     geabbede   ",
+      "     v     gabeb",
+      "     v     v    ",
+      "                ",
+      "\u51ddfffffffffffffff",
+      "         eba    ",
+      "         abb    ",
+      "         dde    ",
+      "\u51ddfffffffffffffff"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "ea              ",
+      "beaebcba        ",
+      "caaecebedabece  ",
+      "acbcebdeddecbdba",
+      "cbaaabbdcdbbceac",
+      "bcdabbbdcebadeab",
+      "accbcaaebdbcabeb",
+      "dcbbaeddeccaabbc",
+      "aaaecbdaaaacdcca",
+      "ggbabgggbbdgggee",
+      "ddccadcbeddecaed",
+      "ecaeddbebeeceacc"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "eb              ",
+      "\u903c\u6c27bacbda        ",
+      "   \u5466\u53ea  cdabcbd  ",
+      "    f      qqcea",
+      "\u7f5a\u7f5a\u5507 f      qq qq",
+      "    fqqqq  qq qq",
+      "\u8180\u8180\u8180gfqqqq       ",
+      "ccdebcacbdde  be",
+      "        afa     ",
+      "                ",
+      "        e\u9996c     ",
+      "ccbaeeecacbe  be"
+    ]
+  ]
+}

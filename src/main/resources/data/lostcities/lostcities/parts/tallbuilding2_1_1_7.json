@@ -1,0 +1,264 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:farmland[moisture=7]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03f4",
+        "block": "minecraft:water[level=0]"
+      },
+      {
+        "char": "\u040e",
+        "block": "minecraft:chest[facing=north,type=left,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 583,
+          "x": 241,
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 178,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u040a",
+        "block": "minecraft:chest[facing=north,type=right,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 583,
+          "x": 242,
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 178,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03bd",
+        "block": "minecraft:spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:oak_sapling[stage=0]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u03d8",
+        "block": "minecraft:oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:lever[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "\u0410",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]"
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0405",
+        "block": "minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=none]"
+      },
+      {
+        "char": "\u0400",
+        "block": "minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]"
+      },
+      {
+        "char": "\u0407",
+        "block": "minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=side]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "   llll m       ",
+      "     lllh       ",
+      "       li       ",
+      "       lh       ",
+      "       li       ",
+      "      llhd      ",
+      "      llnd      ",
+      "        hd      ",
+      "igigigjgjd      ",
+      "ee     ee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "   limcaa       ",
+      "   bbnbii       ",
+      "y zjjbaaj       ",
+      "bimbjniac       ",
+      "bnjbabibj       ",
+      "bbiaaciabd      ",
+      "naaacacaid      ",
+      "babbnijaid      ",
+      "nbmbciaicd      ",
+      "ee     ee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  lHBBBFm       ",
+      "   HBBBFh       ",
+      "   HBBBFm       ",
+      "   HB\u03f4BFh       ",
+      "   HBBBFi       ",
+      "   HBBBFhd      ",
+      "   HBBBFbd      ",
+      " \u040e\u040a \u03bd\u03bd\u03bd hd      ",
+      "igmgcgigcd      ",
+      "ee     ee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "  l G G a       ",
+      "    G G h       ",
+      "    G G a       ",
+      "    G G h       ",
+      "    G G j       ",
+      "    G G hd      ",
+      "    G G id      ",
+      "        hd      ",
+      "agagjgagmd      ",
+      "ee     ee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "    E E b       ",
+      "    E\u03d8E a       ",
+      "    E E a       ",
+      "   \u0415E\u0410E a       ",
+      "    E E c       ",
+      "    E\u03d8E cd      ",
+      "    E E jd      ",
+      "        cd      ",
+      "ambmbamacd      ",
+      "ee     ee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "        a       ",
+      "    PQP h       ",
+      "    P P a       ",
+      "    \u0405\u0400\u0407 h       ",
+      "    P P j       ",
+      "    PQP hd      ",
+      "        bd      ",
+      "        hd      ",
+      "bgbgbgbgbd      ",
+      "ee     ee       ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

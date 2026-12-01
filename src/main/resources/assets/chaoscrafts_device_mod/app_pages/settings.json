@@ -1,0 +1,33 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/settings_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Settings - Customize Your Device",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Change the device's appearance, controls, and accessibility options.",
+    {"heading": "Categories", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "**General** - device preferences",
+      "**Appearance** - eight accent colors",
+      "**Accessibility** - UI scale, animation, and comfort options",
+      "**Wallpapers** - browse and set desktop backgrounds"
+    ]},
+    {"hr": true},
+    {"heading": "Appearance", "color": "#BC8CFF", "scale": 1.1},
+    "Choose an accent color for the device.",
+    "Settings are saved automatically and persist across sessions.",
+    {"spacer": 6},
+    {"heading": "Wallpapers", "color": "#3FB950", "scale": 1.1},
+    "Browse wallpapers in the thumbnail strip.",
+    "Click a wallpaper to set the desktop background.",
+    {"spacer": 8},
+    {"section": {"title": "Storage", "content": [
+      "Settings are stored in {#58A6FF}settings.json{/} in your player data folder.",
+      "Reset them from the General category."
+    ]}}
+  ]
+}
+

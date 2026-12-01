@@ -1,0 +1,99 @@
+{
+  "pagefile_banners": [
+    "chaoscrafts_device_mod:textures/gui/marketplace/geometry_dash_banner.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/geometry_dash_banner_2.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/geometry_dash_banner_3.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/geometry_dash_banner_4.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/geometry_dash_banner_5.png",
+    "chaoscrafts_device_mod:textures/gui/marketplace/geometry_dash_banner_6.png"
+  ],
+  "aspect_ratio": "2560:1332",
+  "banner_height": 150,
+  "banner_animation": "left_to_right",
+  "banner_animation_speed": 30.0,
+  "banner_seperation": 0,
+  "headline_scale": 1.4,
+  "headline": "Geometry Dash - Rhythm Platformer",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "needs_addon": false,
+  "description": [
+    "Jump to the beat, clear the levels, and build your own.",
+    {
+      "heading": "Key Features",
+      "color": "#F85149",
+      "scale": 1.1
+    },
+    {
+      "bullet_list": [
+        "Levels with increasing difficulty",
+        "**Built-in level editor**",
+        "Game modes: Cube, Ship, Ball, UFO, Wave, Robot, Spider",
+        "Speed portals, dash orbs, and jump pads",
+        "Practice mode with checkpoints for learning tough sections"
+      ]
+    },
+    {
+      "hr": true
+    },
+    {
+      "heading": "Gameplay",
+      "color": "#58A6FF",
+      "scale": 1.1
+    },
+    "One-click controls, pixel art, and a synced soundtrack.",
+    "Beat your best local times.",
+    {
+      "spacer": 6
+    },
+    {
+      "heading": "Level Editor",
+      "color": "#3FB950",
+      "scale": 1.1
+    },
+    {
+      "bullet_list": [
+        "Place blocks, spikes, portals, and orbs on a grid",
+        "Set a difficulty rating",
+        "Name levels and save them to the library",
+        "Test a level, then return to the editor"
+      ]
+    },
+    {
+      "spacer": 6
+    },
+    {
+      "heading": "Settings & Cheats",
+      "color": "#BC8CFF",
+      "scale": 1.1
+    },
+    {
+      "bullet_list": [
+        "Noclip mode for exploring levels freely",
+        "Trail effect visualization",
+        "Frame hitbox display for precise debugging",
+        "Object hitbox overlay for obstacle analysis"
+      ]
+    },
+    {
+      "spacer": 8
+    },
+    {
+      "section": {
+        "title": "Controls",
+        "content": [
+          {
+            "bullet_list": [
+              "**Click / Tap** to jump",
+              "**Hold** to keep jumping (when on ground)",
+              "**Z** to set checkpoint (Practice Mode)",
+              "**C** to remove last checkpoint",
+              "**Gear icon** to open in-game settings"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

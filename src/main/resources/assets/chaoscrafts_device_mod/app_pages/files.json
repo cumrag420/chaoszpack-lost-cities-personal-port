@@ -1,0 +1,40 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/files_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Files - File Manager",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Browse and manage files on the device.",
+    {"heading": "Features", "color": "#58A6FF", "scale": 1.1},
+    {"bullet_list": [
+      "**Breadcrumb navigation** - click a path segment to go back",
+      "File and folder list with icons and metadata",
+      "File size and last-modified timestamps",
+      "Show/hide hidden files toggle",
+      "Forward, back, and up navigation"
+    ]},
+    {"hr": true},
+    {"heading": "File Operations", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "Create new folders and files",
+      "Rename, copy, cut, and paste",
+      "Delete files with confirmation",
+      "View file properties (size, path, modified date)",
+      "Built-in **image viewer** for PNG and JPG files",
+      "Open text files directly in Notepad"
+    ]},
+    {"spacer": 6},
+    {"heading": "Context Menu", "color": "#BC8CFF", "scale": 1.1},
+    "Right-click a file or folder to open its context menu.",
+    "Double-click a folder to open it. Double-click a file to use its registered app.",
+    {"spacer": 8},
+    {"section": {"title": "Storage", "content": [
+      "Files are stored under {#58A6FF}Documents{/} in your player data folder.",
+      "Paint, Notes, and Notepad use the same folder."
+    ]}}
+  ]
+}
+

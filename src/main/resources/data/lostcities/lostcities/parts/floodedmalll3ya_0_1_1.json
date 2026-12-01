@@ -1,0 +1,518 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_voiducture_void"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:smooth_stone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:grass_block[snowy=false]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:deepslate_bricks"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:deepslate_bricks"
+      },
+      {
+        "char": "\u03fb",
+        "block": "minecraft:podzol[snowy=false]"
+      },
+      {
+        "char": "\u03e2",
+        "block": "minecraft:coarse_dirt"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "\u048d",
+        "block": "create:cut_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u042e",
+        "block": "minecraft:rooted_dirt"
+      },
+      {
+        "char": "\u0416",
+        "block": "minecraft:calcite"
+      },
+      {
+        "char": "\u04c9",
+        "block": "minecraft:diorite_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0413",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "\u04db",
+        "block": "minecraft:cobbled_deepslate_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03ff",
+        "block": "minecraft:cobbled_deepslate_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03e0",
+        "block": "create:polished_cut_tuff"
+      },
+      {
+        "char": "\u03ee",
+        "block": "create:cut_tuff"
+      },
+      {
+        "char": "\u040e",
+        "block": "create:tuff_pillar[axis=y,east=false,north=false,south=false,west=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:cracked_deepslate_bricks"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:polished_basalt[axis=y]"
+      },
+      {
+        "char": "T",
+        "block": "create:polished_cut_tuff_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u0459",
+        "block": "minecraft:cobbled_deepslate_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03a7",
+        "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "P",
+        "block": "create:cut_tuff_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u03a6",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u547d",
+        "block": "minecraft:cobbled_deepslate_stairs[facing=south,half=bottom,shape=inner_left,waterlogged=false]"
+      },
+      {
+        "char": "\u044c",
+        "block": "refurbished_furniture:deepslate_stepping_stones[facing=north]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0408",
+        "block": "minecraft:mud_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "R",
+        "block": "minecraft:dark_oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u8272",
+        "block": "doomsday_decoration:white_jeep_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u4ef6",
+        "block": "doomsday_decoration:white_jeep_1[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0432",
+        "block": "minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u04f4",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u043e",
+        "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:oak_wood[axis=y]"
+      },
+      {
+        "char": "\u043a",
+        "block": "doomsday_decoration:guardrail[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u044b",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6216",
+        "block": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5e73",
+        "block": "doomsday_decoration:cornerguardrail[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u047e",
+        "block": "doomsday_decoration:guardrail[facing=north,waterlogged=false]"
+      },
+      {
+        "char": "\u601d",
+        "block": "doomsday_decoration:cornerguardrail[facing=east,waterlogged=false]"
+      },
+      {
+        "char": "\u89c9",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0441",
+        "block": "refurbished_furniture:deepslate_stepping_stones[facing=east]"
+      },
+      {
+        "char": "\u043d",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03e1",
+        "block": "doomsday_decoration:guardrail[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u5168",
+        "block": "doomsday_decoration:publictelephone[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u03e7",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u04f2",
+        "block": "doomsday_decoration:trafficcone_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04cd",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04e7",
+        "block": "minecraft:cobblestone_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u63d0",
+        "block": "minecraft:mossy_stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=tall]"
+      },
+      {
+        "char": "\u0448",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04f0",
+        "block": "doomsday_decoration:warningpost[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u03f5",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u00e1",
+        "block": "doomsday_decoration:redbrick[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0480",
+        "block": "doomsday_decoration:wastepaper_1[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "\u03ef",
+        "block": "minecraft:acacia_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "\u0405",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04bb",
+        "block": "minecraft:acacia_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03de",
+        "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u047f",
+        "block": "refurbished_furniture:deepslate_stepping_stones[facing=south]"
+      },
+      {
+        "char": "\u540d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u7248",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=top,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03f7",
+        "block": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0463",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042a",
+        "block": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0449",
+        "block": "minecraft:mossy_stone_brick_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u04a8",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=tall]"
+      },
+      {
+        "char": "\u0458",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03dc",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "\u040a",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0450",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "\u90fd",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=tall]"
+      },
+      {
+        "char": "\u03f1",
+        "block": "minecraft:stone_brick_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u0414",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u0477",
+        "block": "minecraft:stone_brick_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u03fa",
+        "block": "minecraft:stone_brick_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u95f4",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u95ee",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0435",
+        "block": "minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "uuzuzuzHHuzHgeqc",
+      "uuHzzHuzuuzHgeEc",
+      "zHuz\u03fb\u03e2\u03fbuzHuHgeic",
+      "\u048dzH\u03e2zz\u042e\u03fb\u0416\u04c9\u0416\u0413eeic",
+      "\u04dbzu\u03fb\u042e\u03ffHg\u03e0\u03e0\u03e0\u03eeeeic",
+      "zHu\u03e2H\u042e\u03fbg\u03e0gggeeic",
+      "zzHHu\u03fbugg\u03ee\u040eqkqnn",
+      "uuuuHHug\u03e0ggqTTTT",
+      "zzz\u0459uzHgg\u040e\u03eei\u03a7TP\u03a6",
+      "zuuuzuHg\u03eeggk\u03a7cPc",
+      "\u048dHuzHz\u0459ggg\u03eenPcck",
+      "\u048dzuuzz\u547dg\u040eggncccP",
+      "\u04dbHzzzHzgg\u03e0gnccc\u03a6",
+      "\u04dbHuzHzug\u040eg\u03eeiPccc",
+      "uuHuzzzg\u03e0ggiTc\u03a6c",
+      "uuzuuzHggggEcP\u03a7c"
+    ],
+    [
+      "  \u044c  f      \u0408hiR",
+      "   f   \u8272  \u4ef6 \u0408hER",
+      "    A\u0432A     \u0408Aq\u04f4",
+      " \u044c A\u043eSAA   \u043ah kR",
+      "  f \u044bS\u6216\u5e73\u047e h\u601dAhi\u89c9",
+      "\u0441  AS\u043dh\u03e1oh \u043ahhqR",
+      "   f A \u03e1 \u5168hkiik\u03e7",
+      "    f  \u03e1o\u04f2h\u03e7hph\u04cd",
+      "\u0441     f f\u04f2\u04e7\u63d0hh\u0448o",
+      " \u044c  f o\u04f0ofo \u03f5\u00e1f ",
+      "  f \u0441       f sk",
+      "f      \u04f0 oo  \u03f5\u0480\u03ef",
+      "      f oh\u04e7j\u0405f \u04bb",
+      "       \u03e1  h\u03deh\u03f5 \u04bb",
+      "\u044cf     \u03e1h h\u03deh\u0448 \u03f5",
+      "   \u047f f \u03e1oh \u03de\u540d\u03f5 \u03ef"
+    ],
+    [
+      "             hdR",
+      "             sdr",
+      "    B B      Bi ",
+      "   B SBB     skr",
+      "    \u7248S\u03f7     B i\u0463",
+      "   B\u042a\u043d     vvhqR",
+      "     B    hiqkd ",
+      "           phpp ",
+      "          \u0449\u04a8\u0458   ",
+      "               v",
+      "              sq",
+      "                ",
+      "          \u0449dr   ",
+      "          hp    ",
+      "          \u03dc \u0458   ",
+      "                "
+    ],
+    [
+      "             sdr",
+      "             sl ",
+      "              l ",
+      "     \u040a        d ",
+      "     S\u03f7      \u0450j ",
+      "            vsqr",
+      "          simdm ",
+      "           pp   ",
+      "          \u0449\u90fd    ",
+      "                ",
+      "              sl",
+      "               p",
+      "          \u03f1dr   ",
+      "          op    ",
+      "                ",
+      "          s     "
+    ],
+    [
+      "             \u0450jr",
+      "             \u0414O ",
+      "             \u0414\u03a6 ",
+      "     \u040a        \u03a6 ",
+      "     S      shl ",
+      "            v qr",
+      "          sidkd ",
+      "            p   ",
+      "          \u0477\u04a8    ",
+      "           \u0414    ",
+      "           \u0414   j",
+      "               p",
+      "          \u03fal    ",
+      "           \u95f4    ",
+      "                ",
+      "          s\u95ee    "
+    ],
+    [
+      "            shdc",
+      "             hjc",
+      "     f       xdc",
+      "      F      cjc",
+      "     S      shdc",
+      "     \u0435      vcmc",
+      "          sijddd",
+      "           E\u03a7cTP",
+      "          \u0477dTPcc",
+      "          skPccP",
+      "           dOc\u03a7j",
+      "           jcOcT",
+      "          \u03f1l\u03a7ccP",
+      "          sjcc\u03a7c",
+      "          siPccc",
+      "          skOcOc"
+    ]
+  ]
+}

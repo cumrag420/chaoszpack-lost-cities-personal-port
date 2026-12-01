@@ -1,0 +1,218 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "\u04db",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "\u5c06",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0453",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "7",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]"
+      },
+      {
+        "char": "\u03cd",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u04e3",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=false,west=true]"
+      },
+      {
+        "char": "\u7ed9",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0454",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u04d7",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=false,west=true]"
+      },
+      {
+        "char": "\u6570",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u04d8",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u7cfb",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u4ed6",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "\u731c",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=true,west=true]"
+      },
+      {
+        "char": "\u95e8",
+        "block": "minecraft:vine[east=false,north=true,south=false,up=true,west=false]"
+      },
+      {
+        "char": "\u5417",
+        "block": "minecraft:iron_bars[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6392",
+        "block": "minecraft:vine[east=false,north=false,south=true,up=true,west=false]"
+      },
+      {
+        "char": "\u4e3b",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "3",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "              o ",
+      "            iiii",
+      "         iiiiiii",
+      "        \u04dbiii  \u5c06 ",
+      "       \u0453 7      ",
+      "         \u03cd      ",
+      "     ii\u04db7       ",
+      "     ii        7",
+      "     ii        \u03cd",
+      "    ii         \u04e3",
+      "    ii       \u04db \u04db",
+      "   oii\u7ed9      x\u0454 ",
+      "          7\u0453 xx7",
+      "    ii    \u04d7   7 "
+    ],
+    [
+      "                ",
+      "                ",
+      "              o ",
+      "              ii",
+      "          iiiiii",
+      "        \u04db\u6570ii  \u04d8 ",
+      "       \u0453 \u7cfb    \u5c06 ",
+      "        \u7cfb\u03cd      ",
+      "       \u04db7       ",
+      "      i        7",
+      "     i         \u03cd",
+      "     i         \u04e3",
+      "    ii         \u04db",
+      "   uii\u4ed6\u7ed9      \u0454 ",
+      "    ii    7\u0453  x7",
+      "     ii   \u04d7     "
+    ],
+    [
+      "                ",
+      "                ",
+      "              y ",
+      "              u ",
+      "           iii i",
+      "        \u04dbiiiiiii",
+      "       \u0453iii   \u5c06 ",
+      "        i\u731c      ",
+      "       \u04db\u95e8       ",
+      "      ii       7",
+      "     ii        \u03cd",
+      "      i        \u04e3",
+      "      i        \u04db",
+      "   ooi \u0454      \u0454x",
+      "     ii   7\u0453  x7",
+      "     ii   \u04d7     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "              o ",
+      "            iiii",
+      "          iii   ",
+      "        iii   \u5417 ",
+      "       iii    \u5c06 ",
+      "        i       ",
+      "       i       7",
+      "       i       \u03cd",
+      "     ii        \u04e3",
+      "     i         \u6392",
+      "    yii\u4ed6\u7ed9     \u0454x",
+      "      i   7\u0453    ",
+      "     ii   \u04d7     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "              u ",
+      "              u ",
+      "           iiiii",
+      "         iiiiii ",
+      "        iii   \u04d8 ",
+      "        ii    \u5c06 ",
+      "       i       7",
+      "      ii       \u03cd",
+      "      ii       \u04e3",
+      "       i       x",
+      "    uoi \u4e3b\u7ed9    \u0454x",
+      "      ii  7\u0453    ",
+      "      i   \u04d7     "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "              u ",
+      "              u ",
+      "           i i i",
+      "          iiiiii",
+      "        iii   \u04d8 ",
+      "        ii    \u5c067",
+      "        i      \u03cd",
+      "       i       \u04e3",
+      "       ii       ",
+      "     ou i\u4ed6\u7ed9   3 ",
+      "        i 7\u0453    ",
+      "       ii \u04d7     "
+    ]
+  ]
+}

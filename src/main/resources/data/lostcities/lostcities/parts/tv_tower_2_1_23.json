@@ -1,0 +1,253 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:light_blue_terracotta"
+      },
+      {
+        "char": "E",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "\u4e1c",
+        "block": "horror_element_mod:self_terminated_body[facing=south,waterlogged=false]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "\u0471",
+        "block": "minecraft:brown_carpet"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "\u04ff",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "\u91cd",
+        "block": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u628a",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u540d",
+        "block": "minecraft:dark_oak_fence_gate[facing=north,in_wall=false,open=true,powered=false]"
+      },
+      {
+        "char": "\u4e3b",
+        "block": "minecraft:birch_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": -273,
+          "x": -31,
+          "is_waxed": "0b",
+          "id": "minecraft:sign",
+          "y": 85,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"Start News\"}",
+              "{\"text\":\"Broadcast\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"VVVVVV\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u04df",
+        "block": "minecraft:iron_bars[east=true,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "X",
+        "block": "minecraft:red_wool"
+      },
+      {
+        "char": "\u5427",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u0474",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u751f",
+        "block": "minecraft:white_stained_glass_pane[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0472",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:orange_terracotta"
+      },
+      {
+        "char": "\u56fd",
+        "block": "minecraft:iron_bars[east=false,north=false,south=true,waterlogged=false,west=true]"
+      },
+      {
+        "char": "\u03d1",
+        "block": "minecraft:orange_concrete"
+      },
+      {
+        "char": "\u04e1",
+        "block": "minecraft:orange_wool"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "      FFEA      ",
+      "        FFAE    ",
+      "          FFA   ",
+      " \u4e1c         beE  ",
+      "   \u0471\u0471        aA ",
+      "\u0471\u0471\u0471\u0471         cE ",
+      "              bA",
+      "              eA",
+      "               e",
+      "           a   d",
+      "                ",
+      " \u04ff              ",
+      "\u91cd\u04ff\u628a             ",
+      " \u540d              ",
+      "                ",
+      "\u4e3b\u4e3b\u4e3b    d   c    "
+    ],
+    [
+      "      FFEA      ",
+      "        FF\u04dfA    ",
+      "          FFA   ",
+      "           caE  ",
+      "             dE ",
+      "             dE ",
+      "              dA",
+      "              aE",
+      "               b",
+      "           c   a",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "       bedae    "
+    ],
+    [
+      "      FFAE      ",
+      "        FFAA    ",
+      "          FFE   ",
+      "           ceA  ",
+      "             bE ",
+      "             dE ",
+      "              bE",
+      "              dA",
+      "               d",
+      "           e   d",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      FFAX      ",
+      "        FFAX    ",
+      "          FFE   ",
+      "           deX  ",
+      "             eA ",
+      "             c\u5427 ",
+      "              bX",
+      "              dA",
+      "               e",
+      "           c   e",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "beedecdecabccdcc"
+    ],
+    [
+      "      FFAA      ",
+      "        FFEA    ",
+      "          FFA   ",
+      "           abA  ",
+      "             aE ",
+      "             aE ",
+      "              bA",
+      "              dA",
+      "               e",
+      "           a   a",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "NNN\u0474  \u751f    \u0472\u0474  e"
+    ],
+    [
+      "      FFS\u56fd      ",
+      "        FFS\u03d1    ",
+      "          FFS   ",
+      "           deS  ",
+      "             b\u56fd ",
+      "             bS ",
+      "              a\u04e1",
+      "              b\u03d1",
+      "               a",
+      "           a   b",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      " \u0472\u0474  \u0472NNNN\u0474 \u0472NNc"
+    ]
+  ]
+}

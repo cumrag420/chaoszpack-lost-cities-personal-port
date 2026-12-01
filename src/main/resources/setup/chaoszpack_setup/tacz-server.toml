@@ -1,0 +1,29 @@
+[interact_key]
+	InteractKeyWhitelistBlocks = []
+	InteractKeyWhitelistEntities = []
+	InteractKeyBlacklistBlocks = []
+	InteractKeyBlacklistEntities = []
+
+[gun_pegboard]
+	GunPegboardWhitelistItems = []
+	GunPegboardBlacklistItems = []
+
+[base_multiplier]
+	DamageBaseMultiplier = 1.0
+	ArmorIgnoreBaseMultiplier = 1.0
+	HeadShotBaseMultiplier = 1.0
+	WeightSpeedMultiplier = 0.015
+
+[misc]
+	HeadShotAABB = []
+	AmmoBoxStackSize = 3
+	ClientGunPackDownloadUrls = []
+	EnableCrawl = true
+	EnableCrawlWithoutGun = true
+	CrawlMaxUpAngle = 45.0
+	CrawlMaxDownAngle = 30.0
+	UseHipFireInaccuracyWhileAirborne = false
+	EnableDefaultGunSmithTableFilter = true
+	BulletHitBlockEffectSendDistance = 128
+	ServerShootNetworkCheck = true
+	ServerShootCooldownCheck = true

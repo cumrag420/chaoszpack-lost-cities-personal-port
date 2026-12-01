@@ -1,0 +1,277 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "\u03af",
+        "block": "minecraft:cyan_carpet"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "\u045d",
+        "block": "minecraft:chest[facing=west,type=right,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 627,
+          "x": 114,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 144,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0474",
+        "block": "minecraft:chest[facing=west,type=left,waterlogged=false]",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 627,
+          "x": 113,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 169,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03ee",
+        "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u03e3",
+        "block": "minecraft:smooth_quartz_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u0476",
+        "block": "minecraft:oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u047e",
+        "block": "minecraft:oak_door[facing=east,half=lower,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u0427",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03bb",
+        "block": "minecraft:black_wool"
+      },
+      {
+        "char": "\u0467",
+        "block": "minecraft:stone_button[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "\u0461",
+        "block": "minecraft:oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]"
+      },
+      {
+        "char": "\u0465",
+        "block": "minecraft:oak_door[facing=east,half=upper,hinge=right,open=false,powered=false]"
+      },
+      {
+        "char": "\u04b7",
+        "block": "minecraft:spruce_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u03e5",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u042a",
+        "block": "minecraft:redstone_lamp[lit=true]"
+      },
+      {
+        "char": "\u04b8",
+        "block": "minecraft:player_wall_head[facing=east]",
+        "tag": {
+          "z": 627,
+          "x": 115,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 172
+        }
+      },
+      {
+        "char": "\u0470",
+        "block": "minecraft:lever[face=wall,facing=south,powered=true]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "fffcbffbbg      ",
+      "ffffddfbbg      ",
+      "ddfbbbbbbg      ",
+      "bcebbdebbg      ",
+      "fffbfbbeb       ",
+      "fffdbdbbeg      ",
+      "fffcdcfbeg      ",
+      "fbbbbbefbg      ",
+      "bbfbabbfeg      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "n \u03af   wd\u038a       ",
+      "p\u03af\u03af   wa        ",
+      " \u045dddcaaa        ",
+      " \u0474c\u03ee\u03ee\u03ee\u03eea        ",
+      "p\u03afc\u03e3\u03e3\u03e3\u03e3a        ",
+      "nn\u0476    d g      ",
+      "pp\u047e   \u0427c g      ",
+      "daaaacda g      ",
+      "        yg      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      \u03bbd        ",
+      "     \u0467\u03bba        ",
+      "  aadaaa        ",
+      "  a    a        ",
+      "  a    a        ",
+      "  \u0461    d g      ",
+      "  \u0465   \u04b7c g      ",
+      "adddkkca g      ",
+      "        zg      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      \u03bba        ",
+      "      \u03bba        ",
+      "  adacaa        ",
+      "  a    a        ",
+      "  a    a        ",
+      "  d    c g      ",
+      "  c    c g      ",
+      "acaakkcc g      ",
+      "        zg      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "      \u03bba\u03e5       ",
+      "      \u03bbc        ",
+      "  aca\u042aaa        ",
+      "  c\u04b8   a        ",
+      "  a    a        ",
+      "  c    d g      ",
+      "  d    c g      ",
+      "dddadcac g      ",
+      "        yg      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "bbbebbbbb       ",
+      "baadaaebf       ",
+      "ecbbb\u0470ff        ",
+      "ecbbbbbbb       ",
+      "eebbbebfe       ",
+      "eaaaaabbeg      ",
+      "eebaaabeeg      ",
+      "efbaccbbeg      ",
+      "bbbbbbbbeg      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

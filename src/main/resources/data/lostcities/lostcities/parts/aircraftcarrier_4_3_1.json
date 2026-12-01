@@ -1,0 +1,346 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "\u7329",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=low,up=false,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u6ce5",
+        "block": "minecraft:lime_carpet"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:red_carpet"
+      },
+      {
+        "char": "\u7a9c",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=none,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u592d",
+        "block": "minecraft:stone_brick_wall[east=none,north=none,south=low,up=true,waterlogged=false,west=none]"
+      },
+      {
+        "char": "\u5636",
+        "block": "minecraft:stone_brick_wall[east=none,north=low,south=low,up=true,waterlogged=false,west=low]"
+      },
+      {
+        "char": "\u03d1",
+        "block": "minecraft:birch_wall_sign[facing=south,waterlogged=false]",
+        "tag": {
+          "z": 953,
+          "x": -527,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 112,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Workshop\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u04ee",
+        "block": "minecraft:birch_wall_sign[facing=north,waterlogged=false]",
+        "tag": {
+          "z": 955,
+          "x": -442,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 108,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Exodus Squadron\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"Quarters\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u0495",
+        "block": "minecraft:chest[facing=south,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 942,
+          "x": -502,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 112,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0476",
+        "block": "minecraft:chest[facing=south,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 940,
+          "x": -437,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 115,
+          "Items": []
+        }
+      },
+      {
+        "char": "t",
+        "block": "minecraft:green_carpet"
+      },
+      {
+        "char": "\u789f",
+        "block": "minecraft:chest[facing=west,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 957,
+          "x": -354,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 112,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u5e95",
+        "block": "minecraft:chest[facing=north,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 975,
+          "x": -484,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 115,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u8c01",
+        "block": "minecraft:chest[facing=north,type=left,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 977,
+          "x": -486,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 115,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u6d3b",
+        "block": "minecraft:chest[facing=north,type=right,waterlogged=false]",
+        "loot": "aircraftcarrier",
+        "tag": {
+          "z": 958,
+          "x": -361,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 111,
+          "Items": []
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "eecaaeeaebdacagg",
+      "daaecceeccccaddd",
+      "daaeacdeaeceecae",
+      "acabebcacadcabca",
+      "edbcececbcbcbbdd",
+      "bbdddabcbcdeedad",
+      "beaabebecddaebba",
+      "ddebdccbecaedabd",
+      "ceaecdbdabbeeada",
+      "dcbabedeacadcede",
+      "ddbbdebebecdcaac",
+      "bdcdcddacedbbaed",
+      "abcbaeceebeadcac",
+      "bcdeddaabcdcbcbb",
+      "      addceccdeb",
+      "             ccc"
+    ],
+    [
+      " \u7329              ",
+      " \u7329\u6ce5 \u6ce5 \u6ce5 \u6ce5 \u6ce5   r ",
+      " \u7329            r ",
+      " \u7329\u6ce5 \u6ce5 \u6ce5 \u6ce5 \u6ce5     ",
+      " \u7329            r ",
+      " \u7a9c\u6ce5 \u6ce5 \u6ce5 \u6ce5 \u6ce5   r ",
+      "                ",
+      "              r ",
+      " \u592d\u6ce5 \u6ce5 \u6ce5 \u6ce5 \u6ce5   r ",
+      " \u7329              ",
+      " \u7329\u6ce5 \u6ce5 \u6ce5 \u6ce5 \u6ce5   r ",
+      " \u7329            r ",
+      "a\u5636\u6ce5 \u6ce5 \u6ce5 \u6ce5 \u6ce5     ",
+      "dcdabcacdbac    ",
+      "      ceddcaba  ",
+      "             eab"
+    ],
+    [
+      "    \u03d1\u03d1\u03d1\u03d1\u03d1      \u03d1",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "g               ",
+      "bcbdccgadaea    ",
+      "     bdbdbddcg  "
+    ],
+    [
+      " f    \u03d1         ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "g     \u04ee         ",
+      "aababagbdeee    ",
+      "     aecccbeag  "
+    ],
+    [
+      "dbaedadccadceedd",
+      "eecdadbaccdedabd",
+      "edbggbadcadabeee",
+      "aceggbccddbbdaaa",
+      "dcdggdbbcecebbcd",
+      "aadggbececdabceb",
+      "cbcggbbdeceaggbb",
+      "addadabecbcceeda",
+      "caadebadbaecdaeb",
+      "cabdccacebcbbccg",
+      "baacddedbcabbcag",
+      "eeacdddebaeaeddd",
+      "bdaaadceaccdebea",
+      "eaadcebbbbbdeabd",
+      "babeddabaedacbbd",
+      "ccbcccdeceaeadbd"
+    ],
+    [
+      "\u0495\u0476\u0495\u0476\u0495\u0476\u0495\u0476gf  f\u0495\u0476\u0495",
+      "tttttttt\u789ff  fttt",
+      "tttttttt\u5e95f  tttt",
+      "tttttttt\u789ff  tttt",
+      "tttttttt\u5e95f  fttt",
+      "tttttttt\u789ff  f\u8c01\u6d3b\u8c01",
+      "tttttttt\u5e95f  ffff",
+      "tttttttt\u789ff  f\u0495\u0476\u0495",
+      "ttfttftt\u5e95f  fttt",
+      "\u6d3bgfttf\u8c01\u6d3bgf  fttt",
+      "fff  fffff   ttt",
+      "             ttt",
+      "            ffff",
+      "               f",
+      "fffff           ",
+      "dbcdcffffffff   "
+    ]
+  ]
+}

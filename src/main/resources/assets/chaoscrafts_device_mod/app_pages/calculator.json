@@ -1,0 +1,34 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/calculator_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Calculator - Quick Math",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "A simple calculator for arithmetic on the device.",
+    {"heading": "Features", "color": "#3FB950", "scale": 1.1},
+    {"bullet_list": [
+      "Standard arithmetic: add, subtract, multiply, divide",
+      "Live expression display and calculation history",
+      "Recall the previous result",
+      "Percentage, sign toggle, and decimal support",
+      "Button grid with hover and click states"
+    ]},
+    {"hr": true},
+    {"heading": "Interface", "color": "#58A6FF", "scale": 1.1},
+    "The display shows the current expression and result.",
+    "The keypad uses a compact grid with hover and click feedback.",
+    {"spacer": 8},
+    {"section": {"title": "Keyboard Shortcuts", "content": [
+      {"bullet_list": [
+        "Number keys (0-9) to enter digits",
+        "Operators (+, -, *, /) for arithmetic",
+        "Enter or = to evaluate",
+        "C to clear"
+      ]}
+    ]}}
+  ]
+}
+

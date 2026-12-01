@@ -1,0 +1,552 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0388",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 524,
+          "x": 36,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 133,
+          "Items": []
+        }
+      },
+      {
+        "char": "I",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:tall_grass[half=lower]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:grass"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0398",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0372",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "D",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03ca",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03bb",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "M",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "P",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b4",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0376",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0393",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u037d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03c4",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0386",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03c7",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b7",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u038a",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 521,
+          "x": 37,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "Q",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u038e",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 525,
+          "x": 34,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u03ad",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0392",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 522,
+          "x": 38,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u03b8",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u037c",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 544,
+          "x": 48,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:furnace",
+          "y": 134,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u039f",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 523,
+          "x": 37,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:dispenser",
+          "y": 134,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03a1",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 524,
+          "x": 35,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:smoker",
+          "y": 134,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u03ac",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 524,
+          "x": 36,
+          "TransferCooldown": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:hopper",
+          "y": 134,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u03a8",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03aa",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 525,
+          "x": 36,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:blast_furnace",
+          "y": 134,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u037f",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 526,
+          "x": 35,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 134,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u03c2",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03a7",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03af",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03bd",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03cc",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b2",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0394",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03c6",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03be",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0399",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u039c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0390",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0384",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b3",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "Z",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "W",
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaxaxaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaxaxaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaax\u0388xaaaaaaaaaa",
+      "aaaaaaaIaaaaaaaa",
+      "aaaINIaNaaaaaaaa",
+      "aaaIINIaIaaaaaaa"
+    ],
+    [
+      "pbbbbbbbbbbbbb b",
+      "bbbbbb bbb b b b",
+      "bbbb   bbb bbbb ",
+      "bbbOOO  bb bbb  ",
+      " b\u0398SOS\u0372b bbbbb  ",
+      " b OOO b b bb   ",
+      "bbbODD b bb bb b",
+      "bb\u0398SDS\u0372bb b  b b",
+      "bbbDDD  bbbbbbbb",
+      "pbb \u03ca   bb bbb b",
+      "pbbDDD    bbbbb ",
+      "bb DDD bbbbbb bb",
+      "bpbS\u0388S\u0372bb  b    ",
+      "bbbDDD   b     b",
+      "bbb      b  bbbb",
+      "bbb    b b b    "
+    ],
+    [
+      "                ",
+      "                ",
+      "    \u03bb           ",
+      "   MPM          ",
+      "   MPP          ",
+      "   MPP          ",
+      "   \u03b4\u0376\u0393          ",
+      "   \u037d\u03c4\u0386          ",
+      "   \u03c7\u0376\u03b7          ",
+      "   \u038aQ\u038a          ",
+      "  \u038eP\u03adM\u0392         ",
+      "   \u03b8\u037c\u039f          ",
+      "   \u03a1\u03ac\u03a8\u03aa         ",
+      "  \u038eM\u03a3P\u0392         ",
+      "   \u037f\u0376\u037f          ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "    \u03c2           ",
+      "   \u03a7\u03af\u03bd          ",
+      "   M\u03ccP          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "   \u0393M\u03b2          ",
+      "   \u0386\u0394\u037d          ",
+      "   \u03c6\u0394\u037d          ",
+      "   \u03be\u0399\u039c          ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "   QQQ          ",
+      "   QQQ          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "    \u0390           ",
+      "    \u0390           ",
+      "     \u0384          ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     \u03b3          ",
+      "     ZW         ",
+      "      ZW        "
+    ]
+  ]
+}

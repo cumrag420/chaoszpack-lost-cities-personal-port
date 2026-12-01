@@ -1,0 +1,230 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:clay"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "\u88b1",
+        "block": "minecraft:quartz_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "\u4f1f",
+        "block": "minecraft:vine[east=true,north=false,south=true,up=false,west=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:diorite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:quartz_pillar[axis=y]"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "I",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "\u7688",
+        "block": "minecraft:quartz_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "\u9501",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "J",
+        "block": "minecraft:polished_blackstone"
+      },
+      {
+        "char": "\u5e87",
+        "block": "minecraft:diorite_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:red_concrete"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "\u6355",
+        "block": "minecraft:glass_pane[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u6da8",
+        "block": "minecraft:glass_pane[east=false,north=false,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u8bad",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "\u5412",
+        "block": "minecraft:mossy_cobblestone_wall[east=low,north=none,south=none,up=false,waterlogged=false,west=low]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "              yz",
+      "              yg",
+      "            j  e",
+      "            j  z",
+      "            j  z",
+      "             \u88b1dd",
+      "            j yz",
+      "               z",
+      "               b",
+      "            \u4f1f Nz",
+      "           j  yz",
+      "           j \u88b1ec",
+      "           jjpcd",
+      "           jjdbb",
+      "          j  pcc",
+      "             \u88b1ce"
+    ],
+    [
+      "              wI",
+      "              \u7688I",
+      "            j   ",
+      "            j  a",
+      "            j   ",
+      "                ",
+      "            j   ",
+      "               \u9501",
+      "                ",
+      "            \u4f1f wJ",
+      "           j  wJ",
+      "           j\u5e87wce",
+      "           jjbdd",
+      "           jjeec",
+      "          j  pcc",
+      "            \u5e87wbb"
+    ],
+    [
+      "               I",
+      "                ",
+      "            j   ",
+      "            j   ",
+      "            j   ",
+      "               y",
+      "            j   ",
+      "                ",
+      "                ",
+      "            \u4f1f   ",
+      "           j   J",
+      "           j  bu",
+      "           jjpdu",
+      "           jjded",
+      "          j  ebu",
+      "              ev"
+    ],
+    [
+      "               \u6355",
+      "                ",
+      "            j   ",
+      "            j   ",
+      "            j   ",
+      "                ",
+      "            j   ",
+      "                ",
+      "                ",
+      "            \u4f1f   ",
+      "           j   \u6da8",
+      "           j  bd",
+      "           jjped",
+      "           jjbbe",
+      "          j  pcb",
+      "              ed"
+    ],
+    [
+      "              N\u8bad",
+      "               \u6355",
+      "            j   ",
+      "            j   ",
+      "            j   ",
+      "               w",
+      "            j   ",
+      "                ",
+      "                ",
+      "            \u4f1f  \u6da8",
+      "           j   H",
+      "           j  bb",
+      "           jjpdb",
+      "           jjddd",
+      "          j  ped",
+      "              pe"
+    ],
+    [
+      "               z",
+      "               g",
+      "            j   ",
+      "            j   ",
+      "            j   ",
+      "              y ",
+      "            j   ",
+      "                ",
+      "                ",
+      "            \u4f1f  f",
+      "           j   z",
+      "           j  de",
+      "           jjpeb",
+      "           jjddd",
+      "          jv\u5412pec",
+      "              bb"
+    ]
+  ]
+}

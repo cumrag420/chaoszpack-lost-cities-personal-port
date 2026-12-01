@@ -1,0 +1,702 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d1",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u037d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0387",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04de",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 625,
+          "x": 195,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 132
+        }
+      },
+      {
+        "char": "\u0461",
+        "block": "minecraft:air",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 625,
+          "x": 182,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:barrel",
+          "y": 132,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u04b9",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u037e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03c6",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 627,
+          "x": 169,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 140
+        }
+      },
+      {
+        "char": "\u03d0",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 627,
+          "x": 194,
+          "ForgeCaps": {},
+          "id": "minecraft:bed",
+          "y": 143
+        }
+      },
+      {
+        "char": "\u03b2",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04d6",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 631,
+          "x": 197,
+          "ForgeCaps": {},
+          "id": "minecraft:skull",
+          "y": 132
+        }
+      },
+      {
+        "char": "\u03b4",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04b8",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 634,
+          "x": 195,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 132,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Please keep it\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"down. The noise\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"attracts them.\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "b",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d6",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0391",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0427",
+        "block": "minecraft:air",
+        "tag": {
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxNearbyEntities": "6s",
+          "MinSpawnDelay": "200s",
+          "z": 637,
+          "x": 202,
+          "MaxSpawnDelay": "800s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "ForgeCaps": {},
+          "id": "minecraft:mob_spawner",
+          "SpawnPotentials": [],
+          "y": 132,
+          "SpawnRange": "4s",
+          "Delay": "480s"
+        }
+      },
+      {
+        "char": "s",
+        "block": "minecraft:grass"
+      },
+      {
+        "char": "\u03f5",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b1",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04e0",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b3",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04a1",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u046c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0468",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03bc",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d4",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0377",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 635,
+          "x": 192,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 147,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u0449",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0445",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u045c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03bd",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d5",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0458",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 627,
+          "x": 199,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 135,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u0388",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03aa",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0394",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0494",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0481",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04ea",
+        "block": "minecraft:air",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 630,
+          "x": 202,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 135,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u04cb",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u040a",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u049d",
+        "block": "minecraft:air",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 631,
+          "x": 202,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 135,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0440",
+        "block": "minecraft:air",
+        "loot": "bigbuildingsloot",
+        "tag": {
+          "z": 632,
+          "x": 192,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "ForgeCaps": {},
+          "id": "minecraft:chest",
+          "y": 135,
+          "Items": []
+        }
+      },
+      {
+        "char": "\u0407",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 632,
+          "x": 193,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:furnace",
+          "y": 136,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u044c",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042d",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 632,
+          "x": 201,
+          "CookTimeTotal": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "CookTime": 0,
+          "ForgeCaps": {
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "id": "minecraft:blast_furnace",
+          "y": 135,
+          "Items": [],
+          "BurnTime": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "\u03f6",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d2",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0408",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u048d",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0456",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u042f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03a8",
+        "block": "minecraft:air",
+        "tag": {
+          "z": 626,
+          "x": 189,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 147,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u04ce",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04b6",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03fa",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0442",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0474",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b7",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0413",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0490",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04c9",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u04c6",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0477",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u044e",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0415",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03b9",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u0432",
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "\u03d1jjjj jjnjjakk\u037d\u037d",
+      "\u0387  \u04dea\u0461    \u04b9akkvv",
+      "    a      akk\u037ek",
+      "  \u03c6\u03d0a      akk\u037d\u037d",
+      "    a      akkkv",
+      "  \u03c6\u03d0a      \u03b2kk\u037ev",
+      "    a      ikkvv",
+      "   \u0387a\u04d6     akkv\u037d",
+      "   \u0387a\u03b4     akk\u037ev",
+      "    a      \u03b2kkv\u037e",
+      "x  \u04b8ab bx  akkv\u037e",
+      "x   ab bx  akkvv",
+      "aaaaaaaaaa\u03d6akkv\u037d",
+      "kkkk\u0391kkkk\u0427\u0427\u0427kkv\u037e",
+      "kkkkkkkkkkkkkkv\u037e",
+      "kkk\u0391kkkk\u0391kkkkkv\u037d"
+    ],
+    [
+      "njjjjnjjnjjass  ",
+      "    a      as   ",
+      "    a      as\u03f5 s",
+      "    a      iss  ",
+      "    a      as\u03b1s ",
+      "    a      a\u03f5s  ",
+      "    a      iss  ",
+      "   \u0387a      \u04e0ls  ",
+      "   \u0387a      iss  ",
+      "    a      ass  ",
+      "    abbx   ass  ",
+      "    abbx   is\u03b1  ",
+      "aaaaaaaaiiiiss  ",
+      "cccs\u03b3c ss\u04a1\u046c\u046cs   ",
+      " ss\u03b1sss ss  s   ",
+      "s  assssas ss   "
+    ],
+    [
+      "jgjjjjjjjbjil   ",
+      "juuubjbbjbjil   ",
+      "uuuubbbbbbbi    ",
+      "uuuubbbbbbbil   ",
+      "uuuubbbbbbbil   ",
+      "uuuubbbbbbbil   ",
+      "uuuubbbbbbbil   ",
+      "uuuubbbbbbbil   ",
+      "uuuubbbbbbbil   ",
+      "bbbbbbbbbbbil   ",
+      "   bbbx   \u0468il   ",
+      "   bbbx   \u0468il   ",
+      "aaaaa\u03bc \u03d4iiiil   ",
+      "cccccc  cccc    ",
+      "                ",
+      "                "
+    ],
+    [
+      "\u0377g\u0449ga aa a\u0445il   ",
+      "ng ganaana il   ",
+      "\u045c  a x\u03bd\u03d5   i    ",
+      "\u045c  a \u0458 \u0458   il   ",
+      "  \u0388a      \u0388il   ",
+      "\u03aa \u0387a      \u0394il   ",
+      "\u03aa \u0387a   \u0494\u0481 \u04eail   ",
+      " \u04cb\u040aa      \u049dil   ",
+      "\u0440\u0407\u037da  \u044c\u042d\u042d\u042d\u044ci    ",
+      "bbba  bbbbbil   ",
+      "   a\u03f6      il   ",
+      "   a\u03d2\u0408    \u048dil   ",
+      "aaaaaa   iiil   ",
+      "cccccc   ccc    ",
+      "                ",
+      "                "
+    ],
+    [
+      "\u0377g\u0456Aa aa \u03d6\u042fil   ",
+      "ng ganaana il   ",
+      "\u03a8  a       \u03b3    ",
+      "   a        l   ",
+      "   a       il   ",
+      "  \u0388a      \u0388il   ",
+      "  \u0394a      \u0394il   ",
+      " \u04ce\u04b6a       il   ",
+      " \u0407\u03faa   \u0442\u0442\u0442\u0474i    ",
+      "\u03b7bba  bbbbbil   ",
+      "   a       il   ",
+      "   a\u0413      il   ",
+      "aaaaaa\u03d4  \u0490iil   ",
+      "cccccc   ccc    ",
+      "                ",
+      "                "
+    ],
+    [
+      "\u0377gnga aa anil   ",
+      "ng ganaana il   ",
+      "\u03a8  a       \u04c9    ",
+      "   a        l   ",
+      "   a        l   ",
+      "   a       \u04c6l   ",
+      "  \u0388a      \u0388il   ",
+      "  \u0394a      \u0394il   ",
+      "   a   \u0477\u044e\u0477 a    ",
+      "\u03b7bba  bbbbbil   ",
+      "   a       il   ",
+      "   a\u0415      il   ",
+      "aaaaaaa\u03b9\u0432iiil   ",
+      "cccccc   ccc    ",
+      "                ",
+      "                "
+    ]
+  ]
+}

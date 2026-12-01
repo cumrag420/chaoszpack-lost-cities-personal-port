@@ -1,0 +1,34 @@
+{
+  "pagefile_banner": "chaoscrafts_device_mod:textures/gui/marketplace/notes_banner.png",
+  "aspect_ratio": "12:2",
+  "headline_scale": 1.4,
+  "headline": "Notes - Quick & Simple",
+  "rating": 0.0,
+  "rating_count": 0,
+  "rating_enabled": false,
+  "description": [
+    "Keep short notes in text files and open them from a sidebar.",
+    {"heading": "Features", "color": "#E3B341", "scale": 1.1},
+    {"bullet_list": [
+      "Create, edit, and delete notes",
+      "Scrollable sidebar list",
+      "Editable title and content fields",
+      "Auto-save between sessions",
+      "Delete confirmation"
+    ]},
+    {"hr": true},
+    {"heading": "How It Works", "color": "#58A6FF", "scale": 1.1},
+    "Notes are stored as individual {#3FB950}.txt{/} files in your player data folder.",
+    "Select a note to edit it, or press {#BC8CFF}+{/} to create one.",
+    {"spacer": 8},
+    {"section": {"title": "Use Cases", "content": [
+      {"bullet_list": [
+        "Record base coordinates and waypoints",
+        "Keep crafting recipes and resource lists",
+        "Plan builds and redstone projects",
+        "Write reminders and to-do lists"
+      ]}
+    ]}}
+  ]
+}
+

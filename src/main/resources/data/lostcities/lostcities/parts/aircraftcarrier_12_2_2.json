@@ -1,0 +1,259 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:basalt[axis=x]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:gold_block"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "\u6108",
+        "block": "minecraft:birch_wall_sign[facing=west,waterlogged=false]",
+        "tag": {
+          "z": 979,
+          "x": -456,
+          "is_waxed": "0b",
+          "ForgeCaps": {
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "id": "minecraft:sign",
+          "y": 116,
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"extra\":[{\"text\":\"Officer's bunks\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"^\"}],\"text\":\"\"}",
+              "{\"extra\":[{\"text\":\"|\"}],\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "\u5987",
+        "block": "minecraft:lever[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:redstone_lamp[lit=false]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:quartz_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u63a8",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u9119",
+        "block": "minecraft:dark_oak_button[face=wall,facing=west,powered=false]"
+      },
+      {
+        "char": "\u672a",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=north,powered=false]",
+        "tag": {
+          "z": 948,
+          "x": -513,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-141012362379147L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "C",
+        "block": "minecraft:quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u7236",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=west,powered=false]",
+        "tag": {
+          "z": 953,
+          "x": -457,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-125619199569803L",
+          "Connections": [
+            "L"
+          ]
+        }
+      },
+      {
+        "char": "\u4e95",
+        "block": "refurbished_furniture:dark_ceiling_light[face=ceiling,facing=east,powered=false]",
+        "tag": {
+          "z": 958,
+          "x": -325,
+          "ForgeCaps": {},
+          "id": "refurbished_furniture:ceiling_light",
+          "y": 117,
+          "NodePos": "-89335315832715L",
+          "Connections": [
+            "L"
+          ]
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "ccdeb           ",
+      "q qqdaebaed     ",
+      "q qq qq qqbeabbe",
+      "q qq qq qq qq qq",
+      "                ",
+      "ffffffffffffffff",
+      "               \u6108",
+      "                ",
+      "               \u5987",
+      "ffffffffffffffff"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "aaedaa          ",
+      "q qqgeeaebca    ",
+      "q qq qq qqgccbed",
+      "q qq qq qq qq qq",
+      "q qq qq qq qq qq",
+      "q qq qq qq qq qq",
+      "ffffffffffffffff",
+      "                ",
+      "                ",
+      "                ",
+      "ffffffffffffffff"
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "c               ",
+      "ceededc         ",
+      "caaddeaccceac   ",
+      "abeccbcadabedcbe",
+      "deeddecccbdedeac",
+      "aedabeeaddacddcc",
+      "cabaadeddeaacece",
+      "eabdcdeabbccaecd",
+      "cbeededcdcbbaebe",
+      "dbcacbabddbcebae",
+      "acebadeccdbadeac",
+      "aabddceeeddecdda",
+      "acecaacdeadbbded"
+    ],
+    [
+      "                ",
+      "                ",
+      "ba              ",
+      " cabcbbc        ",
+      "       adadadb  ",
+      " H           dbe",
+      " f    \u63a8z        ",
+      "ff              ",
+      " f         \u63a8z   ",
+      "ff              ",
+      " f              ",
+      "dcecbabdbceceebc",
+      "                ",
+      "                ",
+      "                ",
+      "bdedeacceaccaede"
+    ],
+    [
+      "                ",
+      "                ",
+      "ac              ",
+      " cdeaccc        ",
+      "       abedeee  ",
+      "             ecb",
+      "     \u9119\u63a8         ",
+      "ff              ",
+      "          \u9119\u63a8    ",
+      "ff              ",
+      "               \u9119",
+      "ffffffffffffffff",
+      "                ",
+      "                ",
+      "               \u5987",
+      "ffffffffffffffff"
+    ],
+    [
+      "                ",
+      "ede             ",
+      " gdbdbadd       ",
+      "       gbddbebe ",
+      " \u672a       \u672a   gdd",
+      "                ",
+      "      g         ",
+      " C              ",
+      "           g    ",
+      " C              ",
+      "  \u7236      \u7236      ",
+      "ffffffffffffffff",
+      "  \u4e95     \u4e95     \u4e95 ",
+      "                ",
+      "  \u4e95     \u4e95     \u4e95 ",
+      "fffgfffffgffffff"
+    ]
+  ]
+}

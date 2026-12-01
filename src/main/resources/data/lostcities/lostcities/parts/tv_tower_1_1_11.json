@@ -1,0 +1,220 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cobbled_deepslate"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:blackstone"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:basalt[axis=y]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:deepslate[axis=y]"
+      },
+      {
+        "char": "\u0420",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]"
+      },
+      {
+        "char": "Y",
+        "block": "minecraft:iron_bars[east=false,north=true,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:glass"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u041f",
+        "block": "minecraft:barrel[facing=up,open=false]",
+        "tag": {
+          "z": -275,
+          "x": -15,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "id": "minecraft:barrel",
+          "y": 2,
+          "Items": []
+        }
+      },
+      {
+        "char": "x",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "\u0423",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u0421",
+        "block": "minecraft:stone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u5230",
+        "block": "doomsday_decoration:crt_3[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "\u6765",
+        "block": "doomsday_decoration:host_2[facing=west,waterlogged=false]"
+      },
+      {
+        "char": "N",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]"
+      },
+      {
+        "char": "\u0472",
+        "block": "minecraft:white_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=false]"
+      },
+      {
+        "char": "\u0443",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:light_gray_concrete"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aadaabeccaeceeab",
+      "bccdddbdcceaceda",
+      "eacaebacceeddbce",
+      "debabacddccecdbc",
+      "cedcdbcbbeeeaaba",
+      "cdaceeeabdaccead",
+      "bdcbbdbdadcdebeb",
+      "cdbebbcecedcadba",
+      "bbacccaebaddbbbb",
+      "aaebcebaaceccada",
+      "ddedcecabddceebc",
+      "abdeebcbdeaeebeb",
+      "adbeeaeeaaed\u0420z c",
+      "eabdbabbdaee z d",
+      "adacdddddaad Y c",
+      "decceeecddde   d"
+    ],
+    [
+      "f   Ob    e     ",
+      "     a          ",
+      "                ",
+      "  d  b    c     ",
+      " Ob Oc    ecbcdb",
+      "  c  \u041f     a  x ",
+      "           b    ",
+      "  b  b          ",
+      " Ob Od          ",
+      "  a  d          ",
+      "           c    ",
+      "  a  c     e d c",
+      " Ob Od     c z\u0423a",
+      "  c  e     a z\u0421b",
+      "eeccbae   ad Y e",
+      "  \u041f  e     d   d"
+    ],
+    [
+      "f    \u5230    c     ",
+      "     \u6765          ",
+      "                ",
+      "          d     ",
+      "  \u5230  \u5230    ccaNNN",
+      "  \u6765  \u6765     d  k ",
+      "           d    ",
+      "                ",
+      "  \u5230  \u5230          ",
+      "  \u6765  \u6765          ",
+      "           b    ",
+      "           a a b",
+      "  \u5230  \u5230     e z c",
+      "  \u6765  \u6765     e z\u0423a",
+      "bbeadba   ed Y\u0421a",
+      "     a     a   e"
+    ],
+    [
+      "          d     ",
+      "                ",
+      "                ",
+      "          b     ",
+      "          adb  \u0472",
+      "           c  k ",
+      "           d    ",
+      "                ",
+      "                ",
+      "                ",
+      "           c    ",
+      "           b c b",
+      "           c z c",
+      "           c z a",
+      "cedcddd   dc\u0443z\u0423e",
+      "     d     acdce"
+    ],
+    [
+      "f         d     ",
+      "          j     ",
+      "          j     ",
+      "          a     ",
+      "          eacbac",
+      "           a    ",
+      "           b    ",
+      "           j    ",
+      "           j    ",
+      "           j    ",
+      "           c    ",
+      "           aadce",
+      "           e z d",
+      "           d\u0443z c",
+      "dacbadbjjjaa\u0420Y a",
+      "     e     a   b"
+    ],
+    [
+      "i         a     ",
+      "          d     ",
+      "          c     ",
+      "          e     ",
+      "          bcbbac",
+      "           a    ",
+      "           b    ",
+      "           b    ",
+      "           a    ",
+      "           e    ",
+      "           b    ",
+      "           daaaa",
+      "           d\u0443z b",
+      "           a\u0420z b",
+      "eccbdedbbbab Y e",
+      "     c     d   a"
+    ]
+  ]
+}

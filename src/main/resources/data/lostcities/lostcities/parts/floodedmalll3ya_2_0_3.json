@@ -1,0 +1,258 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_voiducture_voiducture_voiducture_void"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "G",
+        "block": "minecraft:dark_oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:oak_leaves[distance=7,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03db",
+        "block": "minecraft:oak_leaves[distance=6,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03e6",
+        "block": "minecraft:dark_oak_leaves[distance=6,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03a3",
+        "block": "minecraft:oak_leaves[distance=5,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03a1",
+        "block": "minecraft:dark_oak_leaves[distance=4,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "S",
+        "block": "minecraft:oak_wood[axis=y]"
+      },
+      {
+        "char": "\u043f",
+        "block": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+      },
+      {
+        "char": "s",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03ad",
+        "block": "minecraft:oak_leaves[distance=1,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u039f",
+        "block": "minecraft:oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u0401",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03e4",
+        "block": "minecraft:stone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:stone_bricks"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u03d6",
+        "block": "minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]"
+      },
+      {
+        "char": "\u03aa",
+        "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+      },
+      {
+        "char": "\u041b",
+        "block": "minecraft:cobblestone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u03ed",
+        "block": "minecraft:cobblestone_slab[type=double,waterlogged=false]"
+      },
+      {
+        "char": "\u03a4",
+        "block": "minecraft:oak_leaves[distance=4,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03a0",
+        "block": "minecraft:dark_oak_leaves[distance=3,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "\u03a9",
+        "block": "minecraft:dark_oak_leaves[distance=2,persistent=false,waterlogged=false]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "B",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "\u048b",
+        "block": "minecraft:rail[shape=south_east,waterlogged=false]"
+      },
+      {
+        "char": "\u0489",
+        "block": "minecraft:rail[shape=south_west,waterlogged=false]"
+      },
+      {
+        "char": "\u0492",
+        "block": "minecraft:rail[shape=north_east,waterlogged=false]"
+      },
+      {
+        "char": "\u0488",
+        "block": "minecraft:rail[shape=north_west,waterlogged=false]"
+      },
+      {
+        "char": "\u03a8",
+        "block": "minecraft:dark_oak_leaves[distance=5,persistent=false,waterlogged=false]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      " f GfF          ",
+      "G GF FFF        ",
+      " f f FG\u03dbF       ",
+      " FGF G\u03db \u03e6       ",
+      " f F  G \u03a3\u03e6F     ",
+      " GFG G \u03a3\u03a1       ",
+      " FF  fF   F     ",
+      "  Gf GG S\u043fG F   ",
+      " sG     \u03ad\u039f      ",
+      "\u0401\u03e4\u03e4d\u03e4\u03e4\u03e4\u03e4\u0401\u03e4\u03e4jr   ",
+      "  ppp f ffA\u03d6    ",
+      "f  fff  AAA\u03d6    ",
+      "\u03aaxxxx\u03aax\u041b\u03edff\u03d6    ",
+      "f ffffA\u03ed\u03edAf\u03d6    ",
+      " f f  fxAff\u03d6    "
+    ],
+    [
+      "                ",
+      "  F F           ",
+      "  G  f          ",
+      "   G FF         ",
+      " FGG            ",
+      "F F G G  F      ",
+      " f  G  \u03a4 FG     ",
+      " FFG G \u03a0  F     ",
+      "  FF   \u03a9\u03ad       ",
+      "   f    \u03a9 F     ",
+      "ooo F     Fo    ",
+      "    p FG  B     ",
+      "        BB      ",
+      "       \u048b\u0489  o    ",
+      "      B\u0492\u0488B      ",
+      "           o    "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "   GF  f        ",
+      " GfFG F         ",
+      "  F FF          ",
+      "    fG \u03a3        ",
+      "   F \u03db\u03a3\u03a1  f     ",
+      "   fG     F     ",
+      "   F  GF        ",
+      "          f     ",
+      "       GfF      ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "     f          ",
+      "    fG          ",
+      "  GF            ",
+      "     G          ",
+      "       \u03a8\u03e6       ",
+      "   G G \u03db FG     ",
+      "    G  G G      ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "     f          ",
+      "                ",
+      "    FG          ",
+      "     f          ",
+      "     G          ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}
