@@ -47,7 +47,7 @@ For the best performance and visual experience alongside either edition, install
 ## Editions & Installation
 
 - **Thin Edition (`ChaosZPack-1.21.1-Thin-1.0.0.jar`)** *(available on GitHub Releases)*: Contains only ChaosZPack's ported code, loot tables, configs, and Lost Cities data with zero third-party binaries bundled. Requires **Minecraft `1.21.1`**, **NeoForge `21.1.90`+**, and the **Required** base mods below in your `mods/` folder.
-- **All-In-One Edition (`ChaosZPack-1.21.1-AllInOne-1.0.0.jar`)**: Single drop-and-go JAR with all Required base mods pre-bundled.
+- **All-In-One Edition (`ChaosZPack-1.21.1-AllInOne-1.0.0.jar`)**: Single drop-and-go JAR with all Required base mods pre-bundled (not published on GitHub Releases for obvious licensing/redistribution reasons).
 
 ### Tested Mod Versions
 
@@ -86,9 +86,13 @@ For the best performance and visual experience alongside either edition, install
 ```bash
 JAVA_HOME="/path/to/jdk-21" ./gradlew build --no-daemon
 ```
-The unified Jar-in-Jar artifact will be output to:
-```text
-build/libs/ChaosZPack-1.21.1-AllInOne-1.0.0.jar
+Running `./gradlew build` outputs **both** artifacts:
+- `build/libs/ChaosZPack-1.21.1-Thin-1.0.0.jar` (standalone Thin Edition without third-party binaries)
+- `build/libs/ChaosZPack-1.21.1-AllInOne-1.0.0.jar` (unified All-In-One Edition; requires placing the required base mod JARs into `libs_1.21.1/` first)
+
+To build **only** the Thin Edition, run:
+```bash
+JAVA_HOME="/path/to/jdk-21" ./gradlew thinJar --no-daemon
 ```
 
 ---
