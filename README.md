@@ -37,10 +37,42 @@ A unified **Minecraft 1.21.1 (NeoForge)** port and gameplay overhaul of **ChaosZ
 
 ## Recommended Companion Mods
 
-For the best performance and visual experience alongside `ChaosZPack-1.21.1-AllInOne-1.0.0.jar`, install these separately in your `mods/` folder:
-- **ModernFix** (automatically picks up the generated `mixin.perf.dynamic_resources=true` setting)
-- **FerriteCore**
+For the best performance and visual experience alongside either edition, install these separately in your `mods/` folder:
+- **ModernFix `5.28.0`** (automatically picks up the generated `mixin.perf.dynamic_resources=true` setting)
+- **FerriteCore `7.0.3`**
 - **Sodium `0.6.13`** & **Iris `1.8.8`**
+
+---
+
+## Editions & Installation
+
+- **Thin Edition (`ChaosZPack-1.21.1-Thin-1.0.0.jar`)** *(available on GitHub Releases)*: Contains only ChaosZPack's ported code, loot tables, configs, and Lost Cities data with zero third-party binaries bundled. Requires **Minecraft `1.21.1`**, **NeoForge `21.1.90`+**, and the **Required** base mods below in your `mods/` folder.
+- **All-In-One Edition (`ChaosZPack-1.21.1-AllInOne-1.0.0.jar`)**: Single drop-and-go JAR with all Required base mods pre-bundled.
+
+### Tested Mod Versions
+
+| Mod Name | Exact Tested Version | Status |
+| --- | --- | --- |
+| **NeoForge** | `21.1.90` | Required (Loader) |
+| **LostCities** | `1.21-8.4.8` | Required (Thin Edition) |
+| **McJtyLib** | `1.21-9.0.23` | Required (Thin Edition) |
+| **LC2H [Lost Cities: Multithreaded]** | `4.3.1-LTS` | Required (Thin Edition) |
+| **Quantified API** | `2.2.4` | Required (Thin Edition) |
+| **Timeless & Classics Guns: Zero (TaCZ)** | `1.2.0-hotfix` | Required (Thin Edition) |
+| **Create** | `6.0.9` | Required (Thin Edition) |
+| **Create Deco** | `2.1.3` | Required (Thin Edition) |
+| **Doomsday Decoration RE** | `1.2.2` | Required (Thin Edition) |
+| **Doomsday Translations** | `1.0.7` | Required (Thin Edition) |
+| **Berezka API** | `1.2.9.7-beta.1` | Required (Thin Edition) |
+| **MrCrayfish's Furniture Mod: Refurbished** | `1.0.22` | Required (Thin Edition) |
+| **Framework** | `0.13.11` | Required (Thin Edition) |
+| **GeckoLib 4** | `4.9.5` | Required (Thin Edition) |
+| **Horror Element Mod** | `1.6.2` | Required (Thin Edition) |
+| **MineTraps** | `3.0.2` | Required (Thin Edition) |
+| **ModernFix** | `5.28.0` | Optional (Performance) |
+| **FerriteCore** | `7.0.3` | Optional (Performance) |
+| **Sodium** | `0.6.13` | Optional (Performance) |
+| **Iris** | `1.8.8` | Optional (Shaders) |
 
 ---
 
